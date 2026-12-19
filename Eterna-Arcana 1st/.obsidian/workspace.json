@@ -11,13 +11,14 @@
             "id": "b2b0738d48cdf700",
             "type": "leaf",
             "state": {
-              "type": "bases",
+              "type": "markdown",
               "state": {
-                "file": "00-Painel/Eterna-Arcana.base",
-                "viewName": "Tabela"
+                "file": "01-Livro do Jogador/Criação de Personagem/Classes/Classes.md",
+                "mode": "source",
+                "source": false
               },
-              "icon": "lucide-table",
-              "title": "Eterna-Arcana"
+              "icon": "lucide-file",
+              "title": "Classes"
             }
           }
         ]
@@ -98,7 +99,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "00-Painel/Eterna-Arcana.base",
+                "file": "01-Livro do Jogador/Criação de Personagem/Classes/Classes.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -167,8 +168,19 @@
               "icon": "lucide-list",
               "title": "Sumário"
             }
+          },
+          {
+            "id": "70454fc46b7ee823",
+            "type": "leaf",
+            "state": {
+              "type": "git-view",
+              "state": {},
+              "icon": "git-pull-request",
+              "title": "Source Control"
+            }
           }
-        ]
+        ],
+        "currentTab": 5
       }
     ],
     "direction": "horizontal",
@@ -182,13 +194,21 @@
       "daily-notes:Abrir a nota de hoje": false,
       "templates:Inserir modelo": false,
       "command-palette:Abrir paleta de comandos": false,
-      "bases:Criar nova base": false
+      "bases:Criar nova base": false,
+      "obsidian-git:Open Git source control": false
     }
   },
-  "active": "c93cddca0ec58fbe",
+  "active": "b2b0738d48cdf700",
   "lastOpenFiles": [
-    "Sem título.base",
+    "01-Livro do Jogador/Criação de Personagem/Criação de personagens.md",
+    "02-Sistemas/Combate/Movimento.md",
+    "02-Sistemas/Combate/Iniciativa.md",
+    "02-Sistemas/Combate/Defesa.md",
+    "02-Sistemas/Combate/Combate.md",
+    "02-Sistemas/Combate/Ataques.md",
+    "02-Sistemas/Combate/Ações.md",
     "00-Painel/Eterna-Arcana.base",
+    "Sem título.base",
     "01-Livro do Jogador/Como Jogar.md",
     "03-Equipamentos/Equipamentos.md",
     "99-Desenvolvimento/Ferramentas.md",
@@ -200,13 +220,6 @@
     "03-Equipamentos/Itens",
     "03-Equipamentos/Armaduras",
     "03-Equipamentos/Armas",
-    "02-Sistemas/Combate/Defesa.md",
-    "02-Sistemas/Combate/Ataques.md",
-    "02-Sistemas/Combate/Movimento.md",
-    "02-Sistemas/Combate/Ações.md",
-    "02-Sistemas/Combate/Iniciativa.md",
-    "02-Sistemas/Combate/Combate.md",
-    "02-Sistemas/Regras Gerais",
     "01-Livro do Jogador/Criação de Personagem/Classes/Classes.md",
     "01-Livro do Jogador/Criação de Personagem/Classes/Bardo/Bardo.md",
     "01-Livro do Jogador/Criação de Personagem/Classes/Multiclasses/Multiclasses.md",
