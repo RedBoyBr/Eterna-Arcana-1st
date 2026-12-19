@@ -14,3 +14,5 @@ Cada atributo também concede um bônus, que é utilizado em testes. Esse bônus
 [[Vontade]]
 
 
+
+> Em desenvolvimento: a escala de bônus apresentada é provisória e será revisada para reduzir o impacto dos atributos em relação ao D&D.

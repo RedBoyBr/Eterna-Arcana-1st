@@ -1,1 +1,1 @@
-Habilidade de mentir, blefar e manipular percepções
+Habilidade de mentir, blefar e manipular percepções. Utiliza Vontade.
