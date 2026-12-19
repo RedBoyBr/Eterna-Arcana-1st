@@ -1,3 +1,5 @@
+A magia consiste na manipulação da [[Mana]] para produzir efeitos específicos.
+
 [[Elementos]]
 [[Escolas]]
 [[Lista de magias]]

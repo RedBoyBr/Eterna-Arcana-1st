@@ -14,7 +14,7 @@ A mana pura não apresenta propriedades específicas. Por ser estável e versát
 
 Já a mana elemental possui propriedades naturais que alteram seu comportamento. A denominação de cada elemento não significa que a mana seja literalmente aquele elemento, mas sim que ela apresenta características semelhantes a ele.
 
-Por exemplo, a mana de água possui um comportamento mais fluido e tende a interagir com a umidade presente no ambiente, facilitando magias relacionadas à água. Da mesma forma, a mana de pedra apresenta maior estabilidade e rigidez, tornando-se naturalmente adequada para magias que envolvem estruturas sólidas.
+Por exemplo, a mana de Água possui um comportamento mais fluido e tende a interagir com a umidade presente no ambiente, facilitando magias relacionadas à água. Da mesma forma, a mana de Terra apresenta maior estabilidade e rigidez, tornando-se naturalmente adequada para magias que envolvem estruturas sólidas.
 
 Por apresentarem comportamentos distintos, manas elementais podem entrar em conflito entre si, especialmente quando possuem propriedades opostas.
 
@@ -22,11 +22,13 @@ Possuir mana elemental não torna uma criatura naturalmente capaz de utilizar ma
 
 ### Para que serve?
 
-A mana é a essência de todas as ações em Eterna-Arcana. Ela está presente em tudo, desde manter-se vivo até destruir um inimigo. Com a mana, é possível gravar mensagens temporárias, conjurar magia, fortalecer o próprio corpo, criar armas, ativar objetos mágicos e muito mais. Se uma criatura não tem mais mana, ela morre pois sem mana seu corpo deixa de funcionar corretamente, a não ser que a criatura já tenha nascido sem mana e seu corpo tenha se adaptado a essa condição, mas trataremos isso como uma exceção.
+A mana é a essência de todas as ações em Eterna-Arcana. Ela está presente em tudo, desde manter-se vivo até destruir um inimigo. Com a mana, é possível gravar mensagens temporárias, conjurar magia, fortalecer o próprio corpo, criar armas, ativar objetos mágicos e muito mais. O organismo limita instintivamente a quantidade de mana que uma criatura pode utilizar conscientemente. Ao atingir 0 pontos de mana, ela permanece viva, mas não consegue gastar mais mana voluntariamente. A extração forçada ou uma magia descontrolada pode ultrapassar esse limite, levando os pontos de mana a valores negativos e comprometendo o funcionamento do organismo, com risco de morte. Criaturas adaptadas à ausência de mana e os [[Sintético|Sintéticos]] são exceções.
 
 ### Como recuperar?
 
 O corpo de toda criatura absorve mana do ambiente de forma natural e constante. Da mesma forma, quando atinge seu limite, o excesso de mana é liberado de volta ao ambiente.
+
+Criaturas com domínio da mana podem reduzir parcialmente sua emissão natural, mas não suprimi-la completamente.
 
 Além desse processo natural, existem outros métodos de obtenção de mana, como técnicas que forçam sua absorção e o uso de poções de mana.
 

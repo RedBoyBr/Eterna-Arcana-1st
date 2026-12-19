@@ -9,4 +9,6 @@ Existem 7 elementos sendo eles:
 [[Terra]]
 [[Vento]]
 
-Também há a ausência de elementos, que sugere a manipulação pura da mana sem alterar suas propriedades, essa tendo o nome de [[Neutro]]
+Também há a ausência de elementos, que sugere a manipulação pura da mana sem alterar suas propriedades, denominada [[Neutro]], relacionada à mana pura.
+
+A classificação dos elementos ainda está em desenvolvimento. O gelo é considerado uma manifestação próxima de [[Água]].

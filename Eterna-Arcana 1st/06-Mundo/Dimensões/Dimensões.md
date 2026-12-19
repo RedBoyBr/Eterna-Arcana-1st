@@ -5,7 +5,6 @@ Por isso, uma mesma coordenada geralmente corresponde ao mesmo local em diferent
 Para visualizar esse conceito, imagine um prédio com cinco andares, cada um contendo uma única sala de mesmo tamanho e formato. Ao transitar entre dimensões, é como subir ou descer para outro andar do prédio: sua posição permanece a mesma, mas o ambiente ao seu redor pertence a uma camada diferente da realidade.
 
 [[Astral]]
-[[Dimensões]]
 [[Distorcido]]
 [[Eco]]
 [[Limbo]]
