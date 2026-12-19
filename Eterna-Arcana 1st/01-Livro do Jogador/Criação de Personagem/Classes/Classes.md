@@ -1,17 +1,24 @@
-Parte importante do desenvolvimento de um personagem é a escolha de sua classe. Existem seis classes principais, cada uma com seu próprio estilo de jogo, especialidades e subclasses:
-[[Bardo]]
-[[Druída]]
-[[Feiticeiro]]
-[[Guerreiro]]
-[[Ladino]]
-[[Mago]]
+A escolha da classe é uma das etapas mais importantes da criação de um personagem, pois define parte de suas capacidades, especialidades e estilo de jogo. Em Eterna-Arcana, existem seis classes principais, cada uma com características próprias e possibilidades de especialização:
 
-Além das classes e subclasses, existe a possibilidade de combinar duas classes diferentes, formando o que chamamos de **multiclasse**. Diferentemente das subclasses, que representam especializações dentro de uma mesma classe, as mult classes combinam características de duas classes distintas, permitindo criar novas sinergias e estilos de jogo.
+- [[Bardo]]
+- [[Druída]]
+- [[Feiticeiro]]
+- [[Guerreiro]]
+- [[Ladino]]
+- [[Mago]]
 
-Todo personagem possui um limite de 20 níveis, que podem ser distribuídos entre suas classes. Ao optar por uma multiclasse comum, o jogador pode dividir esses níveis entre duas classes, mas não poderá alcançar o nível máximo de nenhuma delas. Assim, é possível, por exemplo, ter um Guerreiro de nível 19 e um Feiticeiro de nível 1, totalizando os 20 níveis disponíveis.
+Além de seguir uma única classe, o personagem pode combinar duas classes diferentes por meio da **multiclasse**. Enquanto uma subclasse representa uma especialização dentro de sua classe original, a multiclasse reúne capacidades de duas classes distintas, permitindo desenvolver novas combinações e estilos de jogo.
 
-Algumas combinações possuem uma classe exclusiva, criada especificamente a partir da união de duas classes. Para desbloqueá-la, é necessário alcançar o nível 3 em ambas as classes que a compõem, totalizando 6 níveis. Essas combinações especiais possuem progressão própria, com até 15 níveis, que substituem os 14 níveis restantes da progressão original. Dessa forma, o nível 6 da progressão inicial equivale ao nível 1 da classe exclusiva, enquanto o nível 20 equivale ao nível 15.
+### Multiclasse comum
 
-Ao escolher uma dessas classes exclusivas, a decisão é permanente: o personagem não poderá desfazê-la, adquirir outras mult classes ou continuar evoluindo nas classes originais separadamente.
+Um personagem pode alcançar até **20 níveis no total**. Na multiclasse comum, esses níveis são distribuídos entre duas classes, respeitando esse limite conjunto. Por exemplo, um personagem pode possuir **19 níveis de Guerreiro e 1 nível de Feiticeiro**, somando 20 níveis. Como parte de sua progressão foi investida em outra classe, ele não alcançará o nível 20 em nenhuma delas.
 
-Um exemplo é o **Guerreiro Arcano**, resultado da combinação entre Guerreiro e Feiticeiro. Ao alcançar o nível 3 em ambas as classes, o jogador pode optar por continuar evoluindo nelas individualmente ou adotar a classe exclusiva Guerreiro Arcano. Caso escolha essa última opção, seus seis níveis anteriores serão convertidos no primeiro nível da nova classe, e ele seguirá sua progressão até o nível 15, sem poder voltar a evoluir como Guerreiro ou Feiticeiro separadamente.
+### Classes exclusivas
+
+Algumas combinações de classes oferecem uma **classe exclusiva**, com progressão própria. Para escolhê-la, o personagem precisa alcançar **o nível 3 em cada uma das duas classes exigidas**, acumulando seis níveis ao todo.
+
+Ao cumprir esse requisito, o personagem pode abandonar a progressão separada das classes originais e seguir a progressão da classe exclusiva. Os **seis níveis já adquiridos correspondem ao nível 1 da classe exclusiva**. A partir daí, os 14 níveis restantes de progressão do personagem correspondem aos níveis 2 a 15 dessa nova classe. Portanto, o **nível 20 total do personagem corresponde ao nível 15 da classe exclusiva**.
+
+Essa escolha é **permanente**. Uma vez adotada a classe exclusiva, o personagem não pode retornar à progressão individual das classes de origem nem adquirir outra multiclasse.
+
+Por exemplo, o **Guerreiro Arcano** é uma classe exclusiva derivada da combinação entre [[Guerreiro]] e [[Feiticeiro]]. Um personagem com três níveis em cada uma dessas classes pode continuar desenvolvendo a multiclasse comum ou escolher o caminho do Guerreiro Arcano. Caso faça essa escolha, seus seis níveis anteriores passam a representar o primeiro nível da classe exclusiva, e os próximos níveis seguem exclusivamente a progressão do Guerreiro Arcano, até seu nível 15.
