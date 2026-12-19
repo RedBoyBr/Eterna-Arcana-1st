@@ -1,0 +1,1 @@
+Esforços físicos intensos, como escalar, nadar ou empurrar objetos. Utiliza força

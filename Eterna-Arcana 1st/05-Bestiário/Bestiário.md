@@ -1,0 +1,3 @@
+[[Bestas]]
+[[Elementais]]
+[[Humanóides]]

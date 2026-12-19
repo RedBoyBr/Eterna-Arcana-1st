@@ -1,0 +1,5 @@
+As magias provenientes do estudo são desenvolvidas por meio do conhecimento dos círculos mágicos. Para utilizá-los, o conjurador precisa compreender o Alfabeto Arcano, o significado dos símbolos mágicos e as combinações necessárias para produzir diferentes efeitos.
+
+Quanto maior a quantidade de círculos necessária para realizar uma magia, maior é sua complexidade. As magias podem alcançar até 10 níveis de complexidade, sendo que cada nível representa uma estrutura mágica progressivamente mais elaborada.
+
+Os círculos mágicos podem ser desenvolvidos de diferentes maneiras. Alguns são descobertos por meio de experimentação, combinando símbolos e estruturas de maneira lógica ou mesmo por tentativas aparentemente aleatórias. Outros são desenvolvidos a partir do estudo de magias já existentes, permitindo que o conjurador compreenda a estrutura utilizada para alcançar determinado efeito e a utilize como base para criar novas magias.

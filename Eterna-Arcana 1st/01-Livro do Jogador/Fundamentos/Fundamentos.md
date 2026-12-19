@@ -1,0 +1,4 @@
+[[Mana]]
+[[Perícias]]
+[[Atributos]]
+

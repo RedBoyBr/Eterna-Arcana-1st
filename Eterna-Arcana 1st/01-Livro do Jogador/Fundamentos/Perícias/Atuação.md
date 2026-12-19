@@ -1,0 +1,1 @@
+Capacidade de expressar emoções, interpretar e impressionar. Utiliza vontade.

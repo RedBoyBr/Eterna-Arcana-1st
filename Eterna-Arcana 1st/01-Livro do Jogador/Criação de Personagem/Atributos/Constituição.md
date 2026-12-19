@@ -1,0 +1,1 @@
+Define a saúde, vigor e força vital  de uma criatura, sendo utilizada em testes e no cálculo de sua vida. 

@@ -1,0 +1,1 @@
+Conhecimento sobre crenças e rituais. Utiliza inteligência.

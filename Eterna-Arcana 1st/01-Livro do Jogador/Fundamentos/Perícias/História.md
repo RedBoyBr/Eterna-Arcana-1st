@@ -1,0 +1,1 @@
+Conhecimento sobre eventos passados e culturas. Utiliza inteligência.

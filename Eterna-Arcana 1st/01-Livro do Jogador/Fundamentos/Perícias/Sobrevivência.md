@@ -1,0 +1,1 @@
+Experiência em sobreviver em ambientes hostis, como prever o tempo ou seguir rastros, se localizar. Utiliza inteligência.

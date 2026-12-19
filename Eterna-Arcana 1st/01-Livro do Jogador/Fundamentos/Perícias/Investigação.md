@@ -1,0 +1,1 @@
+Analisar pistas e tirar conclusões. Utiliza inteligência.

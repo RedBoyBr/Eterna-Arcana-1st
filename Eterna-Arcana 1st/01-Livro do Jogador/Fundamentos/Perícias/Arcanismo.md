@@ -1,0 +1,1 @@
+Conhecimento sobre magia, mana, encantamentos e fenômenos arcanos. Utiliza inteligência

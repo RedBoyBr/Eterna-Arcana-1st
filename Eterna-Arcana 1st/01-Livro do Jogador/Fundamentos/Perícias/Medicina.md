@@ -1,0 +1,1 @@
+Diagnosticar e tratar ferimentos. utiliza inteligência.

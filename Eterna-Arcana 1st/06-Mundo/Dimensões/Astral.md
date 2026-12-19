@@ -1,0 +1,3 @@
+A dimensão mais elevada é o lar das entidades celestiais. Seu cenário é marcado por imensas ilhas flutuantes, um ar denso e um céu rosado, preenchido por nuvens de mana condensada. Entre as ilhas estende-se uma queda sem fim, tornando a travessia extremamente perigosa, mesmo para criaturas poderosas.
+
+As entidades habitam essa dimensão por ser um local de difícil acesso, o que limita o contato com seres de dimensões inferiores e protege seus domínios da maioria dos invasores.

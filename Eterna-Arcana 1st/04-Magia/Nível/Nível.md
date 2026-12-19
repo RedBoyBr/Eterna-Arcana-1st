@@ -1,0 +1,3 @@
+O nível de uma magia representa sua complexidade. Quanto maior seu nível, mais elaborada é sua estrutura e maior é o conhecimento ou controle necessário para utilizá-la. Magias de nível baixo são mais simples e acessíveis, enquanto magias de nível elevado exigem estruturas mágicas mais complexas e maior domínio da mana. Um mago pode possuir conhecimento suficiente para compreender uma magia de alto nível e ainda assim ser incapaz de conjurá-la. A falta de domínio sobre a manipulação da mana pode fazer com que o conjurador perca o controle durante a conjuração, causando desde a simples fragmentação da magia (A mana se dispersa antes que a magia possa ser efetivamente utilizada) até a drenagem completa de sua mana, o que pode levar à sua morte.
+
+[[Consequências]]

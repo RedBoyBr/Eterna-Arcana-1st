@@ -1,0 +1,1 @@
+Notar detalhes no ambiente. Utiliza vontade.

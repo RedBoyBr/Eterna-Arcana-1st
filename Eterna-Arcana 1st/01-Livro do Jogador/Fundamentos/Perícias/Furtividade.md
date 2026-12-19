@@ -1,0 +1,1 @@
+Mover-se sem ser percebido, esconder-se e evitar atenção. Utiliza destreza.

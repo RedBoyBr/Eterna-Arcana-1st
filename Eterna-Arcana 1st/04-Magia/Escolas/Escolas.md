@@ -1,0 +1,6 @@
+[[Conjuração]]
+[[Encantamento]]
+[[Evocação]]
+[[Ilusão]]
+[[Proteção]]
+[[Transmutação]]

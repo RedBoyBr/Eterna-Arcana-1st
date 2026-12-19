@@ -1,0 +1,1 @@
+Interagir e controlar criaturas. Utiliza vontade.

@@ -1,0 +1,228 @@
+{
+  "main": {
+    "id": "32dba79dd9a776ae",
+    "type": "split",
+    "children": [
+      {
+        "id": "e6c86cf66b23921b",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "b2b0738d48cdf700",
+            "type": "leaf",
+            "state": {
+              "type": "bases",
+              "state": {
+                "file": "00-Painel/Eterna-Arcana.base",
+                "viewName": "Tabela"
+              },
+              "icon": "lucide-table",
+              "title": "Eterna-Arcana"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "ec7dbb647477494c",
+    "type": "split",
+    "children": [
+      {
+        "id": "703dde1e9d955509",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "c93cddca0ec58fbe",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Explorador de arquivos"
+            }
+          },
+          {
+            "id": "769ef3bc2703adc6",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Procurar"
+            }
+          },
+          {
+            "id": "763e111a3840e81e",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "Marcadores"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "1af539d98b4bbc73",
+    "type": "split",
+    "children": [
+      {
+        "id": "06ba7e5b1c557e83",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "b48e87c7b8648df8",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "00-Painel/Eterna-Arcana.base",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Links inversos"
+            }
+          },
+          {
+            "id": "6ac4e57b219a1a4e",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "01-Livro do Jogador/Criação de Personagem/Classes/Classes.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Links de saída"
+            }
+          },
+          {
+            "id": "f2f8e173474b162b",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Etiquetas"
+            }
+          },
+          {
+            "id": "d456da5c8f9daa17",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "Todas as propriedades"
+            }
+          },
+          {
+            "id": "d3558705d6ca87d4",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Sumário"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Abrir a troca rápida": false,
+      "graph:Abrir visualização em gráfico": false,
+      "canvas:Criar novo canvas": false,
+      "daily-notes:Abrir a nota de hoje": false,
+      "templates:Inserir modelo": false,
+      "command-palette:Abrir paleta de comandos": false,
+      "bases:Criar nova base": false
+    }
+  },
+  "active": "b2b0738d48cdf700",
+  "lastOpenFiles": [
+    "01-Livro do Jogador/Como Jogar.md",
+    "03-Equipamentos/Equipamentos.md",
+    "99-Desenvolvimento/Ferramentas.md",
+    "01-Livro do Jogador/Criação de Personagem/Maestria/Grimórios",
+    "01-Livro do Jogador/Criação de Personagem/Maestria/Armaduras",
+    "01-Livro do Jogador/Criação de Personagem/Maestria/Armas",
+    "03-Equipamentos/Materiais",
+    "03-Equipamentos/Consumíveis",
+    "03-Equipamentos/Itens",
+    "03-Equipamentos/Armaduras",
+    "03-Equipamentos/Armas",
+    "02-Sistemas/Combate/Defesa.md",
+    "02-Sistemas/Combate/Ataques.md",
+    "02-Sistemas/Combate/Movimento.md",
+    "02-Sistemas/Combate/Ações.md",
+    "02-Sistemas/Combate/Iniciativa.md",
+    "02-Sistemas/Combate/Combate.md",
+    "02-Sistemas/Regras Gerais",
+    "02-Sistemas/Descanso",
+    "01-Livro do Jogador/Criação de Personagem/Classes/Classes.md",
+    "01-Livro do Jogador/Criação de Personagem/Classes/Bardo/Bardo.md",
+    "01-Livro do Jogador/Criação de Personagem/Classes/Multiclasses/Multiclasses.md",
+    "01-Livro do Jogador/Fundamentos/Fundamentos.md",
+    "01-Livro do Jogador/Criação de Personagem/Atributos/Atributos.md",
+    "01-Livro do Jogador/Criação de Personagem/Atributos/Constituição.md",
+    "01-Livro do Jogador/Criação de Personagem/Atributos/Destreza.md",
+    "01-Livro do Jogador/Criação de Personagem/Atributos/Força.md",
+    "01-Livro do Jogador/Criação de Personagem/Atributos/Inteligência.md",
+    "01-Livro do Jogador/Criação de Personagem/Atributos/Vontade.md",
+    "04-Magia/Mana/Mana.md",
+    "04-Magia/Mana/Elemental.md",
+    "04-Magia/Mana/Habilidades.md",
+    "01-Livro do Jogador/Livro do Jogador.md",
+    "01-Livro do Jogador/Criação de Personagem/Maestria/Maestria.md",
+    "04-Magia/Magia.md",
+    "Sem título 1.canvas",
+    "Sem título.canvas"
+  ]
+}

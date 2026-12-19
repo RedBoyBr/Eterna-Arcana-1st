@@ -1,0 +1,1 @@
+Movimentos ágeis e controle corporal, como saltos, equilíbrios e esquivas. Utiliza destreza.

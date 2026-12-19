@@ -1,0 +1,1 @@
+Conhecimento sobre o mundo natural. Utiliza inteligência.

@@ -1,0 +1,1 @@
+Define a força mental e o controle emocional de uma criatura, sendo utilizada em testes e magias.

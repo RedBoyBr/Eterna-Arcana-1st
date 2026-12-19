@@ -1,0 +1,1 @@
+Capacidade de impor presença e causar medo. Utiliza vontade.

@@ -1,0 +1,1 @@
+Define a agilidade física, reflexos e equilíbrio de uma criatura, sendo utilizada em testes, iniciativa e classe de armadura(para armaduras leve e média).

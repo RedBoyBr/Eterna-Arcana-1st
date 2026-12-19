@@ -1,0 +1,17 @@
+Começaremos pelas raças, que definem sua forma e quem você é biologicamente. Cada uma possui características únicas. A seguir, você conhecerá todas as raças disponíveis em Eterna-Arcana.
+
+[[Anão]]
+[[Anaquim]]
+[[Celestial]]
+[[Draconato]]
+[[Elfo]]
+[[Gnomo]]
+[[Goblin]]
+[[Humano]]
+[[Locathah]]
+[[Plasmóide]]
+[[Sintético]]
+[[Tabaxi]]
+[[Tortle]]
+[[Treant]]
+[[Umbro]]

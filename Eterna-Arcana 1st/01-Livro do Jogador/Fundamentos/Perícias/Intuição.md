@@ -1,0 +1,1 @@
+Perceber intenções e emoções, e intuir coisas com base no conhecimento. Utiliza vontade.

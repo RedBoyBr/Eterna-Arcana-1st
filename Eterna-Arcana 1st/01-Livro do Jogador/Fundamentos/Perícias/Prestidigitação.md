@@ -1,0 +1,1 @@
+Movimentos rápidos e precisos com as mãos. Utiliza destreza.
