@@ -1,6 +1,6 @@
-Treants são seres humanóides com características vegetais, possuindo folhas no lugar dos cabelos e uma camada externa de periderme em vez da pele encontrada em outras raças. Sua aparência é extremamente diversa, podendo apresentar corpos grandes ou pequenos, formas arbustivas ou estruturas semelhantes às de árvores.
+Treants são seres humanoides com características vegetais, possuindo folhas no lugar dos cabelos e uma camada externa de periderme em vez da pele encontrada em outras raças. Sua aparência é extremamente diversa, podendo apresentar corpos grandes ou pequenos, formas arbustivas ou estruturas semelhantes às de árvores.
 
-Apesar de sua aparência vegetal, Treants possuem uma organização corporal semelhante à de outras criaturas humanoides. Seus sistemas circulatório, respiratório e digestório apresentam adaptações que combinam características animais e vegetais, permitindo que seu organismo funcione de maneira diferente de ambos.
+Apesar de sua aparência vegetal, Treants possuem uma organização corporal semelhante à de outras criaturas humanoides. Seus mecanismos de transporte de substâncias, respiração e digestão apresentam adaptações que combinam características animais e vegetais, permitindo que seu organismo funcione de maneira diferente de ambos.
 
 Treants dependem da luz solar para realizar seus processos metabólicos, utilizando principalmente suas folhas para absorver a luz necessária à produção de energia. Essa energia é armazenada e distribuída pelo organismo por meio de um pulmão vegetal localizado no peito. Mesmo sem acesso à luz solar, conseguem sobreviver por aproximadamente uma semana antes que a falta de energia comece a comprometer seu organismo.
 
@@ -16,12 +16,12 @@ Treants passam por três estágios durante sua vida. O primeiro é o estágio de
 
 **Características**
 
-Idade. É considerado um adulto aos 20 anos e pode viver de 200 à 3000 anos.
+Idade. É considerado um adulto aos 20 anos e pode viver de 200 a 3000 anos.
 
-Tamanho. Medem entre 0,90 a 2,50 metros e pesam em média 50kg.
+Tamanho. Medem entre 0,90 e 2,50 metros e pesam em média 50 kg.
 
 Deslocamento. Depende do seu tamanho.
 
-0,90–1,40. deslocamento de 3m
+De 0,90 m a menos de 1,40 m: deslocamento de 3 m.
 
-1,40–2,50. deslocamento de 4,5m
+De 1,40 m a 2,50 m: deslocamento de 4,5 m.

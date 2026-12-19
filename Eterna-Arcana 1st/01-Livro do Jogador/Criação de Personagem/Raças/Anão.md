@@ -6,6 +6,6 @@ São conhecidos por sua grande força e por seu vasto conhecimento em magia e me
 
 Idade. É considerado adulto com 50 anos e vivem até 350 anos.
 
-Tamanho. Medem entre 1,10 a 1,40 metros e pesam em média 75kg
+Tamanho. Medem entre 1,10 e 1,40 metros e pesam em média 75 kg
 
-Deslocamento. Seu deslocamento base é de 3m
+Deslocamento. Seu deslocamento base é de 3 m

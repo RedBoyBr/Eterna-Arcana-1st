@@ -1,4 +1,4 @@
-Celestiais são humanóides que apresentam grande variedade de colorações, podendo possuir tons de azul, vermelho-claro, branco ou até mesmo as cores tradicionalmente encontradas em humanos.
+Celestiais são humanoides que apresentam grande variedade de colorações, podendo possuir tons de azul, vermelho-claro, branco ou até mesmo as cores tradicionalmente encontradas em humanos.
 
 Eles habitam a dimensão Astral, vivendo principalmente em ilhas consideradas seguras. Atuam como protetores da ordem de sua dimensão e, apesar de viverem próximos às divindades, raramente têm a oportunidade de encontrá-las.
 

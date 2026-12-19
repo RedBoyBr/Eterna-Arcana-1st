@@ -1,4 +1,4 @@
-Anaquins, também conhecidos como gigantes, são humanóides semelhantes aos humanos, porém possuem uma estatura e massa corporal muito superiores.
+Anaquins, também conhecidos como gigantes, são humanoides semelhantes aos humanos, porém possuem uma estatura e massa corporal muito superiores.
 
 Eles possuem sangue Celestial correndo em suas veias, tendo surgido originalmente da união entre um Celestial e uma humana. Entretanto, ao invés de desenvolverem uma grande afinidade com a mana, como ocorre com os Celestiais, a mana presente em seus corpos estimulou principalmente o desenvolvimento físico, dando origem a criaturas de grande porte e força.
 
