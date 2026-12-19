@@ -1,4 +1,4 @@
-Tortles são seres humanóides com características de tartarugas, possuindo cascos, pele rígida e uma aparência semelhante à de uma tartaruga bípede. Sua pele pode apresentar diferentes tonalidades, principalmente entre tons de marrom, verde e azul.
+Tortles são seres humanoides com características de tartarugas, possuindo cascos, pele rígida e uma aparência semelhante à de uma tartaruga bípede. Sua pele pode apresentar diferentes tonalidades, principalmente entre tons de marrom, verde e azul.
 
 Seu corpo não permite que utilizem armaduras convencionais, mas seu casco e sua pele proporcionam uma grande resistência natural. Além disso, são capazes de recolher o corpo para dentro do próprio casco, utilizando-o como uma forma de proteção contra ameaças externas.
 

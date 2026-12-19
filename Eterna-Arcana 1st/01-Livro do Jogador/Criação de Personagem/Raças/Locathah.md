@@ -10,8 +10,8 @@ Apesar de conseguirem sobreviver fora d’água, Locathah não se adaptam bem a 
 
 **Características**
 
-Idade. É considerado um adulto aos 10 anos e pode viver de 60 à 80 anos.
+Idade. É considerado um adulto aos 10 anos e pode viver de 60 a 80 anos.
 
-Tamanho. Medem entre 0,70 a 1,30 metros e pesam 20kg.
+Tamanho. Medem entre 0,70 e 1,30 metros e pesam 20 kg.
 
-Deslocamento. Seu deslocamento base é de 3m.
+Deslocamento. Seu deslocamento base é de 3 m.

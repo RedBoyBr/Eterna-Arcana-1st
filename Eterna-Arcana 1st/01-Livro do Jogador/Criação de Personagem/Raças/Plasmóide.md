@@ -1,4 +1,4 @@
-Plasmóides são seres humanóides de estrutura corporal não fixa. Seus corpos são transparentes e não possuem sangue; em seu interior existe uma massa gelatinosa responsável por sustentar sua forma e realizar suas funções metabólicas.
+Plasmóides são seres humanoides de estrutura corporal não fixa. Seus corpos são transparentes e não possuem sangue; em seu interior existe uma massa gelatinosa responsável por sustentar sua forma e realizar suas funções metabólicas.
 
 Essa massa pode mudar de cor livremente, podendo assumir praticamente qualquer cor considerada saturada. Entretanto, a transição não é imediata e pode levar algumas horas para ser concluída.
 

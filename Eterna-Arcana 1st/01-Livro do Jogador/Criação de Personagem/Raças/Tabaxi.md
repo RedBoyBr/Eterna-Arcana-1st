@@ -1,4 +1,4 @@
-Tabaxi são seres humanóides com características felinas, possuindo pelos por todo o corpo, cauda e uma grande agilidade e elasticidade.
+Tabaxi são seres humanoides com características felinas, possuindo pelos por todo o corpo, cauda e uma grande agilidade e elasticidade.
 
 Costumam viver em ambientes florestais e desérticos, sendo reconhecidos por sua agilidade, furtividade e facilidade de movimentação. Apesar de não ser uma característica de todos, muitos Tabaxi possuem fama de preguiçosos e ladrões, o que frequentemente pode causar desentendimentos com outras raças.
 

@@ -4,8 +4,8 @@ Possuem um grande intelecto, e afinidade com artefatos, sempre inovando com inve
 
 **Características**
 
-Idade. É considerado um adulto aos 40 anos e pode viver de 350 à 500 anos.
+Idade. É considerado um adulto aos 40 anos e pode viver de 350 a 500 anos.
 
-Tamanho. Medem entre 0,90 a 1,20 metros e pesam 20kg.
+Tamanho. Medem entre 0,90 e 1,20 metros e pesam 20 kg.
 
-Deslocamento. Seu deslocamento base é de 3m.
+Deslocamento. Seu deslocamento base é de 3 m.
