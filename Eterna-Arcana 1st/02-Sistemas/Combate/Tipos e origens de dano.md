@@ -1,0 +1,36 @@
+# Tipos e origens de dano
+
+Distingue-se a **natureza do dano (tipo)** da **origem do dano**. A origem pode ser mágica ou mundana e não determina sozinha o tipo. Uma espada conjurada pode causar dano cortante de origem mágica, por exemplo.
+
+## Tipos de dano
+
+| Tipo | Descrição resumida | Exemplos |
+| --- | --- | --- |
+| Cortante | Corte ou rompimento por superfícies afiadas | Espadas, machados, garras |
+| Perfurante | Penetração concentrada | Lanças, flechas, presas |
+| Concussão | Impacto físico | Martelos, socos, quedas |
+| Térmico | Temperaturas extremas | Fogo, gelo, vapor |
+| Elétrico | Descargas elétricas | Raios |
+| Corrosivo | Degradação de materiais ou tecidos | Ácidos |
+| Arcano | Interação danosa direta da mana | Descarga de mana pura |
+| Psíquico | Dano direto à mente | Ataques mentais |
+
+Os elementos da mana são distintos dos tipos de dano. Nem toda magia produz dano arcano.
+
+## Origem e natureza
+
+| Exemplo | Origem | Tipo |
+| --- | --- | --- |
+| Espada convencional | Mundana | Cortante |
+| Espada conjurada | Mágica | Cortante |
+| Bola de fogo | Mágica | Térmico |
+| Óleo em chamas | Mundana | Térmico |
+| Estaca de gelo conjurada | Mágica | Perfurante |
+| Rocha arremessada por magia | Mágica | Concussão |
+| Descarga de mana pura | Mágica | Arcano |
+
+## Interação com proteção
+
+A distinção permite que armaduras, itens e efeitos tenham propriedades específicas contra tipos de dano ou contra uma origem, interferindo no cálculo do dano final. Uma armadura pode proteger melhor contra cortes que contra impactos, por exemplo. Os valores e a fórmula de interação ainda serão definidos.
+
+[[Armaduras]] · [[Defesa]] · [[Magia]] · [[Elementos]]

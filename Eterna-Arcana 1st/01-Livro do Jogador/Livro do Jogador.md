@@ -14,3 +14,5 @@ Entretanto, Eterna-Arcana surge como uma evolução dessa ideia, sendo um sistem
 [[Magia]]
 [[Bestiário]]
 [[Ofícios]]
+
+> Para acompanhar decisões ainda em desenvolvimento: [[Desenvolvimento]].

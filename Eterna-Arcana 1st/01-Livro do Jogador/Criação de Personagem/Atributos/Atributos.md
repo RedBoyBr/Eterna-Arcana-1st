@@ -4,7 +4,28 @@ Atributos são características das criaturas que definem suas qualidades físic
 
 Os atributos são Constituição, Destreza, Força, Inteligência e Vontade, e variam de 0 a 20.
 
-Cada atributo também concede um bônus, que é utilizado em testes. Esse bônus é determinado pelo valor do atributo, aumentando ou diminuindo a cada 2 pontos em relação a 10. Um atributo com valor 10 concede bônus 0. Para cada 2 pontos acima de 10, o bônus aumenta em +1, e para cada 2 pontos abaixo de 10, o bônus diminui em -1.
+### Função dos atributos (direção provisória)
+
+- Os atributos representam a aptidão natural. Concedem bônus reduzidos aos testes, sobretudo fora de combate.
+- O treinamento de uma [[Perícias|perícia]] oferece um bônus próprio, separado do bônus natural.
+- Em combate, os atributos terão menos influência numérica direta: não se presume que um atributo conceda automaticamente seu bônus aos ataques ou ao dano. A [[Maestria]] determina a competência técnica no uso de equipamentos.
+- O valor bruto do atributo continua relevante, principalmente para requisitos de equipamentos e manobras, capacidade de sustentar peso, resistência e outras consequências condicionais. Por exemplo, Força insuficiente para uma armadura pode reduzir os PM disponíveis ainda mais; Destreza insuficiente pode dificultar uma esquiva.
+- Atributos podem produzir efeitos relevantes mesmo quando aumentar um ponto não altera o bônus natural.
+- Vida, capacidade de carga, controle e requisitos mágicos podem depender dos atributos; fórmulas específicas ainda serão desenvolvidas.
+
+### Escala experimental de bônus naturais
+
+| Atributo | Bônus |
+| --- | ---: |
+| 0–3 | −2 |
+| 4–7 | −1 |
+| 8–12 | 0 |
+| 13–16 | +1 |
+| 17–20 | +2 |
+
+> [!note] Em desenvolvimento
+> Esta escala é a referência de trabalho por enquanto, não um limite definitivo. A proposta anterior de +1/−1 a cada 2 pontos em relação a 10 (intervalo −5 a +5) foi substituída como hipótese principal, mas permanece registrada em [[Progressão e economia de melhorias]]. O objetivo é manter o 3d6 e compensar os bônus menores com benefícios condicionais.
+
 ### Quais são?
 
 [[Constituição]]
@@ -13,6 +34,4 @@ Cada atributo também concede um bônus, que é utilizado em testes. Esse bônus
 [[Inteligência]]
 [[Vontade]]
 
-
-
-> Em desenvolvimento: a escala de bônus apresentada é provisória e será revisada para reduzir o impacto dos atributos em relação ao D&D.
+[[Progressão do personagem]] · [[Testes e dificuldades]] · [[Requisitos de equipamentos e Pontos de Movimento]]
