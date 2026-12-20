@@ -2,7 +2,15 @@
 
 Perícias representam áreas específicas de conhecimento ou prática nas quais uma criatura possui maior habilidade. Elas são utilizadas para realizar ações mais especializadas, como se mover em silêncio, analisar pistas ou interagir com outras criaturas.
 
-Cada perícia está associada a um atributo, e ao realizar um teste de perícia, utiliza-se o bônus desse atributo. Em alguns casos, o personagem pode possuir treinamento na perícia, aumentando ainda mais sua eficácia.
+Cada perícia está associada a um atributo. Em um teste de perícia, soma-se ao 3d6 o bônus natural reduzido do atributo correspondente e o bônus próprio de treinamento daquela perícia.
+
+**Teste de perícia = 3d6 + bônus do atributo + bônus da perícia**, além de outros modificadores aplicáveis.
+
+Cada perícia terá progressão individual. Treinar Medicina não melhora automaticamente História, por exemplo, ainda que ambas usem Inteligência. O treinamento deve ser mais acessível em seus graus iniciais e progressivamente mais caro para bônus elevados. A reserva de evolução de perícias deve ser separada da de maestrias de combate para que investir em interpretação e exploração não sacrifique a evolução ofensiva ou defensiva.
+
+> Em desenvolvimento: os graus e custos exatos, bem como o limite de bônus, permanecem abertos. Exemplos de escalas e custos em [[Progressão e economia de melhorias]].
+
+[[Atributos]] · [[Progressão do personagem]] · [[Testes e dificuldades]]
 
 ### Quais são?
 
@@ -16,7 +24,7 @@ Cada perícia está associada a um atributo, e ao realizar um teste de perícia,
 [[Intimidação]]
 [[Intuição]]
 [[Investigação]]
-[[Lidar com Animais]]
+[[Lidar com animais]]
 [[Medicina]]
 [[Natureza]]
 [[Percepção]]

@@ -1,1 +1,12 @@
+# Equipamentos
+
+- Armas, armaduras, escudos, vestimentas, ferramentas e equipamentos mágicos possuem propriedades próprias.
+- Equipamentos influenciam os custos das ações e/ou a disponibilidade de PM.
+- Atributos podem definir requisitos mínimos e ideais quando apropriado ao equipamento (modelo híbrido seletivo, ainda em desenvolvimento).
+- A maestria é específica de grupos delimitados de equipamentos semelhantes. O uso sem maestria é possível quando os requisitos do equipamento permitem, mas não concede seus benefícios técnicos.
+
+[[Armaduras]] · [[Escudos]] · [[Maestria]] · [[Movimento]] · [[Tipos e origens de dano]]
+
 > Em desenvolvimento: [[99-Desenvolvimento/Requisitos de equipamentos e Pontos de Movimento|Proposta de requisitos de equipamentos e Pontos de Movimento]].
+
+[[Redução de dano e defesas - pendências]]

@@ -22,3 +22,9 @@ Ao cumprir esse requisito, o personagem pode abandonar a progressão separada da
 Essa escolha é **permanente**. Uma vez adotada a classe exclusiva, o personagem não pode retornar à progressão individual das classes de origem nem adquirir outra multiclasse.
 
 Por exemplo, o **Guerreiro Arcano** é uma classe exclusiva derivada da combinação entre [[Guerreiro]] e [[Feiticeiro]]. Um personagem com três níveis em cada uma dessas classes pode continuar desenvolvendo a multiclasse comum ou escolher o caminho do Guerreiro Arcano. Caso faça essa escolha, seus seis níveis anteriores passam a representar o primeiro nível da classe exclusiva, e os próximos níveis seguem exclusivamente a progressão do Guerreiro Arcano, até seu nível 15.
+
+### Progressão pessoal e de classe
+
+A progressão das habilidades e caminhos de classe é separada da [[Progressão do personagem|progressão pessoal]] (atributos, perícias e maestrias). A proposta de marcos para habilidades e ramificações das classes principais continua nos níveis 3, 5, 8, 12, 15 e 18. As habilidades e caminhos de cada classe serão escritos em suas respectivas notas; os marcos das classes exclusivas precisam de adaptação à progressão de até 15 níveis.
+
+A progressão pessoal utiliza o nível total do personagem, evitando concessões duplicadas pela multiclasse. A distribuição e os marcos exatos de pontos de evolução serão definidos no balanceamento.

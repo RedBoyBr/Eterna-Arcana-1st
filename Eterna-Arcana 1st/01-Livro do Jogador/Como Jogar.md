@@ -2,7 +2,7 @@ Eterna-Arcana é um jogo de interpretação de papéis, também conhecido como R
 
 O jogo acontece através da conversa. O Mestre descreve o ambiente, as situações e os desafios, e os jogadores dizem o que seus personagens fazem, interagindo com o que foi apresentado. Em algumas situações, será necessário o uso de testes para determinar o resultado das ações.
 
-Esses testes representam uma tentativa de realizar uma ação. O resultado da rolagem, somado aos atributos e/ou habilidades do personagem, define se a ação foi bem-sucedida ou não.
+Esses testes representam uma tentativa de realizar uma ação. O resultado da rolagem, somado aos modificadores aplicáveis (como bônus de atributo, perícia ou maestria), é comparado à dificuldade do teste ou ao resultado de outra criatura. A margem dessa comparação determina o grau de sucesso ou falha.
 
 Tudo o que foi descrito até aqui representa a base do jogo e será o mais utilizado durante as partidas. Ainda assim, essas regras podem ser adaptadas ou modificadas pelo Mestre, de acordo com o estilo da mesa.
 A rolagem padrão para testes é 3d6. O d20 é utilizado principalmente em determinadas rolagens de dano e sorteios de listas, sendo menos frequente.
@@ -22,3 +22,13 @@ A escrita dos dados é padronizada. Ela utiliza a forma “XdY”, onde X repres
 Por exemplo, 2d6 significa rolar dois dados de seis faces.
 
 Em Eterna-Arcana, são utilizados seis tipos de dados: d4, d6, d8, d10, d12 e d20.
+
+### Testes (resumo de trabalho)
+
+- Dificuldades de referência: 3–6 muito fácil; 7–10 fácil; 11–13 normal; 14–16 difícil; 17–18 muito difícil.
+- Igualar ou superar a dificuldade é sucesso. Superá-la por 5 ou mais é sucesso crítico; ficar 5 ou mais abaixo é falha crítica.
+- Resultado natural 18 melhora o grau em uma categoria; resultado natural 3 piora em uma categoria. Os demais resultados seguem a margem.
+- O Mestre pode conceder sucesso parcial com uma complicação, conforme a situação, sem margem obrigatória.
+- Quando há oposição ativa, ambas as criaturas realizam testes. No combate, uma criatura pode optar por não gastar PM em uma defesa ativa, restando sua proteção passiva.
+
+[[Testes e dificuldades]] · [[Graus de sucesso]] · [[Testes disputados]] · [[Combate]]

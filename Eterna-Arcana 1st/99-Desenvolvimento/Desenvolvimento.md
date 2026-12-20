@@ -3,3 +3,9 @@
 Esta seção reúne propostas, hipóteses de balanceamento e decisões ainda não consolidadas nas regras do Eterna-Arcana.
 
 - [[Requisitos de equipamentos e Pontos de Movimento]] — proposta de requisitos de atributos, penalidades de equipamento e interação com maestrias.
+
+- [[Progressão e economia de melhorias]] — propostas de escalas, pontos, custos e distribuição de evolução; inclui registro da escala anterior de atributos.
+- [[Redução de dano e defesas - pendências]] — alternativas e escolhas ainda abertas para a próxima etapa de combate.
+- [[Decisões de desenvolvimento - dezembro de 2026]] — referência das decisões registradas e próximos passos.
+
+As regras acordadas, ainda em redação bruta, foram distribuídas em suas respectivas notas no Livro do Jogador, Sistemas e Equipamentos. Os números e mecânicas experimentais permanecem explicitamente sinalizados.

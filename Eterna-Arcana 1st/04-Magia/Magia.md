@@ -9,3 +9,5 @@ A magia consiste na manipulação da [[Mana]] para produzir efeitos específicos
 [[Círculos Mágicos]]
 [[Magias Nativas]]
 
+[[Tipos e origens de dano]]
+[[Guarda Aberta]]

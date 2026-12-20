@@ -20,3 +20,6 @@ No fim, o mais importante é encontrar um equilíbrio entre experimentar novas i
 
 [[Atributos]]
 [[Maestria]]
+
+[[Perícias]]
+[[Progressão do personagem]]
