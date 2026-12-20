@@ -10,3 +10,5 @@ Um ataque com adaga custa 2 pontos, enquanto um ataque com uma espada comum cust
 [[Ações]]
 [[Equipamentos]]
 [[Maestria]]
+
+> Em desenvolvimento: [[99-Desenvolvimento/Requisitos de equipamentos e Pontos de Movimento|Proposta de requisitos de equipamentos e Pontos de Movimento]].
