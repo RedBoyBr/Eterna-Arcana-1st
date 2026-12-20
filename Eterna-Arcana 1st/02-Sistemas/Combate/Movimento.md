@@ -22,3 +22,5 @@ A contagem de repetições acompanha o ciclo de uso de PM entre turnos. Reinici�
 [[Ações]] · [[Equipamentos]] · [[Maestria]] · [[Defesa]]
 
 > Em desenvolvimento: [[99-Desenvolvimento/Requisitos de equipamentos e Pontos de Movimento|Proposta de requisitos de equipamentos e Pontos de Movimento]].
+
+A condição [[Guarda Aberta]] aumenta o custo das ações que utilizam equipamentos em 1 PM; o acréscimo se soma ao aumento por repetição. Os custos iniciais de defesa estão em [[Defesa]].

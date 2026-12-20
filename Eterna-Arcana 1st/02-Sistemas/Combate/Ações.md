@@ -7,3 +7,5 @@ Ações específicas podem causar estados como [[Guarda Aberta]] ou comprometer 
 [[Ataques]]
 [[Defesa]]
 [[Movimento]]
+
+A ação **Fechar a Guarda** é uma proposta em teste com custo base inicial de 1 PM. A janela em que pode ser utilizada ainda precisa ser definida. Veja [[Guarda Aberta]].

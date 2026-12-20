@@ -1,10 +1,20 @@
 # Guarda Aberta
 
-Condição de combate reutilizável que representa uma postura defensiva comprometida.
+Condição de combate reutilizável que representa uma postura defensiva comprometida (também chamada de guarda baixa).
 
 ## Efeito
 
-A proteção passiva permanece existente, porém tem eficácia reduzida. A criatura fica mais suscetível a dano. A magnitude exata da penalidade será definida após a fórmula de redução das armaduras; não se presume que toda proteção seja anulada.
+Penalidades de trabalho:
+
+| Característica | Penalidade |
+| --- | ---: |
+| Ações que utilizam equipamentos | +1 PM |
+| Rolagens de defesa ativa (esquivar, aparar e defender) | −1 |
+| Defesa passiva | −2 |
+
+A proteção passiva permanece existente, mas fica menos eficaz. A penalidade na DP é considerada antes da comparação com o ataque. A proteção não é automaticamente anulada.
+
+A penalidade de +1 PM para equipamentos se soma à regra de custo crescente por repetição. Esquivar não recebe esse acréscimo apenas por estar de Guarda Aberta, mas sofre o −1 na rolagem. O custo adicional de reposicionamento após falhar ao aparar foi removido.
 
 ## Aplicações
 
@@ -17,6 +27,6 @@ A proteção passiva permanece existente, porém tem eficácia reduzida. A criat
 
 Por padrão, a condição permanece até a criatura restabelecer (fechar) sua guarda. Efeitos que reabrem a guarda constantemente podem reaplicá-la. Caso uma ação ou efeito exija duração maior, impedimento de recuperação ou outra duração específica, isso deve constar em sua descrição.
 
-> A definir: como fechar a guarda (ação, recuperação natural ou combinação), custo em PM, possibilidade de fechar fora do turno, tratamento de novas aplicações e intensidade da penalidade. A recuperação automática no início do turno e não acúmulo foram sugeridos, não aprovados como regra.
+> Proposta para teste: ação Fechar a Guarda por 1 PM; novas aplicações não acumulam indefinidamente as penalidades. Ainda falta confirmar quando a ação pode ser utilizada, como lidar com reaplicações/durações e se existe recuperação automática. Não presumir que a Guarda Aberta desaparece no início do turno.
 
 [[Defesa]] · [[Ataques]] · [[Ações]] · [[Movimento]] · [[Redução de dano e defesas - pendências]]

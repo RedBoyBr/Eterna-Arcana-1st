@@ -26,10 +26,43 @@ Exemplos de propriedades possíveis, ainda não regras: capacete protege contra 
 - Requisito mínimo e ideal de atributo, quando aplicáveis.
 - Resistências, vulnerabilidades e propriedades específicas.
 
-Cada armadura pode apresentar uma eficácia diferente contra tipos e origens de dano. A possibilidade de utilizar uma defesa passiva base com modificadores condicionais em vez de um valor para cada tipo de dano é uma proposta de simplificação.
+Cada armadura possui uma defesa passiva base e níveis de proteção por tipo de dano: nenhuma, baixa, média ou alta. A origem do dano também pode influenciar a aplicabilidade de uma proteção conforme as propriedades do equipamento. A Destreza não é somada automaticamente à defesa passiva. A tabela de redução percentual e a regra de anulação para armaduras médias e pesadas estão em [[Defesa#Defesa passiva]].
 
 O peso reduz os PM disponíveis mesmo quando a criatura atende aos requisitos ideais. A falta de Força pode gerar perda adicional. Ver [[Requisitos de equipamentos e Pontos de Movimento]].
 
-> A definir: lista de armaduras e peças, compatibilidade, valores de proteção, custos, peso, resistências e fórmula de redução de dano. A separação entre Defesa Passiva e Absorção de Dano ainda é apenas uma possibilidade em estudo.
+## Catálogo inicial (protótipo)
+
+Os valores abaixo constituem uma referência provisória para testes, não uma tabela definitiva. As categorias e nomes são inspirados em equipamentos medievais de fantasia; a matemática é própria do sistema.
+
+| Equipamento | Categoria | Defesa passiva | Perda de PM |
+| --- | --- | ---: | ---: |
+| Vestimentas comuns | Vestimenta | 3 | 0 |
+| Gibão acolchoado | Leve | 6 | 1 |
+| Armadura de couro | Leve | 7 | 1 |
+| Couro reforçado | Leve | 8 | 2 |
+| Armadura de escamas | Média | 9 | 3 |
+| Cota de malha | Média | 10 | 3 |
+| Peitoral | Média | 11 | 3 |
+| Meia armadura de placas | Pesada | 12 | 4 |
+| Armadura de placas | Pesada | 13 | 5 |
+
+### Exemplo de ficha: cota de malha (protótipo)
+
+Categoria média; DP 10; perda de 3 PM. Eficácia provisória:
+
+| Tipo | Proteção |
+| --- | --- |
+| Cortante | Alta |
+| Perfurante | Média |
+| Concussão | Baixa |
+| Térmico | Baixa |
+| Elétrico | Nenhuma |
+| Corrosivo | Baixa |
+| Arcano | Nenhuma |
+| Psíquico | Nenhuma |
+
+Um ataque falhando por 5 ou mais contra sua DP, com dano cortante, pode ter seu dano integralmente anulado pela proteção alta de uma armadura média. Um ataque de natureza psíquica não recebe redução dessa cota de malha, independentemente da margem. Os níveis de proteção da tabela são hipóteses de balanceamento de jogo, não uma classificação histórica.
+
+> A definir: fichas dos demais equipamentos e complementos, compatibilidade, requisitos concretos, peso, custos e proteções por tipo/origem. Avaliar a frequência das reduções/anulações e a economia de PM com as diferentes armaduras.
 
 [[Equipamentos]] · [[Escudos]] · [[Defesa]] · [[Tipos e origens de dano]] · [[Redução de dano e defesas - pendências]]

@@ -14,20 +14,22 @@ Registro de continuidade das discussões de design até 20/12/2026. A redação 
 | Graus | Margem de ±5 para críticos; 18/3 natural melhora/piora um grau; sucessos parciais a critério do Mestre. | [[Graus de sucesso]] |
 | Disputa | Rolagem contra rolagem; sem defesa ativa no combate, vale a proteção passiva. | [[Testes disputados]] |
 | PM | Recuperação no início do próprio turno; reações usam PM restantes; repetição cumulativa +1, inclusive defesas. | [[Movimento]] |
-| Defesa ativa | Uma por ataque; sucesso anula dano ao personagem; falha abre a guarda. Escudo obrigatório para Defender e maestria para Aparar. | [[Defesa]] |
-| Aparar | Falha implica custo adicional de PM para ações com aquela arma, além de abrir a guarda. | [[Defesa#Aparar]] |
-| Guarda Aberta | Condição reutilizável, reduz a eficácia defensiva até fechar a guarda; efeitos específicos podem prolongar ou reaplicar. | [[Guarda Aberta]] |
-| Armaduras | Vestimentas, leves, médias, pesadas; principais + complementos; peso reduz PM, Força insuficiente pode reduzir mais; propriedades por equipamento. | [[Armaduras]] |
+| Defesa ativa | Uma por ataque; sucesso ao Esquivar/Aparar anula dano; Defender reduz pela Resistência fixa do escudo; falha abre a guarda. Escudo obrigatório para Defender e maestria para Aparar. Custos de referência 2/2/3 PM (Defender/Aparar/Esquivar). | [[Defesa]] |
+| Aparar | Falha apenas abre a guarda, sem custo adicional de reposicionamento. | [[Defesa#Aparar]] |
+| Guarda Aberta | +1 PM nas ações com equipamento, −1 nas defesas ativas e −2 na defesa passiva; persiste até fechar a guarda, salvo efeitos específicos. | [[Guarda Aberta]] |
+| Armaduras | Vestimentas, leves, médias, pesadas; principais + complementos, peso reduz PM. DP de 3–13 no catálogo experimental; redução percentual baseada em margem e nível de proteção por tipo. Armaduras médias/pesadas com proteção alta anulam dano em margem defensiva ≥5. | [[Armaduras]] · [[Defesa]] |
+| Escudos | Resistência reduz dano em valor fixo após sucesso em Defender; pode anular; durabilidade separada ainda em estudo. | [[Escudos]] |
+| Vida e Mana | Vida máxima, Mana máxima e Recuperação de mana por classe. Mana recuperada no início do turno; vida recuperada por recursos, descanso ou 1 dado por dia sem descanso. | [[Vida]] · [[Mana]] |
 | Dano | Cortante, perfurante, concussão, térmico, elétrico, corrosivo, arcano e psíquico; distinção de natureza e origem mágica/mundana. | [[Tipos e origens de dano]] |
 
 ## Hipóteses e questões abertas
 
 - [[Progressão e economia de melhorias]]: bônus e limites definitivos, custo de treinamento, marcos e pontos de evolução.
 - [[Requisitos de equipamentos e Pontos de Movimento]]: aplicação seletiva dos requisitos mínimo e ideal, valores de peso e perda de PM.
-- [[Redução de dano e defesas - pendências]]: fórmula de proteção e redução, empate, Guarda Aberta, escudos, reação, custos defensivos, efeitos de críticos.
+- [[Redução de dano e defesas - pendências]]: balanceamento da fórmula escolhida, catálogo de armas e equipamentos, empate, momento da reação, fechamento da guarda, efeitos dos críticos, escudos e durabilidade, valores de recursos e testes de combate.
 
 ## Próximo foco
 
-Definir o funcionamento concreto da proteção e da redução de dano a partir das armaduras e tipos de dano já escolhidos. Depois, completar os custos das defesas, recuperação de guarda, armas, Vida e Mana, e balancear maestrias e a economia de progressão.
+Definir o catálogo de armas e os ataques (dano, custos, requisitos, tipos e ataques pesados), fechar as regras ainda abertas de reação, empate, críticos e recuperação da guarda, e montar protótipos de combate. Depois balancear Vida, Mana, PM, equipamentos, maestrias e a economia de progressão.
 
 [[Desenvolvimento]] · [[Livro do Jogador]] · [[Combate]] · [[Equipamentos]]

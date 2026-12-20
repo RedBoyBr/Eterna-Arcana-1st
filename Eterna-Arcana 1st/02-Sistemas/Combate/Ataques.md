@@ -3,8 +3,8 @@
 - O ataque é uma ação que consome PM. Seu custo depende do equipamento e da ação escolhida; repetições aumentam o custo cumulativamente. Ver [[Movimento]].
 - O ataque padrão utiliza uma rolagem de 3d6 com os modificadores aplicáveis (por exemplo, maestria).
 - O alvo pode tentar uma defesa ativa se possuir e decidir gastar os PM necessários. Nesse caso, há uma disputa de rolagens.
-- Defesa ativa bem-sucedida: nenhum dano ao personagem. Se falhar ou não for realizada, calcula-se o dano com a defesa passiva e, quando aplicável, a condição de [[Guarda Aberta]].
-- A proteção passiva determina se o dano bruto atravessa a proteção ou sofre redução. Consultar [[Defesa]]; a fórmula de redução e efeitos de crítico ainda não foram escolhidos.
+- Esquivar ou aparar com sucesso anula o dano; Defender com escudo reduz o dano em sua Resistência fixa, podendo anulá-lo. Se a reação falhar, não for realizada ou o escudo deixar dano restante, calcula-se a proteção passiva aplicável. A falha em uma defesa ativa também causa [[Guarda Aberta]].
+- A proteção passiva reduz o dano conforme a margem defensiva e a proteção contra o tipo/origem do dano, podendo anulá-lo em ataques que falham por 5 ou mais contra armaduras médias/pesadas de proteção alta. Consultar [[Defesa#Defesa passiva]]. Os efeitos de críticos ofensivos e extremos naturais continuam em desenvolvimento.
 - Ataques têm tipo e origem de dano. Ver [[Tipos e origens de dano]].
 
 ## Ataques pesados (ideia de trabalho)

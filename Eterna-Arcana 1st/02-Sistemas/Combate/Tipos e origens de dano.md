@@ -31,6 +31,6 @@ Os elementos da mana são distintos dos tipos de dano. Nem toda magia produz dan
 
 ## Interação com proteção
 
-A distinção permite que armaduras, itens e efeitos tenham propriedades específicas contra tipos de dano ou contra uma origem, interferindo no cálculo do dano final. Uma armadura pode proteger melhor contra cortes que contra impactos, por exemplo. Os valores e a fórmula de interação ainda serão definidos.
+A distinção permite que armaduras, itens e efeitos tenham propriedades específicas contra tipos de dano ou contra uma origem, interferindo no cálculo do dano final. Uma armadura pode proteger melhor contra cortes que contra impactos, por exemplo. A fórmula de trabalho usa níveis de proteção por tipo e percentuais definidos pela margem entre o ataque e a DP (ver [[Defesa#Defesa passiva]]). Os valores específicos de cada equipamento e efeitos de origem ainda serão balanceados.
 
 [[Armaduras]] · [[Defesa]] · [[Magia]] · [[Elementos]]
