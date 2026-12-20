@@ -11,14 +11,14 @@
             "id": "b2b0738d48cdf700",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "split-diff-view",
               "state": {
-                "file": "01-Livro do Jogador/Criação de Personagem/Classes/Classes.md",
-                "mode": "source",
-                "source": false
+                "aFile": "Eterna-Arcana 1st/01-Livro do Jogador/Criação de Personagem/Raças/Locathah.md",
+                "bFile": "Eterna-Arcana 1st/01-Livro do Jogador/Criação de Personagem/Raças/Locathah.md",
+                "aRef": ""
               },
-              "icon": "lucide-file",
-              "title": "Classes"
+              "icon": "diff",
+              "title": "Diff: Locathah  (Working Tree)"
             }
           }
         ]
@@ -200,6 +200,22 @@
   },
   "active": "b2b0738d48cdf700",
   "lastOpenFiles": [
+    "01-Livro do Jogador/Criação de Personagem/Raças/Raças.md",
+    "99-Desenvolvimento/Requisitos de equipamentos e Pontos de Movimento.md",
+    "99-Desenvolvimento/Desenvolvimento.md",
+    "01-Livro do Jogador/Criação de Personagem/Raças/Plasmóide.md",
+    "01-Livro do Jogador/Criação de Personagem/Raças/Locathah.md",
+    "01-Livro do Jogador/Criação de Personagem/Raças/Humano.md",
+    "01-Livro do Jogador/Criação de Personagem/Raças/Goblin.md",
+    "01-Livro do Jogador/Criação de Personagem/Raças/Elfo.md",
+    "01-Livro do Jogador/Criação de Personagem/Raças/Celestial.md",
+    "01-Livro do Jogador/Criação de Personagem/Raças/Anaquim.md",
+    "01-Livro do Jogador/Criação de Personagem/Raças/Anão.md",
+    "01-Livro do Jogador/Como Jogar.md",
+    "01-Livro do Jogador/Fundamentos/Perícias/Acrobacia.md",
+    "01-Livro do Jogador/Fundamentos/Fundamentos.md",
+    "01-Livro do Jogador/Livro do Jogador.md",
+    "01-Livro do Jogador/Criação de Personagem/Classes/Classes.md",
     "07-Ofícios/Ofícios.md",
     "01-Livro do Jogador/Criação de Personagem/Criação de personagens.md",
     "02-Sistemas/Combate/Movimento.md",
@@ -210,7 +226,6 @@
     "02-Sistemas/Combate/Ações.md",
     "00-Painel/Eterna-Arcana.base",
     "Sem título.base",
-    "01-Livro do Jogador/Como Jogar.md",
     "03-Equipamentos/Equipamentos.md",
     "99-Desenvolvimento/Ferramentas.md",
     "01-Livro do Jogador/Criação de Personagem/Maestria/Grimórios",
@@ -221,21 +236,6 @@
     "03-Equipamentos/Itens",
     "03-Equipamentos/Armaduras",
     "03-Equipamentos/Armas",
-    "01-Livro do Jogador/Criação de Personagem/Classes/Classes.md",
-    "01-Livro do Jogador/Criação de Personagem/Classes/Bardo/Bardo.md",
-    "01-Livro do Jogador/Criação de Personagem/Classes/Multiclasses/Multiclasses.md",
-    "01-Livro do Jogador/Fundamentos/Fundamentos.md",
-    "01-Livro do Jogador/Criação de Personagem/Atributos/Atributos.md",
-    "01-Livro do Jogador/Criação de Personagem/Atributos/Constituição.md",
-    "01-Livro do Jogador/Criação de Personagem/Atributos/Destreza.md",
-    "01-Livro do Jogador/Criação de Personagem/Atributos/Força.md",
-    "01-Livro do Jogador/Criação de Personagem/Atributos/Inteligência.md",
-    "01-Livro do Jogador/Criação de Personagem/Atributos/Vontade.md",
-    "04-Magia/Mana/Mana.md",
-    "04-Magia/Mana/Elemental.md",
-    "04-Magia/Mana/Habilidades.md",
-    "01-Livro do Jogador/Livro do Jogador.md",
-    "01-Livro do Jogador/Criação de Personagem/Maestria/Maestria.md",
     "Sem título 1.canvas",
     "Sem título.canvas"
   ]
