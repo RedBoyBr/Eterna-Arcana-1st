@@ -1,16 +1,18 @@
 # Escudos
 
-Escudos são equipamentos que permitem realizar a ação de defesa ativa [[Defesa#Defender|Defender]]. O defensor precisa possuir um escudo utilizável e PM suficientes para a reação.
+Escudos são equipamentos que permitem realizar a ação de Defesa Ativa [[Defesa#Defender|Defender]]. O defensor precisa possuir um escudo utilizável e PM suficientes para a reação. Não se deve confundir Resistência do escudo com Defesa Absoluta (DA) ou Defesa Passiva (DP). O escudo não é uma armadura percentual nem anula automaticamente todo ataque bem-sucedido.
 
 ## Resistência
 
 Cada escudo possui um valor fixo de **Resistência**, que indica quanto dano consegue bloquear em uma defesa bem-sucedida.
 
-Dano restante = máximo entre 0 e (dano bruto − Resistência do escudo).
+O golpe precisa atingir a DA. Em um Defender bem-sucedido, aplica-se a redução após o cálculo do dano bruto (dobrado se crítico):
 
-Exemplo: um escudo de Resistência 5 bloqueando um ataque de 10 de dano deixa 5 de dano restante; se o dano for 5 ou inferior, ele é anulado. O dano restante ainda pode sofrer redução pela armadura, caso o ataque não tenha superado a DP e a proteção seja aplicável. A resistência fixa diferencia escudos da redução percentual das armaduras.
+**Dano restante = máximo entre 0 e (dano bruto − Resistência do escudo).**
 
-O custo base inicial de Defender é 2 PM (intervalo de 2–3 PM em estudo), favorecendo bloquear sucessivos ataques de menor dano. Aplicam-se o custo crescente de repetições e os efeitos da Guarda Aberta. Em uma falha, não se aplica a resistência do escudo.
+Exemplo: um escudo de Resistência 5 bloqueando um ataque de 10 de dano deixa 5 de dano restante; se o dano for 5 ou inferior, ele é anulado. O dano restante ainda pode sofrer redução percentual pela DP da armadura, caso o resultado do ataque não supere a DP e a proteção seja aplicável. Se o ataque superar a DP, a redução fixa do escudo bem-sucedido continua valendo. Caso a Resistência anule o dano, não há dano restante para a DP reduzir. A resistência fixa diferencia escudos da redução percentual das armaduras.
+
+O custo base inicial de Defender é 2 PM (intervalo de 2–3 PM em estudo), favorecendo bloquear sucessivos ataques de menor dano. Aplicam-se o custo crescente de repetições e os efeitos da Guarda Aberta. Em uma falha, não se aplica a Resistência do escudo e o defensor sofre [[Guarda Aberta]] (−2 na DP naquele ataque). Só uma defesa ativa pode ser realizada contra cada ataque. A Resistência não é uma reserva de pontos de durabilidade.
 
 ## Durabilidade
 

@@ -12,7 +12,7 @@ Penalidades de trabalho:
 | Rolagens de defesa ativa (esquivar, aparar e defender) | −1 |
 | Defesa passiva | −2 |
 
-A proteção passiva permanece existente, mas fica menos eficaz. A penalidade na DP é considerada antes da comparação com o ataque. A proteção não é automaticamente anulada.
+A proteção passiva permanece existente, mas fica menos eficaz. A penalidade na DP é considerada antes da comparação com o ataque. A proteção não é automaticamente anulada. As penalidades da condição não incluem redução da Defesa Absoluta (DA).
 
 A penalidade de +1 PM para equipamentos se soma à regra de custo crescente por repetição. Esquivar não recebe esse acréscimo apenas por estar de Guarda Aberta, mas sofre o −1 na rolagem. O custo adicional de reposicionamento após falhar ao aparar foi removido.
 

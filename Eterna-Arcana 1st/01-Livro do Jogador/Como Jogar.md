@@ -29,6 +29,8 @@ Em Eterna-Arcana, são utilizados seis tipos de dados: d4, d6, d8, d10, d12 e d2
 - Igualar ou superar a dificuldade é sucesso. Superá-la por 5 ou mais é sucesso crítico; ficar 5 ou mais abaixo é falha crítica.
 - Resultado natural 18 melhora o grau em uma categoria; resultado natural 3 piora em uma categoria. Os demais resultados seguem a margem.
 - O Mestre pode conceder sucesso parcial com uma complicação, conforme a situação, sem margem obrigatória.
-- Quando há oposição ativa, ambas as criaturas realizam testes. No combate, uma criatura pode optar por não gastar PM em uma defesa ativa, restando sua proteção passiva.
+- Quando há oposição ativa, ambas as criaturas realizam testes. No combate, o ataque precisa atingir a Defesa Absoluta (DA). Uma criatura pode gastar PM em uma defesa ativa ou depender apenas da Defesa Passiva (DP), que reduz o dano caso aplicável.
 
-[[Testes e dificuldades]] · [[Graus de sucesso]] · [[Testes disputados]] · [[Combate]]
+- Um ataque crítico causa o dobro do dano do ataque. Esquivar ou Aparar com sucesso anula o dano; Defender com escudo reduz o dano em sua Resistência fixa. A DP pode reduzir percentualmente o dano restante.
+
+[[Testes e dificuldades]] · [[Graus de sucesso]] · [[Testes disputados]] · [[Combate]] · [[Ataques]] · [[Defesa]] · [[Armas]]

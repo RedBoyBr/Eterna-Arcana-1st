@@ -31,6 +31,6 @@ Não possui uma faixa de margem obrigatória. O Mestre pode conceder um sucesso 
 
 ## Pendências
 
-Efeitos concretos dos graus em ataques, defesas, conjuração e outras ações específicas ainda serão definidos, assim como a interação dos resultados naturais de duas criaturas numa disputa. Não presumir dano crítico dobrado ou efeito automático de guarda aberta para toda falha crítica.
+Um ataque crítico que cause dano tem seu dano dobrado (ver [[Ataques]]). A referência do grau crítico ofensivo em combate (DA, DP ou resultado da defesa ativa), os efeitos de outros graus em ataques/defesas e conjuração e a interação dos resultados naturais das duas criaturas ainda serão definidos. Não presumir efeito automático de Guarda Aberta para toda falha crítica.
 
 [[Testes e dificuldades]] · [[Testes disputados]] · [[Ataques]] · [[Defesa]]

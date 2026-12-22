@@ -1,10 +1,26 @@
 # Defesa
 
-Há duas formas de lidar com um ataque: utilizar uma defesa ativa ou depender da proteção passiva.
+A resolução defensiva distingue três conceitos:
+
+| Conceito | Função |
+| --- | --- |
+| **Defesa Absoluta (DA)** | Valor necessário para acertar fisicamente um golpe. |
+| **Defesa Passiva (DP)** | Proteção que reduz o dano percentualmente conforme a margem defensiva e a eficácia contra o dano. |
+| **Defesa Ativa** | Categoria de ações defensivas que consomem PM: Esquivar, Defender e Aparar. Não possui sigla. |
+
+## Defesa Absoluta
+
+O ataque precisa igualar ou superar a DA para atingir o alvo. Se não alcançar esse valor, erra; não se calcula dano de armadura nem se exige defesa ativa contra um golpe que não atingiria o alvo.
+
+A DA é independente da DP. Uma armadura não torna o alvo fisicamente mais difícil de acertar apenas por ter maior proteção. A expressão anterior “Classe de Acerto (CA)” é substituída por **Defesa Absoluta (DA)**.
+
+> Valor de teste, não definitivo: DA 5 para um alvo comum, visível e em alcance adequado. Distância, cobertura, tamanho e visibilidade são possíveis fatores condicionais; ainda é necessário estabelecer a DA base, seus modificadores e interações com resultados naturais. Uma DA superior à DP pode impedir que a proteção passiva seja relevante naquele ataque.
+
+Ver [[Ataques]] para a ordem de resolução.
 
 ## Defesa ativa
 
-Esquivar, defender e aparar são ações que podem ser realizadas fora do próprio turno, mediante o gasto de PM disponíveis. O defensor realiza um teste disputado com o atacante.
+Esquivar, defender e aparar são ações que podem ser realizadas fora do próprio turno, mediante o gasto de PM disponíveis. O defensor realiza um teste disputado com o atacante. A defesa ativa não substitui a DA nem é somada à DP.
 
 - Só é permitido realizar **uma tentativa de defesa ativa por ataque**.
 - Esquivar e aparar com sucesso anulam o dano ao personagem. Defender com sucesso reduz o dano em um valor fixo determinado pelo escudo, podendo anulá-lo.
@@ -15,11 +31,11 @@ Esquivar, defender e aparar são ações que podem ser realizadas fora do própr
 
 ### Esquivar
 
-Defesa ativa pela mobilidade da criatura. Não depende de arma ou escudo. Destreza, limitações de mobilidade e armadura podem influenciar suas condições de uso. O sucesso anula o dano e a falha abre a guarda. A cada repetição, o custo aumenta.
+Defesa ativa pela mobilidade da criatura. Não depende de arma ou escudo. Destreza, limitações de mobilidade e armadura podem influenciar suas condições de uso. O sucesso anula o dano e a falha abre a guarda. A esquiva permite também deslocar-se lateralmente sem penalidade adicional pela movimentação lateral. Distância permitida, momento do deslocamento e interação com a reação por sair do alcance inimigo ainda precisam ser definidos. A cada repetição, o custo aumenta.
 
 ### Defender
 
-Defesa ativa que exige um [[Escudos|escudo]] utilizável. Em caso de sucesso, subtrai-se do dano bruto o valor de resistência do escudo, até o mínimo de 0. O dano restante é submetido à proteção passiva se o ataque não a superar e ela for aplicável ao tipo de dano. Falhar abre a guarda e não concede a redução do escudo. A forma de aplicar desgaste/durabilidade continua em desenvolvimento.
+Defesa ativa que exige um [[Escudos|escudo]] utilizável. Em caso de sucesso, subtrai-se do dano bruto (já dobrado, quando for um crítico) o valor de Resistência do escudo, até o mínimo de 0. O dano restante é submetido à proteção passiva se o ataque não a superar e ela for aplicável ao tipo de dano. Falhar abre a guarda e não concede a redução do escudo. A forma de aplicar desgaste/durabilidade continua em desenvolvimento.
 
 ### Aparar
 
@@ -29,7 +45,7 @@ Exemplo: aparar custa 2 PM. Se a primeira tentativa falhar, outra tentativa com 
 
 ## Defesa passiva
 
-Quando não se utiliza uma defesa ativa (por escolha, por falta de PM ou impossibilidade), quando ela falha ou quando Defender deixa dano restante, aplica-se a proteção passiva. Essa proteção pode vir de armaduras, roupas, proteção natural e efeitos mágicos passivos. Não é necessário rolar a defesa nem gastar PM para aplicar essa proteção.
+Em um ataque que tenha alcançado a DA, quando não se utiliza uma defesa ativa (por escolha, por falta de PM ou impossibilidade), quando ela falha ou quando Defender deixa dano restante, aplica-se a proteção passiva. Essa proteção pode vir de armaduras, roupas, proteção natural e efeitos mágicos passivos. Não é necessário rolar a defesa nem gastar PM para aplicar essa proteção.
 
 Modelo adotado para os primeiros testes, sujeito a balanceamento:
 
@@ -46,7 +62,7 @@ Modelo adotado para os primeiros testes, sujeito a balanceamento:
 | Alta | 50% | 75% |
 | Alta, com armadura média ou pesada | 50% | 100% |
 
-A última linha permite que um ataque que falhe por 5 ou mais frente à DP seja completamente anulado por uma armadura média ou pesada com proteção alta contra aquele dano. Trata-se da margem da falha crítica do **atacante** contra a proteção passiva, não de uma falha crítica do defensor. É uma exceção ao dano mínimo.
+A última linha permite que um ataque que tenha alcançado a DA, mas fique 5 ou mais abaixo da DP, seja completamente anulado por uma armadura média ou pesada com proteção alta contra aquele dano. Trata-se da margem da falha crítica do **atacante** contra a proteção passiva, não de uma falha crítica do defensor. É uma exceção ao dano mínimo.
 
 Cálculo de trabalho: dano final = dano restante × (1 − porcentagem de redução). Para reduções parciais de dano positivo, arredondar o dano final para baixo, com mínimo de 1. Se a redução for de 100%, ou se o dano já for 0 por outra defesa, o resultado é 0. O arredondamento e dano mínimo são convenções provisórias dos primeiros testes.
 

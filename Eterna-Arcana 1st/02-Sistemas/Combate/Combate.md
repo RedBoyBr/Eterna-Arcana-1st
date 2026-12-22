@@ -12,3 +12,8 @@
 
 [[Vida]]
 [[Mana]]
+
+[[Preparação de ataques]]
+[[Manobras de combate]]
+[[Armas]]
+[[Armas e ataques - balanceamento]]

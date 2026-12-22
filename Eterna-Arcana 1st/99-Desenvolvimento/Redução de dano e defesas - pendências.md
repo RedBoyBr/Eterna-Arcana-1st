@@ -7,9 +7,11 @@
 
 - [[Armaduras]] seguem o modelo modular híbrido (armadura principal + complementos). Catálogo inicial experimental com DP de 3 a 13 e perdas de 0 a 5 PM.
 - [[Tipos e origens de dano|Tipo e origem do dano]] são distintos e podem interferir nas propriedades defensivas.
-- Em [[Defesa#Defesa passiva]], se o ataque superar a DP, o dano passa integralmente pela proteção. Se igualar ou ficar abaixo dela, a margem defensiva e a proteção (nenhuma, baixa, média ou alta) determinam a redução percentual.
-- Em armaduras médias/pesadas com proteção alta aplicável, uma margem defensiva de 5 ou mais anula integralmente o dano. A aplicação desse efeito quando um 3 natural gera falha crítica sem margem suficiente ainda está em discussão.
-- Esquivar e Aparar bem-sucedidos anulam o dano; Defender bem-sucedido subtrai a Resistência fixa do [[Escudos|escudo]], até 0. O dano restante pode ser reduzido pela proteção passiva.
+- A [[Defesa#Defesa Absoluta|Defesa Absoluta (DA)]] determina se o golpe acerta; quando não a alcança, não há dano. A DA 5 é apenas a referência de teste.
+- Em [[Defesa#Defesa passiva]], se o ataque atingir a DA e superar a DP, o dano passa integralmente pela proteção. Se igualar ou ficar abaixo dela, a margem defensiva e a proteção (nenhuma, baixa, média ou alta) determinam a redução percentual.
+- Em armaduras médias/pesadas com proteção alta aplicável, uma margem defensiva de 5 ou mais anula integralmente o dano de um ataque que tenha atingido a DA. A aplicação desse efeito quando um 3 natural gera falha crítica sem margem suficiente ainda está em discussão.
+- Esquivar e Aparar bem-sucedidos anulam o dano; Defender bem-sucedido subtrai a Resistência fixa do [[Escudos|escudo]], até 0. O dano restante pode ser reduzido pela DP. Esquiva também permite deslocamento lateral sem penalidade adicional.
+- Ataques críticos dobram o dano; a classificação do crítico ofensivo ainda precisa ser definida para a interação DA/DP/defesa ativa.
 - Custos de referência: Defender 2 PM, Aparar 2 PM, Esquivar 3 PM. Sugeridos intervalos 2–3 PM, 2–3 PM e 3–4 PM, respectivamente.
 - [[Guarda Aberta]] aplica +1 PM em ações com equipamento, −1 nas rolagens de defesa ativa e −2 na DP. Persiste até fechar a guarda, salvo duração/efeito específico.
 - Aparar exige maestria. Não há mais penalidade adicional de reposicionamento após falhar ao aparar: apenas Guarda Aberta. Isso não elimina possíveis consequências de ataques pesados e outras ações.
@@ -32,17 +34,20 @@ A recuperação automática da guarda no início do turno foi sugerida anteriorm
 - [x] Estabelecer referências de custos defensivos e recursos de Vida/Mana por classe.
 - [ ] Finalizar como fechar a guarda: ação proposta de 1 PM, janela de uso, reaplicação e duração; confirmar não acúmulo de penalidades.
 - [ ] Definir declaração da defesa ativa (antes da rolagem, depois de conhecer o resultado do ataque e antes do dano, ou depois do dano); resolver empates em disputas.
-- [ ] Definir efeitos dos graus críticos de ataque e defesa, inclusive os resultados naturais das duas partes, e a relação entre falha crítica por 3 natural e anulação passiva.
-- [ ] Criar catálogo inicial de armas, com tipos/dados de dano, custos em PM, requisitos, manobras e grupos de maestria.
+- [x] Definir DA como requisito de acerto, distinta de DP e Defesa Ativa; dobrar dano crítico.
+- [ ] Fixar a DA padrão, seus modificadores e a referência do sucesso crítico ofensivo; definir demais efeitos dos graus críticos e naturais em disputas e anulação passiva.
+- [x] Definir famílias, métodos de ataque, propriedades, manobras básicas e preparação por arma.
+- [ ] Criar fichas concretas de armas, com dados de dano, custos em PM, alcance, requisitos, manobras e especializações. Ver [[Armas e ataques - balanceamento]].
 - [ ] Completar fichas de armaduras, escudos e peças modulares; propriedades por tipo/origem de dano, requisitos, pesos, custos, resistência e durabilidade.
 - [ ] Definir quais ataques cada defesa consegue evitar, testar custos e efeitos da Guarda Aberta e a resistência dos escudos.
 - [ ] Consolidar PM padrão, PM antes do primeiro turno, reinício dos contadores de repetição, identidade da mesma ação e iniciativa.
+- [ ] Fechar regras de distância por PM, saída de alcance e ataque de reação, interação com deslocamento de esquiva e preparação.
 - [ ] Definir valores de [[Vida]] e [[Mana]] por classe, multiclasse, recuperação, duração de turnos e recuperação fora de combate.
 - [ ] Testar a regra de arredondamento (dano final para baixo, mínimo de 1 em reduções parciais de dano positivo; 0 quando anulado).
 - [ ] Simular combate em diferentes situações: ataques pequenos repetidos, golpes pesados, magia, múltiplos inimigos e personagens especializados. Balancear defesa, dano, PM, Vida e Mana em conjunto.
 
 ## Próximo foco recomendado
 
-Construir o catálogo de armas e determinar como funcionam ataques básicos, pesados e críticos. Antes de fixar os valores de dano e Vida, fechar as regras de declaração de defesas, empate, fechamento da guarda e efeitos críticos. Depois, criar protótipos de personagens e testar o combate antes de fechar a progressão das maestrias e classes.
+Construir um conjunto de fichas de armas e definir a referência de críticos em relação à DA, DP e defesa ativa. Antes de fixar os valores de dano e Vida, fechar as regras de declaração de defesas, empate, fechamento da guarda, movimento e reação ao sair do alcance. Depois, criar protótipos de personagens e testar o combate antes de fechar a progressão das maestrias e classes.
 
 [[Desenvolvimento]] · [[Requisitos de equipamentos e Pontos de Movimento]] · [[Combate]] · [[Armaduras]] · [[Escudos]] · [[Vida]] · [[Mana]]

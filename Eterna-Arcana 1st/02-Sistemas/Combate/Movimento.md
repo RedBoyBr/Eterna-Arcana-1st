@@ -24,3 +24,12 @@ A contagem de repetições acompanha o ciclo de uso de PM entre turnos. Reinici�
 > Em desenvolvimento: [[99-Desenvolvimento/Requisitos de equipamentos e Pontos de Movimento|Proposta de requisitos de equipamentos e Pontos de Movimento]].
 
 A condição [[Guarda Aberta]] aumenta o custo das ações que utilizam equipamentos em 1 PM; o acréscimo se soma ao aumento por repetição. Os custos iniciais de defesa estão em [[Defesa]].
+
+## Deslocamento e alcance
+
+- A Esquiva permite deslocar-se lateralmente sem penalidade adicional por esse movimento. Ver [[Defesa#Esquivar]].
+- Quando uma criatura sai do alcance de ataque de um inimigo, esse inimigo pode utilizar uma reação para atacá-la. A reação utiliza os PM disponíveis; não é um ataque gratuito.
+- A distância de alcance depende da arma e do método de ataque, conforme sua ficha. A posição de cada criatura importa para a possibilidade de atacar e reagir.
+- A preparação de certos ataques pode ser conservada entre turnos, sem acumular PM; ver [[Preparação de ataques]].
+
+> A definir: distância por PM, corrida, terreno e alcance; quando a reação ao sair do alcance é resolvida; método permitido, custo, limites, condições, e se o deslocamento lateral da Esquiva é uma exceção à reação. A interação entre esquivar, ataque de reação e preparação não foi decidida.

@@ -17,7 +17,7 @@ O personagem utiliza uma armadura principal (ou vestimenta) responsável pela ma
 
 Peças complementares permitem propriedades condicionais e especializadas sem exigir o cálculo defensivo de cada região do corpo em toda jogada. Não precisam aumentar a defesa passiva geral, embora suas propriedades possam influenciar situações específicas.
 
-Exemplos de propriedades possíveis, ainda não regras: capacete protege contra atordoamento ou determinados críticos; manoplas dificultam desarmamento; grevas protegem contra manobras nas pernas; manto concede proteção ambiental ou mágica.
+Peças complementares podem afetar [[Manobras de combate]], especialmente Desarmar. Exemplos de propriedades possíveis, ainda não regras universais: capacete protege contra atordoamento ou determinados críticos; manoplas reforçadas dificultam desarmamento; grevas protegem contra determinadas tentativas de derrubar; botas especiais resistem a empurrões; manto concede proteção ambiental ou mágica.
 
 ## Características de cada armadura
 
@@ -26,7 +26,7 @@ Exemplos de propriedades possíveis, ainda não regras: capacete protege contra 
 - Requisito mínimo e ideal de atributo, quando aplicáveis.
 - Resistências, vulnerabilidades e propriedades específicas.
 
-Cada armadura possui uma defesa passiva base e níveis de proteção por tipo de dano: nenhuma, baixa, média ou alta. A origem do dano também pode influenciar a aplicabilidade de uma proteção conforme as propriedades do equipamento. A Destreza não é somada automaticamente à defesa passiva. A tabela de redução percentual e a regra de anulação para armaduras médias e pesadas estão em [[Defesa#Defesa passiva]].
+Cada armadura possui uma Defesa Passiva (DP) base e níveis de proteção por tipo de dano: nenhuma, baixa, média ou alta. A DP é diferente da Defesa Absoluta (DA), que determina o acerto. Se o ataque não atingir a DA, não se calcula redução pela armadura. A origem do dano também pode influenciar a aplicabilidade de uma proteção conforme as propriedades do equipamento. A Destreza não é somada automaticamente à defesa passiva. A tabela de redução percentual e a regra de anulação para armaduras médias e pesadas estão em [[Defesa#Defesa passiva]].
 
 O peso reduz os PM disponíveis mesmo quando a criatura atende aos requisitos ideais. A falta de Força pode gerar perda adicional. Ver [[Requisitos de equipamentos e Pontos de Movimento]].
 
@@ -61,7 +61,7 @@ Categoria média; DP 10; perda de 3 PM. Eficácia provisória:
 | Arcano | Nenhuma |
 | Psíquico | Nenhuma |
 
-Um ataque falhando por 5 ou mais contra sua DP, com dano cortante, pode ter seu dano integralmente anulado pela proteção alta de uma armadura média. Um ataque de natureza psíquica não recebe redução dessa cota de malha, independentemente da margem. Os níveis de proteção da tabela são hipóteses de balanceamento de jogo, não uma classificação histórica.
+Um ataque que atinja a DA, mas fique 5 ou mais abaixo de sua DP, com dano cortante, pode ter seu dano integralmente anulado pela proteção alta de uma armadura média. Um ataque de natureza psíquica não recebe redução dessa cota de malha, independentemente da margem. Os níveis de proteção da tabela são hipóteses de balanceamento de jogo, não uma classificação histórica.
 
 > A definir: fichas dos demais equipamentos e complementos, compatibilidade, requisitos concretos, peso, custos e proteções por tipo/origem. Avaliar a frequência das reduções/anulações e a economia de PM com as diferentes armaduras.
 
