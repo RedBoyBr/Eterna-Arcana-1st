@@ -7,7 +7,7 @@
 **Alcance à distância:** 6-18 m  
 **Empunhadura:** Uma mão  
 **Peso:** 1,5 kg  
-**Propriedades:** Longa, Arremessável  
+**Propriedades:** Arremessável  
 **Requisito mínimo:** Força 4  
 
 ## Métodos de ataque

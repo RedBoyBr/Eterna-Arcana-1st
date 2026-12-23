@@ -6,7 +6,7 @@
 **Alcance corpo a corpo:** 3 m  
 **Empunhadura:** —  
 **Peso:** 2,5 kg  
-**Propriedades:** Pesada, Longa  
+**Propriedades:** —  
 **Requisito mínimo:** Força 8  
 
 ## Métodos de ataque

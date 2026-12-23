@@ -4,32 +4,55 @@ Propriedades distinguem armas individuais independentemente da família de maest
 
 ## Catálogo de propriedades de trabalho
 
-| Propriedade | Efeito ou direção |
-| --- | --- |
-| Pesada | Impede Ataque Rápido. |
-| Ágil | Favorece ataques rápidos; benefício e requisito exatos a definir. |
-| Leve | Indica arma de manejo leve, adequada ao uso em uma mão e potencialmente a combinações de duas armas. A inspiração é a propriedade de D&D; efeitos de empunhar duas armas e PM ainda a definir. |
-| Acuidade | Inspiração na escolha entre Força e Destreza de D&D. Proposta para Eterna-Arcana: se uma regra de ataque/maestria permitir bônus de atributo, possibilitar Destreza em vez de Força; não concede bônus automático de atributo ao acerto ou dano, nem elimina requisitos de Força. Confirmar efeito. |
-| Duas mãos | Exige ambas as mãos para utilização na forma descrita. |
-| Versátil | Permite formas de empunhadura diferentes. |
-| Longa | Permite alcance corpo a corpo ampliado conforme ficha, especialmente em armas de haste, chicotes e correntes; alcance comum de 1,5 m. |
-| Arremessável | Permite uso por arremesso. Alcance e custo na ficha. |
-| Perfurante | A perfuração é um tipo de dano. Como propriedade adicional, só deve existir se tiver efeito próprio distinto do tipo de dano; efeito ainda a definir. |
-| Desequilibrada | Pode exigir reposicionamento após determinados ataques; custo e condição na ficha. |
-| Recarregável | Exige preparação/recarga em determinadas circunstâncias; custos específicos na ficha, regras compartilhadas aqui. |
-| Munição | Requer munição física apropriada ao realizar um disparo; consumir uma unidade por disparo é a referência de trabalho. A preparação já indicada na ficha determina os PM; não importar restrição de ataques por turno de D&D. |
-| Recarga Mágica (X Mana) | Armas rúnicas consomem X pontos de Mana a cada disparo, conforme a ficha. O custo não se refere a uma recarga que fornece vários disparos. |
-| Armado | O estado armado/preparado não é perdido por falta de concentração nem por ataques físicos. Esta é uma exceção à perda de preparo por dano. A proteção contra outros efeitos, uso de outro equipamento ou perda física da própria arma ainda precisa de confirmação. |
-| Rúnica | Funciona por runas; efeitos e consumo específicos na ficha. |
-| Flexível | Pode permitir manobras de controle; compatibilidade na ficha. |
+Propriedades existem quando acrescentam uma regra ao equipamento. Alcance, empunhadura, requisitos de Força e métodos disponíveis já pertencem à ficha; não precisam ser duplicados em uma propriedade.
 
-Pesada e Desequilibrada são propriedades diferentes. Uma arma pode ser pesada sem necessariamente exigir reposicionamento após todo ataque.
+| Propriedade | Efeito |
+| --- | --- |
+| Leve | Permite formar pares de ataques convencionais alternados com duas armas Leves, reduzindo o crescimento da penalidade de repetição. Ver regra abaixo. |
+| Acuidade | Quando uma maestria ou regra aplicável permitir bônus de atributo no acerto ou dano, permite escolher Força ou Destreza. Não concede bônus automático nem elimina requisitos de Força. |
+| Flexível | O adversário sofre −1 em seu teste de Aparar contra o ataque. Não altera Esquivar, Defender, DA ou DP. |
+| Desequilibrada | Após executar um Ataque Pesado com essa arma, o usuário adquire Guarda Aberta, ainda que acerte ou erre. A recuperação segue a condição geral. |
+| Arremessável | Permite uso por arremesso. Alcance, método e custo dependem da ficha. |
+| Munição | Exige munição apropriada ao disparar; consumir uma unidade por disparo é a referência de trabalho. |
+| Recarga Mágica (X Mana) | Armas rúnicas consomem X pontos de Mana a cada disparo, conforme a ficha. Não é pagamento por várias cargas. |
+| Armado | O estado armado/preparado não é perdido por falta de concentração nem por ataques físicos; exceção à perda de preparo por dano. Outros efeitos ou perda física da arma ainda precisam de confirmação. |
+
+Pesada, Longa, Duas mãos, Versátil e Perfurante deixam de ser propriedades: continuam descritos, conforme o caso, pelo tamanho, alcance, empunhadura, requisitos, métodos disponíveis ou tipo de dano. Armas sem método Rápido continuam sem ele. Ágil, Recarregável e Rúnica eram possibilidades em desenvolvimento e ficam reservadas para revisão apenas se acrescentarem regra própria; funcionamento por runas e custos de preparo existentes são preservados nas respectivas fichas.
+
+## Leve
+
+Para obter o benefício, o personagem deve empunhar simultaneamente duas armas com Leve, uma em cada mão, e atender aos requisitos de ambas. Cada ataque continua sendo uma ação e paga seu próprio custo base. Um par é formado por dois ataques convencionais consecutivos na sequência de ataques, um com cada arma; o segundo recebe a mesma penalidade de repetição do primeiro. O próximo par ou ataque isolado recebe +1 PM. O método pode ser diferente em cada ataque, desde que permitido pela arma.
+
+| Ordem dos ataques (alternando as mãos) | Acréscimo de repetição |
+| --- | ---: |
+| Primeiro e segundo | 0 PM |
+| Terceiro e quarto | +1 PM cada |
+| Quinto e sexto | +2 PM cada |
+| Sétimo e oitavo | +3 PM cada |
+
+Exemplo: dois ataques de custo base 2 com armas diferentes custam 2 + 2 PM; os próximos ataques alternados custam 3 + 3 PM. Alternar não concede ataques gratuitos nem reduz o custo base.
+
+Interpretação de trabalho para sequências irregulares: se a mesma arma for usada outra vez antes de completar o par, ou o ataque seguinte não for elegível, o ataque anterior conta como isolado e o próximo recebe o acréscimo de +1 PM. Se o novo ataque for elegível, pode iniciar outro par. Trocar armas não reinicia o contador nem completa um par com uma terceira arma; cada par usa as duas armas empunhadas quando iniciou. Um par de arremessos pode usar as duas armas originalmente prontas, mas reposição/empunhadura de novas armas ainda requer definição de custo. Não pressupor uso simultâneo de outra arma/escudo na mesma mão.
+
+A regra é uma exceção ao contador compartilhado de [[Movimento#Custos e repetição]], inicialmente para ataques convencionais. Ataques de oportunidade conservam o contador separado; eventual aplicação de Leve às reações ainda precisa de decisão. Custos de preparo, guarda aberta, manobras e outros modificadores aplicáveis não são eliminados. Para duas bestas leves, testar a exigência de mão livre para repor munição após disparar; as regras de duas cargas prontas e de recarga ainda não estão fechadas.
+
+## Acuidade
+
+A criatura escolhe o atributo (Força ou Destreza) para aquele ataque, quando a regra de maestria permitir seu bônus de acerto e/ou dano. A escolha não cria dois bônus nem permite aplicar simultaneamente ambos os atributos. O requisito mínimo da arma continua obrigatório. Valores de bônus, requisitos e graus permanecem no caminho de maestria.
+
+## Flexível
+
+A penalidade de −1 aplica-se somente à rolagem de Aparar do defensor; não concede bônus ao ataque, não modifica a margem crítica ofensiva nem ignora resistência do escudo ou proteção passiva. A Esquiva e Defender permanecem sem essa penalidade. Manobras continuam dependendo da ficha e de seus requisitos. Benefícios adicionais por maestria (inclusive eventual interação com Defender) são possibilidades futuras. O valor −1 é o ponto de partida de teste.
+
+## Desequilibrada
+
+A Guarda Aberta é aplicada ao usuário **após** a resolução do método Pesado, independentemente do resultado. Não constitui uma segunda penalidade de reposicionamento além da própria condição. Ataca com maior potencial de dano e assume o risco defensivo e o custo adicional nas ações seguintes aplicáveis. Benefícios específicos de maestria poderão evitar a consequência após o desbloqueio exigido. Não se presume que toda arma de duas mãos ou todo ataque pesado seja Desequilibrado.
 
 ## Preparação interrompida
 
 As propriedades definem o que acontece quando a preparação de um ataque é interrompida, agrupando armas com o mesmo comportamento. Armado é a primeira exceção expressamente definida pelo autor. A ficha da arma mantém os custos do preparo e indica a propriedade aplicável. O comportamento padrão segue [[Preparação de ataques]]; os demais nomes, efeitos e exceções das propriedades ainda serão definidos, sem criar novas regras definitivas nesta etapa.
 
-A ficha informa a empunhadura (por exemplo, Uma mão) conforme o modelo da Adaga; propriedades como Duas mãos ou Versátil podem indicar restrições e opções de uso.
+A ficha informa a empunhadura (Uma mão, Duas mãos ou Versátil) e o alcance de forma direta; não registrar esses campos novamente como propriedades.
 
 Os efeitos numéricos e compatibilidades específicos devem ser definidos nas fichas. Um novo efeito pode exigir determinada propriedade sem exigir que todas as armas daquela família a possuam.
 

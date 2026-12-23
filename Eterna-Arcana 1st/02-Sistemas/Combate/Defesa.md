@@ -39,7 +39,7 @@ Defesa ativa que exige um [[Escudos|escudo]] utilizável. Em caso de sucesso, su
 
 ### Aparar
 
-Defesa ativa feita com uma arma; exige [[Maestria]] correspondente. O sucesso anula o dano. Uma falha abre a guarda, **sem penalidade adicional de reposicionamento da arma**. A hipótese anterior de acrescentar um PM por reposicionamento após falhar foi descartada, pois tornava aparar excessivamente arriscado. Isso não altera consequências próprias de outras ações, como reerguer a arma após um ataque pesado.
+Defesa ativa feita com uma arma; exige [[Maestria]] correspondente. Contra o ataque de arma com [[Propriedades das armas#Flexível|Flexível]], o teste de Aparar sofre −1, sem alterar Esquivar ou Defender. O sucesso anula o dano. Uma falha abre a guarda, **sem penalidade adicional de reposicionamento da arma**. A hipótese anterior de acrescentar um PM por reposicionamento após falhar foi descartada, pois tornava aparar excessivamente arriscado. Isso não altera consequências próprias de outras ações, como reerguer a arma após um ataque pesado.
 
 Exemplo: aparar custa 2 PM. Se a primeira tentativa falhar, outra tentativa com a guarda aberta custa 4 PM (2 base + 1 repetição + 1 por utilizar equipamento com a Guarda Aberta), além da penalidade de −1 na rolagem defensiva. Ao resolver essa ação, a guarda se fecha se não for novamente aberta pela falha ou outro efeito.
 

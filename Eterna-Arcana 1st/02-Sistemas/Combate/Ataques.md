@@ -8,11 +8,11 @@ Os três métodos básicos são **Ataque Normal**, **Ataque Rápido** e **Ataque
 - Ataque Rápido: menor custo de PM; o dano ou precisão podem ser menores conforme a arma.
 - Ataque Pesado: maior compromisso de PM e dano, podendo exigir preparação ou causar consequências como Guarda Aberta, desvantagem ou reposicionamento da arma, conforme sua descrição.
 
-Cada arma define quais métodos permite, o dano (dados e tipo), alcance, custo de PM, propriedades, eventuais requisitos de preparação e consequências. A propriedade Pesada impede ataques rápidos. Bestas não têm Ataque Pesado, devido ao limite de potência do próprio equipamento. Os valores não são universais. [[Maestria|Maestrias]] podem melhorar a técnica, aumentar o dano (em vez de depender de bônus crescentes de acerto), reduzir custos ou evitar consequências específicas. Os aumentos de dano concretos serão balanceados.
+Cada arma define quais métodos permite, o dano (dados e tipo), alcance, custo de PM, propriedades, eventuais requisitos de preparação e consequências. Os métodos indisponíveis são omitidos da ficha; por exemplo, uma arma sem Rápido não pode utilizá-lo. Bestas não têm Ataque Pesado, devido ao limite de potência do próprio equipamento. Os valores não são universais. [[Maestria|Maestrias]] podem melhorar a técnica, aumentar o dano (em vez de depender de bônus crescentes de acerto), reduzir custos ou evitar consequências específicas. Os aumentos de dano concretos serão balanceados.
 
 ## Repetição de ataques
 
-A penalidade cumulativa de +1 PM por ataque convencional anterior no ciclo é compartilhada por todos os métodos, independentemente de arma, alvo ou técnica vinculada. Trocar de método não reinicia a penalidade. O contador de ataques de oportunidade é independente, conforme [[Movimento#Ataque de oportunidade]]. Preparo e execução são etapas do mesmo ataque; a contabilização quando atravessam ciclos ainda será definida.
+A penalidade cumulativa de +1 PM por ataque convencional anterior no ciclo é compartilhada por todos os métodos, independentemente de arma, alvo ou técnica vinculada. Trocar de método não reinicia a penalidade. [[Propriedades das armas#Leve|Leve]] permite que um par de ataques alternados com duas armas elegíveis compartilhe a mesma penalidade de repetição; não cria um segundo contador. O contador de ataques de oportunidade é independente, conforme [[Movimento#Ataque de oportunidade]]. Preparo e execução são etapas do mesmo ataque; a contabilização quando atravessam ciclos ainda será definida.
 
 ## Alcance à distância
 
@@ -26,6 +26,8 @@ A faixa de alcance da arma ou do método selecionado indica o mínimo e o máxim
 4. Esquivar ou Aparar com sucesso anula o dano. Defender com escudo com sucesso garante a redução fixa pela Resistência do escudo. Se a reação falhar, o alvo sofre [[Guarda Aberta]], que afeta inclusive a DP naquele ataque.
 5. Se o golpe não foi anulado, comparar o resultado final do ataque à DP efetiva (considerando modificadores, inclusive Guarda Aberta); uma margem ofensiva de 5 ou mais configura crítico. Calcular o dano bruto. Um ataque crítico causa **o dobro do dano do ataque** (interpretação de trabalho: dobrar o valor do dano rolado e seus modificadores pertinentes antes das reduções, não rolar dados adicionais). Um Defender bem-sucedido subtrai sua Resistência fixa desse valor, até o mínimo de 0.
 6. Caso reste dano, aplicar a redução percentual da [[Defesa#Defesa passiva|Defesa Passiva (DP)]] quando aplicável, arredondando o dano final para cima. Armaduras médias/pesadas com proteção alta podem anular o dano quando a margem defensiva for de 5 ou mais, desde que o golpe tenha atingido a DA.
+
+Após executar um Ataque Pesado com uma arma [[Propriedades das armas#Desequilibrada|Desequilibrada]], o atacante sofre Guarda Aberta, inclusive se errar. Contra um ataque de arma [[Propriedades das armas#Flexível|Flexível]], o defensor sofre −1 especificamente no teste de Aparar; isso não modifica o resultado da rolagem ofensiva nem a defesa passiva.
 
 O modelo geral de [[Graus de sucesso]] continua adotado. Para a margem crítica ofensiva, **a referência é a DP, não a DA nem a rolagem de defesa ativa**. A DA continua sendo o requisito mínimo para acertar. Uma margem defensiva de 5 ou mais frente à DP é usada para absorção, não para dobrar o dano. A relação dos extremos naturais com a DA, a defesa disputada e a anulação passiva ainda precisa ser fechada.
 

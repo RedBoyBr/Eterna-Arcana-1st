@@ -7,7 +7,7 @@
 **Alcance à distância:** 6-18 m  
 **Empunhadura:** Versátil  
 **Peso:** 2 kg  
-**Propriedades:** Longa, Arremessável  
+**Propriedades:** Arremessável  
 **Requisito mínimo:** Força 6  
 
 ## Métodos de ataque

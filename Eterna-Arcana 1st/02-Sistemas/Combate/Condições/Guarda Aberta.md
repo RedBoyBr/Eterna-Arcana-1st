@@ -19,7 +19,7 @@ A penalidade de +1 PM para equipamentos se soma à regra de custo crescente por 
 ## Aplicações
 
 - Falha em defesa ativa (inclusive no ataque que causou a falha).
-- Ataques pesados ou manobras que exponham a criatura.
+- Ataques pesados de armas com [[Propriedades das armas#Desequilibrada|Desequilibrada]], após executar o ataque mesmo que erre, ou outras manobras que expressamente exponham a criatura.
 - Falhas em determinadas ações, conjurações, perdas de equilíbrio e outras situações descritas em suas regras.
 - A condição pode ser imposta pelo adversário. Nem toda falha ou falha crítica precisa causá-la: deve fazer sentido para a ação.
 

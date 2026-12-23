@@ -6,7 +6,7 @@
 **Alcance corpo a corpo:** 4,5 m  
 **Empunhadura:** Duas mãos  
 **Peso:** 5 kg  
-**Propriedades:** Pesada, Longa  
+**Propriedades:** —  
 **Requisito mínimo:** Força 10  
 
 ## Métodos de ataque

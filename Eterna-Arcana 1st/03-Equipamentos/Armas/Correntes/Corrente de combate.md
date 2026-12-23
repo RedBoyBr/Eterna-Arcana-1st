@@ -6,7 +6,7 @@
 **Alcance corpo a corpo:** 3 m  
 **Empunhadura:** Duas mãos  
 **Peso:** 2,5 kg  
-**Propriedades:** Flexível, Longa  
+**Propriedades:** Flexível  
 **Requisito mínimo:** Força 5  
 
 ## Métodos de ataque

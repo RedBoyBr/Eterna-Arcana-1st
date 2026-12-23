@@ -6,7 +6,7 @@
 **Alcance corpo a corpo:** 1,5 m  
 **Empunhadura:** Duas mãos  
 **Peso:** 3 kg  
-**Propriedades:** Pesada  
+**Propriedades:** —  
 **Requisito mínimo:** Força 10  
 
 ## Métodos de ataque
@@ -23,6 +23,6 @@
 
 ## Descrição
 
-Espada pesada e especializada em golpes amplos. A propriedade Pesada impede o método Rápido.
+Espada pesada e especializada em golpes amplos. A ficha não possui o método Rápido.
 
 [[Armas]] · [[Propriedades das armas]] · [[Ataques]] · [[Preparação de ataques]] · [[Manobras de combate]] · [[Tipos e origens de dano]]

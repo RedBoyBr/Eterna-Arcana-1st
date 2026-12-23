@@ -19,6 +19,27 @@ Os dados abaixo são o retrato histórico anterior aos ajustes. As seguintes alt
 
 O benefício proposto de aparo exclusivo do Punhal foi registrado em [[Maestria — Adagas]] (grau a definir). As direções da Tonfa, Bastão de três seções e demais armas também foram registradas nas notas de maestria pertinentes, ainda sem números ou desbloqueios definitivos. As fusões de famílias seguem em discussão. A tabela e as comparações abaixo continuam sendo referência do estado anterior ao ajuste; não representam as fichas atualizadas.
 
+## Revisão de Leve, Acuidade, Flexível e Desequilibrada (23/12/2026)
+
+Nova rodada: as 17 armas Leves foram comparadas em pares alternados, com acréscimos 0/0/1/1/2/2... e 12 PM de ataque. Dano bruto médio máximo, sem acerto, defesa, críticos, maestria, guarda aberta ou custos de empunhar/repor munição; dois exemplares iguais prontos, distância válida comum aos métodos para ataques à distância. Os valores são anteriores aos ajustes desta rodada, exceto a Adaga, cujo Rápido já foi considerado de 2 PM.
+
+| Arma(s) | Uma arma | Duas armas |
+| --- | ---: | ---: |
+| Cimitarra | 14,5 | 17,5 |
+| Espada curta | 13,5 | 16 |
+| Machado de mão | 13,5 | 15,5 |
+| Martelos de batalha | 11,5 | 14,5 |
+| Besta leve (a 12 m, método Normal) | 13,5 | 13,5 |
+| Manopla, Manopla com garras, Bastão curto, Bastão de duas seções, Foice de mão, Martelo leve e Tonfa | 10,5 | 12,5 |
+| Adaga, Dardo, Azagaia e Leque de guerra | 10,5 | 12 |
+| Punhal de aparo | 10,5 | 11 |
+
+A Espada grande produz 18 de dano bruto médio máximo com 12 PM. Após comparar as fichas, os ajustes foram aprovados para teste: Rápido da Adaga retorna a 2 PM; Rápido da Espada curta cai para 1d4; Pesado da Cimitarra passa a 5 PM (3+2). As demais armas Leves mantêm os números. O ataque de 1 PM poderá retornar como benefício específico da maestria de Adaga com requisitos a definir, não como custo base. A recarga dupla de bestas e a reposição de armas arremessadas são hipóteses pendentes de teste.
+
+Flexível impõe −1 na rolagem de Aparar, não em Esquivar/Defender. Em um teste disputado 3d6 sem outros modificadores, com desempate repetido mantendo a penalidade, chances de defesa caem de 50% para cerca de 40% com −1; −2 deixaria cerca de 30%. Desvantagem inteira é mais severa e não é aplicada pela propriedade.
+
+Desequilibrada causa Guarda Aberta ao realizar um Pesado e deve compensar com potência. Espada grande e Maça de duas mãos ficam com 2d8/5 PM, sem a propriedade. Machado grande passa a 2d10/5 PM, Martelo de guerra a 2d12/6 PM, ambos Desequilibrados. Com os custos novos, o acréscimo da Guarda Aberta deve ser observado em ciclos que repetem pesados. Não aplicar a característica a toda arma de duas mãos. Ver [[Propriedades das armas]].
+
 ## Método (auditoria original)
 
 - Dano médio de um dado dN = (N + 1)/2, somando os dados. Dano fixo mantém seu valor.
@@ -123,7 +144,8 @@ A semelhança de dano não é suficiente para agrupar. A regra de trabalho é fa
 
 - [x] Confirmar contador de repetição compartilhado entre todos os ataques convencionais.
 - [ ] Definir contabilização do preparo/executar atravessando ciclos.
-- [ ] Definir propriedades que geram vantagens concretas (Leve, Acuidade, Flexível, Desequilibrada etc.) e benefícios condicionais de maestria, sem empilhar bônus universais.
+- [x] Definir efeitos iniciais de Leve, Acuidade, Flexível e Desequilibrada e registrar ajustes de teste nas fichas.
+- [ ] Fixar requisitos/graus dos benefícios condicionais, testar recarga/reposição e aplicação de Leve fora do turno, sem empilhar bônus universais.
 - [ ] Fechar custos/requisitos de escudos e os limites de defesa de cada equipamento.
 - [ ] Rever armas com dominância aparente, começando por Manopla/Bastão curto, Rapieira/Estoque, Bastão longo/Bastão de três seções e Besta leve/de repetição.
 - [ ] Testar pelo menos três estilos: agressor com escudo (uma mão), guerreiro de duas mãos e controlador móvel. Testar contra alvo sem defesa ativa, proteção passiva e inimigo com 9/12/15 PM que escolhe defender/reservar PM; depois adicionar arma à distância e magia. Medir dano final, ataques anulados, PM remanescentes, guarda aberta e casos em que a manobra altera o resultado.

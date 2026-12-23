@@ -13,7 +13,7 @@
 
 | Método | Dano | Tipo/origem | Custo total (PM) | Preparo (PM) | Execução (PM) |
 | --- | --- | --- | ---: | ---: | ---: |
-| Rápido | 1d6 | Cortante/Perfurante | 2 | 0 | 2 |
+| Rápido | 1d4 | Cortante/Perfurante | 2 | 0 | 2 |
 | Normal | 1d8 | Cortante/Perfurante | 3 | 1 | 2 |
 | Pesado | 1d10 | Cortante | 4 | 2 | 2 |
 

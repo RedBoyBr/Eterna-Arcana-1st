@@ -15,7 +15,7 @@
 | --- | --- | --- | ---: | ---: | ---: |
 | Rápido | 1d6 | Cortante | 2 | 0 | 2 |
 | Normal | 1d8 | Cortante | 3 | 1 | 2 |
-| Pesado | 1d12 | Cortante | 4 | 2 | 2 |
+| Pesado | 1d12 | Cortante | 5 | 3 | 2 |
 
 ## Manobras compatíveis
 
