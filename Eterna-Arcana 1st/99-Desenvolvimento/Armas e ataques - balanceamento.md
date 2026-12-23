@@ -2,6 +2,8 @@
 
 Registro de trabalho. Os vinte caminhos de família, métodos Normal/Rápido/Pesado, propriedades independentes, seis manobras, preparação conforme arma, Defesa Absoluta como mínimo de acerto, DP como referência do crítico ofensivo e dobro do dano crítico são a direção atual. Ver [[Armas]], [[Propriedades das armas]], [[Manobras de combate]], [[Preparação de ataques]], [[Ataques]] e [[Defesa]].
 
+A análise quantitativa e os ajustes sugeridos (ainda não aprovados) estão em [[Auditoria de balanceamento das armas]].
+
 ## Catálogo e protótipos de dano (não definitivos)
 
 O catálogo atual de 50 armas está em [[Armas#Catálogo inicial]] e o de três escudos está em [[Escudos#Catálogo inicial]]. Dez fichas preenchidas pelo autor foram preservadas; os valores das demais são propostas de teste, com dúvidas deixadas em aberto. Os exemplos a seguir são hipóteses de discussões anteriores, preservadas apenas como referência histórica de balanceamento; não são valores adotados para as armas listadas.

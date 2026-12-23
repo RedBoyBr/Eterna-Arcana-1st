@@ -6,6 +6,7 @@ Esta seção reúne propostas, hipóteses de balanceamento e decisões ainda nã
 
 - [[Progressão e economia de melhorias]] — propostas de escalas, pontos, custos e distribuição de evolução; inclui registro da escala anterior de atributos.
 - [[Redução de dano e defesas - pendências]] — modelo de redução escolhido para testes, histórico de alternativas e checklist da próxima etapa: armas, ataques, defesas e balanceamento.
+- [[Auditoria de balanceamento das armas]] — análise quantitativa das 50 armas, comparações, famílias e propostas em teste.
 - [[Armas e ataques - balanceamento]] — fichas individuais de armas, hipóteses de dano, testes de DA/DP e críticos, pendências de métodos, preparações, manobras e reações.
 - [[Decisões de desenvolvimento - dezembro de 2026]] — referência das decisões registradas e próximos passos.
 
