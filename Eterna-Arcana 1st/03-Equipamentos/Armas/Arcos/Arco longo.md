@@ -1,24 +1,22 @@
 # Arco longo
 
-**Família de maestria:** [[Maestria — Arcos|Arcos]]  
-**Alcance corpo a corpo:** —  
-**Alcance à distância:** —  
-**Empunhadura:** —  
-**Peso:** —  
-**Propriedades:** —  
-**Requisito mínimo:** —  
+**Família de maestria:** [[Maestria — Arcos|Arcos]]    
+**Alcance à distância:** 12-180 m
+**Empunhadura:** Duas mãos  
+**Peso:** 1 kg  
+**Propriedades:** Munição  
+**Requisito mínimo:** Força 10  
 
 ## Métodos de ataque
 
-| Método | Disponível? | Dano | Tipo/origem | Custo total (PM) | Preparo (PM) | Execução (PM) |
-| --- | --- | --- | --- | ---: | ---: | ---: |
-| Rápido | — | — | — | — | — | — |
-| Normal | — | — | — | — | — | — |
-| Pesado | — | — | — | — | — | — |
+| Método | Dano | Alcance  | Tipo/origem | Custo total (PM) | Preparo (PM) | Execução (PM) |
+| ------ | ---- | -------- | ----------- | ---------------: | -----------: | ------------: |
+| Normal | 1d10 | 12-60 m  | Perfurante  |                3 |            2 |             1 |
+| Pesado | 1d12 | 60-180 m | Perfurante  |                4 |            3 |             1 |
 
 ## Manobras compatíveis
 
-- —
+- [[Mirar]]
 
 ## Descrição
 

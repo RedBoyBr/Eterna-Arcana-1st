@@ -1,24 +1,22 @@
 # Besta leve
 
 **Família de maestria:** [[Maestria — Bestas|Bestas]]  
-**Alcance corpo a corpo:** —  
-**Alcance à distância:** —  
-**Empunhadura:** —  
-**Peso:** —  
-**Propriedades:** —  
-**Requisito mínimo:** —  
+**Alcance à distância:** 6-36 m
+**Empunhadura:** Uma mão  
+**Peso:** 1,5 kg  
+**Propriedades:** Leve, Munição, Armado.
+**Requisito mínimo:** Força 3  
 
 ## Métodos de ataque
 
-| Método | Disponível? | Dano | Tipo/origem | Custo total (PM) | Preparo (PM) | Execução (PM) |
-| --- | --- | --- | --- | ---: | ---: | ---: |
-| Rápido | — | — | — | — | — | — |
-| Normal | — | — | — | — | — | — |
-| Pesado | — | — | — | — | — | — |
+| Método | Dano | Alcance | Tipo/origem | Custo total (PM) | Preparo (PM) | Execução (PM) |
+| ------ | ---- | ------- | ----------- | ---------------: | -----------: | ------------: |
+| Rápido | 1d4  | 6-9 m   | Perfurante  |                2 |            0 |             2 |
+| Normal | 1d8  | 9-36    | Perfurante  |                3 |            2 |             1 |
 
 ## Manobras compatíveis
 
-- —
+- [[Mirar]]
 
 ## Descrição
 

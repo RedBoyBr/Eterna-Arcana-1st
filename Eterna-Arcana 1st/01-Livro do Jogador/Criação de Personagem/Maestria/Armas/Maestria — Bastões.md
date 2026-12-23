@@ -6,7 +6,7 @@
 
 - [[Bastão pequeno]]
 - [[Bastão longo]]
-- [[Bordão]]
+- [[Bastão curto]]
 
 ## Caminho de maestria
 

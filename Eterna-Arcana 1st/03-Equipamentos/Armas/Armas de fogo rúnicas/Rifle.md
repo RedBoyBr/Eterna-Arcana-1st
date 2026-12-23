@@ -1,26 +1,22 @@
 # Rifle
 
 **Família de maestria:** [[Maestria — Armas de fogo rúnicas|Armas de fogo rúnicas]]  
-**Alcance corpo a corpo:** —  
-**Alcance à distância:** —  
-**Empunhadura:** —  
-**Peso:** —  
-**Propriedades:** —  
-**Requisito mínimo:** —  
-
-Funcionamento rúnico (fantasia, sem pólvora).
+**Alcance à distância:**  12-96 m
+**Empunhadura:** Duas mãos  
+**Peso:** 6 kg  
+**Propriedades:** Recarga Mágica (3 Mana), Armado
+**Requisito mínimo:** Força 8  
 
 ## Métodos de ataque
 
-| Método | Disponível? | Dano | Tipo/origem | Custo total (PM) | Preparo (PM) | Execução (PM) |
-| --- | --- | --- | --- | ---: | ---: | ---: |
-| Rápido | — | — | — | — | — | — |
-| Normal | — | — | — | — | — | — |
-| Pesado | — | — | — | — | — | — |
+| Método | Tipo/origem | Alcance | Dano | Custo total (PM) | Preparo (PM) | Execução (PM) |
+| ------ | ----------- | ------- | ---- | ---------------: | -----------: | ------------: |
+| Normal | Perfurante  | 12-36 m | 1d10 |                3 |            2 |             1 |
+| Pesado | Perfurante  | 36-96 m | 1d12 |                4 |            3 |             1 |
 
 ## Manobras compatíveis
 
-- —
+- [[Mirar]]
 
 ## Descrição
 

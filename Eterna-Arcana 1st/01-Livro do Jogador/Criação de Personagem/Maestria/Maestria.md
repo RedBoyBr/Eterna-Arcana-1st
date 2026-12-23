@@ -23,7 +23,7 @@ Cada família tem uma nota própria para registrar seu caminho, graus e especial
 - [[Maestria — Bestas]]
 - [[Maestria — Manoplas]]
 - [[Maestria — Bastões]]
-- [[Maestria — Maças]]
+- [[Maestria — Maças 1]]
 - [[Maestria — Martelos]]
 - [[Maestria — Lanças]]
 - [[Maestria — Chicotes]]

@@ -1,6 +1,6 @@
 # Maça de uma mão
 
-**Família de maestria:** [[Maestria — Maças|Maças]]  
+**Família de maestria:** [[Maestria — Maças 1|Maças]]  
 **Alcance corpo a corpo:** 1,5 m (padrão)  
 **Alcance à distância:** —  
 **Empunhadura:** —  

@@ -24,19 +24,19 @@ Uma lança curta e uma lança pesada seguem o mesmo caminho de maestria de Lanç
 
 Lista escolhida pelo autor. Cada arma tem uma ficha individual editável, organizada em pastas por família. Danos, custos de PM, propriedades, requisitos, alcance específico e manobras serão preenchidos pelo autor; campos com — estão em aberto. A divisão por famílias abaixo é uma organização de trabalho, não uma ficha numérica.
 
-| Família de maestria | Armas |
-| --- | --- |
-| [[Maestria — Maças|Maças]] | [[Maça de uma mão]]; [[Maça de duas mãos]] |
-| [[Maestria — Espadas|Espadas]] | [[Espada curta]]; [[Espada longa]]; [[Espada grande]]; [[Rapieira]] |
-| [[Maestria — Lanças|Lanças]] | [[Lança de uma mão]]; [[Alabarda]] |
-| [[Maestria — Martelos|Martelos]] | [[Martelo de guerra]]; [[Martelos de batalha]] |
-| [[Maestria — Manoplas|Manoplas]] | [[Manopla]] |
-| [[Maestria — Arcos|Arcos]] | [[Arco longo]]; [[Arco curto]] |
-| [[Maestria — Adagas|Adagas]] | [[Adaga]] |
-| [[Maestria — Bestas|Bestas]] | [[Besta leve]]; [[Besta pesada]] |
-| [[Maestria — Armas de fogo rúnicas|Armas de fogo rúnicas]] | [[Pistola]]; [[Rifle]] (armas de fantasia que não usam pólvora) |
-| [[Maestria — Chicotes|Chicotes]] | [[Chicote]] |
-| [[Maestria — Bastões|Bastões]] | [[Bastão pequeno]]; [[Bastão longo]]; [[Bordão]] |
+| Família de maestria                  | Armas                 |                                                                     |
+| ------------------------------------ | --------------------- | ------------------------------------------------------------------- |
+| [[Maestria — Maças 1]]                 | Maças                 | [[Maça de uma mão]]; [[Maça de duas mãos]]                          |
+| [[Maestria — Espadas]]               | Espadas               | [[Espada curta]]; [[Espada longa]]; [[Espada grande]]; [[Rapieira]] |
+| [[Maestria — Lanças]]                | Lanças                | [[Lança de uma mão]]; [[Alabarda]]                                  |
+| [[Maestria — Martelos]]              | Martelos              | [[Martelo de guerra]]; [[Martelos de batalha]]                      |
+| [[Maestria — Manoplas]]              | Manoplas              | [[Manopla]]                                                         |
+| [[Maestria — Arcos]]                 | Arcos                 | [[Arco longo]]; [[Arco curto]]                                      |
+| [[Maestria — Adagas]]                | Adagas                | [[Adaga]]                                                           |
+| [[Maestria — Bestas]]                | Bestas                | [[Besta leve]]; [[Besta pesada]]                                    |
+| [[Maestria — Armas de fogo rúnicas]] | Armas de fogo rúnicas | [[Pistola]]; [[Rifle]]                                              |
+| [[Maestria — Chicotes]]              | Chicotes              | [[Chicote]]                                                         |
+| [[Maestria — Bastões]]               | Bastões               | [[Bastão pequeno]]; [[Bastão longo]]; [[Bastão curto]]                    |
 
 Total: 22 armas em 11 famílias. A inclusão da Alabarda em Lanças e da Rapieira em Espadas é uma classificação de trabalho; especializações podem distingui-las futuramente. Não atribuir automaticamente propriedades ou métodos apenas a partir da família.
 

@@ -1,24 +1,22 @@
 # Arco curto
 
-**Família de maestria:** [[Maestria — Arcos|Arcos]]  
-**Alcance corpo a corpo:** —  
-**Alcance à distância:** —  
-**Empunhadura:** —  
-**Peso:** —  
-**Propriedades:** —  
-**Requisito mínimo:** —  
+**Família de maestria:** [[Maestria — Arcos|Arcos]]    
+**Alcance à distância:** 12-96 m  
+**Empunhadura:** Duas mãos  
+**Peso:** 1 kg  
+**Propriedades:** Munição  
+**Requisito mínimo:** 4 Força  
 
 ## Métodos de ataque
 
-| Método | Disponível? | Dano | Tipo/origem | Custo total (PM) | Preparo (PM) | Execução (PM) |
-| --- | --- | --- | --- | ---: | ---: | ---: |
-| Rápido | — | — | — | — | — | — |
-| Normal | — | — | — | — | — | — |
-| Pesado | — | — | — | — | — | — |
+| Método | Dano | Alcance | Tipo/origem | Custo total (PM) | Preparo (PM) | Execução (PM) |
+| ------ | ---- | ------- | ----------- | ---------------: | -----------: | ------------: |
+| Normal | 1d6  | 12-36 m | Perfurante  |                2 |            1 |             1 |
+| Pesado | 1d8  | 36-96 m | Perfurante  |                3 |            2 |             1 |
 
 ## Manobras compatíveis
 
-- —
+- [[Mirar]]
 
 ## Descrição
 
