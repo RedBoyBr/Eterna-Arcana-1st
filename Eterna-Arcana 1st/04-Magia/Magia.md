@@ -13,3 +13,5 @@ A magia consiste na manipulação da [[Mana]] para produzir efeitos específicos
 [[Guarda Aberta]]
 
 [[Conjuração em combate]]
+
+[[Testes de resistência]]

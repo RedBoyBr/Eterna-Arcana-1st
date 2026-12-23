@@ -42,6 +42,8 @@ Importante: na dificuldade 12, 3d6 puro tem 37,5% de sucesso nominal; com +1, 50
 
 ## Maestrias
 
+Decisão posterior: o bônus natural reduzido do atributo aplicável integra a rolagem de ataque e resistência mesmo sem maestria. A maestria concede benefícios técnicos adicionais, sobretudo dano, eficiência e técnicas; não há bônus automático de atributo ao dano. Ver [[Ataques]] e [[Testes de resistência]].
+
 Direção: especialização técnica, com aumento de dano como alternativa a elevar bônus de acerto, além de requisitos, desbloqueio ou eficiência de uso, redução de PM ou de consequências específicas. Preservar bônus de acerto pequenos/condicionais. A combinação de vários ataques e técnicas pode aproximar o potencial do especialista do de magias poderosas; balancear aumentos de dano, PM e habilidades temporárias movidas a mana, sem exigir que um único ataque rivalize com uma magia de nível alto. Famílias de armas delimitadas com caminho compartilhado, benefícios gerais e específicos por equipamento ou propriedade. Ter maestria na família não transfere automaticamente os benefícios exclusivos de uma arma às demais. Os graus e a forma de desbloqueio ainda serão definidos; não presumir um investimento independente por arma. Outros grupos de maestria ainda a definir. Ver [[Armas]].
 
 Exemplo de graus em estudo: sem maestria, familiaridade, treinamento, especialização, maestria avançada. Os nomes, quantidade de graus e benefícios não foram aprovados como tabela final. O objetivo não é criar uma segunda árvore de classe. Cada grupo pode ter progressão própria; grimórios não precisam funcionar como espadas.

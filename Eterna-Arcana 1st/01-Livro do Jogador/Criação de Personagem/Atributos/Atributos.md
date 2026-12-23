@@ -8,7 +8,7 @@ Os atributos são Constituição, Destreza, Força, Inteligência e Vontade, e v
 
 - Os atributos representam a aptidão natural. Concedem bônus reduzidos aos testes, sobretudo fora de combate.
 - O treinamento de uma [[Perícias|perícia]] oferece um bônus próprio, separado do bônus natural.
-- Em combate, os atributos terão menos influência numérica direta: não se presume que um atributo conceda automaticamente seu bônus aos ataques ou ao dano. A [[Maestria]] determina a competência técnica no uso de equipamentos.
+- Em combate, o bônus natural reduzido do atributo aplicável é somado aos testes de ataque (3d6 + bônus de atributo + modificadores aplicáveis) e de resistência. O atributo não é somado automaticamente ao dano. A [[Maestria]] continua determinando a competência técnica no uso de equipamentos, com benefícios condicionais e específicos.
 - O valor bruto do atributo continua relevante, principalmente para requisitos de equipamentos e manobras, capacidade de sustentar peso, resistência e outras consequências condicionais. Por exemplo, Força insuficiente para uma armadura pode reduzir os PM disponíveis ainda mais; Destreza insuficiente pode dificultar uma esquiva.
 - Atributos podem produzir efeitos relevantes mesmo quando aumentar um ponto não altera o bônus natural.
 - Vida, capacidade de carga, controle e requisitos mágicos podem depender dos atributos; fórmulas específicas ainda serão desenvolvidas.

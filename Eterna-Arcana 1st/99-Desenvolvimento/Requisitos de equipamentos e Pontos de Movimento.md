@@ -59,3 +59,7 @@ Para fins de teste, pode-se considerar uma perda adicional de 1 PM quando a For�
 A base inicial de 15 PM foi definida para os primeiros testes; os limiares e as penalidades específicas permanecem sujeitos a balanceamento. A consequência exata de estar abaixo do requisito mínimo também deve ser definida.
 
 [[Desenvolvimento]] · [[Equipamentos]] · [[Movimento]] · [[Ações]] · [[Maestria]] · [[Atributos]]
+
+## Fichas experimentais
+
+As notas individuais em [[Armaduras#Catálogo inicial (protótipo)]] e [[Escudos#Catálogo inicial]] registram perdas inerentes de PM. As armaduras possuem requisitos de Força propostos quando pertinentes; os requisitos dos escudos, o peso em unidades de carga e as consequências exatas de não atender ao requisito permanecem em aberto. A perda inerente não desaparece ao cumprir o requisito.

@@ -13,4 +13,6 @@ No combate:
 
 > A definir: como aplicar os dois resultados naturais extremos e os demais graus em disputas, se o desempate utiliza modificadores, e se a margem original ou a do desempate determina os efeitos. Valores passivos para oposição fora de combate ainda não foram estabelecidos.
 
-[[Testes e dificuldades]] · [[Graus de sucesso]] · [[Defesa]] · [[Movimento]]
+Um [[Testes de resistência|teste de resistência]] contra uma dificuldade fixa não é uma disputa de ataque e defesa ativa. Alguns efeitos, como manobras, podem especificar um teste disputado.
+
+[[Testes de resistência]] · [[Testes e dificuldades]] · [[Graus de sucesso]] · [[Defesa]] · [[Movimento]]

@@ -33,4 +33,8 @@ Os elementos da mana são distintos dos tipos de dano. Nem toda magia produz dan
 
 A distinção permite que armaduras, itens e efeitos tenham propriedades específicas contra tipos de dano ou contra uma origem, interferindo no cálculo do dano final. Uma armadura pode proteger melhor contra cortes que contra impactos, por exemplo. A fórmula de trabalho usa níveis de proteção por tipo e percentuais definidos pela margem entre o ataque e a DP (ver [[Defesa#Defesa passiva]]). Os valores específicos de cada equipamento e efeitos de origem ainda serão balanceados.
 
+## Método de resolução
+
+O tipo ou a origem do dano não determinam sozinhos seu método de resolução. A ficha do efeito indica se há rolagem de ataque, teste de resistência ou outra resolução. Um projétil mágico pode ser um ataque de dano físico; um efeito diretamente psíquico normalmente exige resistência de Vontade e ignora DA, DP e proteção física. Armaduras mágicas podem conceder bônus condicionais de resistência, se descritos na ficha; não se presume proteção mental pela armadura. Ver [[Testes de resistência]].
+
 [[Armaduras]] · [[Defesa]] · [[Magia]] · [[Elementos]]

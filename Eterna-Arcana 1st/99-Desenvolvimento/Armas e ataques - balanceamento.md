@@ -2,7 +2,7 @@
 
 Registro de trabalho. Os vinte caminhos de família, métodos Normal/Rápido/Pesado, propriedades independentes, seis manobras, preparação conforme arma, Defesa Absoluta como mínimo de acerto, DP como referência do crítico ofensivo e dobro do dano crítico são a direção atual. Ver [[Armas]], [[Propriedades das armas]], [[Manobras de combate]], [[Preparação de ataques]], [[Ataques]] e [[Defesa]].
 
-A análise quantitativa e os ajustes sugeridos (ainda não aprovados) estão em [[Auditoria de balanceamento das armas]].
+A análise quantitativa e os ajustes sugeridos estão em [[Auditoria de balanceamento das armas]]. A seção histórica de DA/DP abaixo usa a DP 3 das vestimentas como hipótese anterior; a decisão atual é DP natural 8, DA como limiar de dano efetivo e DP como referência tanto de sucesso quanto de falha crítica. Ataques somam o bônus natural do atributo; Acuidade permite escolher o atributo no acerto mesmo sem maestria. Veja [[Ataques]], [[Defesa]] e [[Testes de resistência]].
 
 ## Catálogo e protótipos de dano (não definitivos)
 
@@ -30,7 +30,7 @@ Ataques rápidos podem pressionar os PM do defensor; ataques pesados podem super
 
 As fichas reais precisam especificar a natureza do dano de cada método, o alcance (inclusive à distância), preparação, requisitos e manobras. Os exemplos não definem automaticamente os valores do grupo inteiro.
 
-## DA e dano crítico: atenção ao balanceamento
+## DA e dano crítico: atenção ao balanceamento (histórico anterior à DP natural 8)
 
 A DA base de 5–6 é a referência provisória; armaduras podem incrementá-la. Sem bônus, vantagem ou desvantagem, a chance de um resultado de 3d6 ficar abaixo de 5 é 4/216 (1,85%). Com uma DP 10, apenas um resultado final 5 que alcance DA 5 pode produzir margem defensiva ≥5; aumentar a DA para 6 elimina a possibilidade de anulação dessa armadura por margem, pois os ataques com resultado ≤5 já erraram. A DP 3 das vestimentas comuns também não reduz golpes que atinjam uma DA 5. Conferir essa relação ao balancear o catálogo.
 
@@ -106,3 +106,10 @@ O crítico ofensivo usa DP efetiva +5, desde que o ataque tenha atingido a DA; a
 - [ ] Testar os valores de Vida, Mana, PM (base 15, recuperação completa no início do turno), dano, proteção, frequência de críticos e progressão juntos. Vida, Mana e Recuperação de mana serão definidas ao desenvolver as classes e suas habilidades.
 
 [[Desenvolvimento]] · [[Redução de dano e defesas - pendências]] · [[Maestria]]
+
+## Atualização: defesas e resistência
+
+- DP natural 8; valores de DA das armaduras são experimentais (5–8). Abaixo da DA não existe dano efetivo, mas falha crítica por margem contra DP permanece possível.
+- Ataques acrescentam o bônus natural do atributo pertinente; Acuidade muda a escolha do atributo, sem acrescentar dano automaticamente. As referências anteriores de Acuidade condicionada à maestria são histórico da versão substituída.
+- [[Testes de resistência]] registra a fórmula geral e a dificuldade padrão para magias. As dificuldades de manobras e da manutenção da conjuração ainda exigem decisão.
+- [[Armaduras]] e [[Escudos]] possuem fichas individuais para os testes.

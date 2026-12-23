@@ -9,7 +9,7 @@ Propriedades existem quando acrescentam uma regra ao equipamento. Alcance, empun
 | Propriedade | Efeito |
 | --- | --- |
 | Leve | Permite formar pares de ataques convencionais alternados com duas armas Leves, reduzindo o crescimento da penalidade de repetição. Ver regra abaixo. |
-| Acuidade | Quando uma maestria ou regra aplicável permitir bônus de atributo no acerto ou dano, permite escolher Força ou Destreza. Não concede bônus automático nem elimina requisitos de Força. |
+| Acuidade | Permite escolher Força ou Destreza para o bônus natural do ataque e para o dano quando uma regra expressamente conceder bônus de atributo ao dano. Não concede dano adicional por si só nem elimina requisitos de Força. |
 | Flexível | O adversário sofre −1 em seu teste de Aparar contra o ataque. Não altera Esquivar, Defender, DA ou DP. |
 | Desequilibrada | Após executar um Ataque Pesado com essa arma, o usuário adquire Guarda Aberta, ainda que acerte ou erre. A recuperação segue a condição geral. |
 | Arremessável | Permite uso por arremesso. Alcance, método e custo dependem da ficha. |
@@ -38,7 +38,7 @@ A regra é uma exceção ao contador compartilhado de [[Movimento#Custos e repet
 
 ## Acuidade
 
-A criatura escolhe o atributo (Força ou Destreza) para aquele ataque, quando a regra de maestria permitir seu bônus de acerto e/ou dano. A escolha não cria dois bônus nem permite aplicar simultaneamente ambos os atributos. O requisito mínimo da arma continua obrigatório. Valores de bônus, requisitos e graus permanecem no caminho de maestria.
+A criatura escolhe Força ou Destreza para somar o bônus natural ao acerto daquele ataque, mesmo sem maestria. Se uma regra ou benefício permitir somar um bônus de atributo ao dano, utiliza-se o atributo escolhido; Acuidade não concede esse dano automaticamente. A escolha não cria dois bônus nem permite aplicar simultaneamente ambos os atributos. O requisito mínimo da arma continua obrigatório. Benefícios adicionais e graus permanecem no caminho de maestria.
 
 ## Flexível
 

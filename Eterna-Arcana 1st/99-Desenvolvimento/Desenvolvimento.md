@@ -11,3 +11,6 @@ Esta seção reúne propostas, hipóteses de balanceamento e decisões ainda nã
 - [[Decisões de desenvolvimento - dezembro de 2026]] — referência das decisões registradas e próximos passos.
 
 As regras acordadas, ainda em redação bruta, foram distribuídas em suas respectivas notas no Livro do Jogador, Sistemas e Equipamentos. Os números e mecânicas experimentais permanecem explicitamente sinalizados.
+
+- [[Testes de resistência]] — fórmula aprovada para resistência a magias e relação com as defesas.
+- [[Armaduras#Catálogo inicial (protótipo)]] · [[Escudos#Catálogo inicial]] — fichas experimentais; próxima etapa de teste: complementos, requisitos e comparação da economia de PM.
