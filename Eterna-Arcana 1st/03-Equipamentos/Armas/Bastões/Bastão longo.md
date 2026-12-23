@@ -11,9 +11,9 @@
 
 | Método | Dano      | Tipo/origem | Custo total (PM) | Preparo (PM) | Execução (PM) |
 | ------ | --------- | ----------- | ---------------: | -----------: | ------------: |
-| Rápido | 1d6/1d8   | Concussão   |                2 |            0 |             2 |
-| Normal | 1d8/1d10  | Concussão   |                3 |            1 |             2 |
-| Pesado | 1d10/1d12 | Concussão   |                4 |            2 |             2 |
+| Rápido | 1d6/1d8   | Concussão   |                3 |            0 |             3 |
+| Normal | 1d8/1d10  | Concussão   |                4 |            2 |             2 |
+| Pesado | 1d10/1d12 | Concussão   |                5 |            3 |             2 |
 
 ## Manobras compatíveis
 
