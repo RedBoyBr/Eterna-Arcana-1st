@@ -25,6 +25,7 @@ O jogador investe uma vez no caminho compartilhado de Adagas; cada arma passa a 
 
 ### Como ler as tabelas
 
+- As fichas de [[Adaga]] e [[Punhal de aparo]] também apresentam essas mesmas tabelas e habilidades separadas por grau para consulta direta. Manter as versões sincronizadas quando algum valor mudar; os custos de PE pertencem à família, não a cada arma individual.
 - As tabelas seguem o modelo das fichas de armas: Método, Dano, Tipo/origem, Custo total, Preparo e Execução em PM. Os valores são antes de repetição, Leve, Guarda Aberta ou outros modificadores.
 - Um ciclo de PM começa com a recuperação no início do turno e inclui reações até o próximo turno. Benefícios de primeiro uso ou de uma vez por ciclo não acumulam créditos entre turnos e não são duplicados por empunhar duas cópias da arma. Aplicar a redução de base antes das penalidades; nunca usar o desconto de Intermediário da Adaga sobre o novo custo base de Rei.
 - Fintar usa o custo do Rápido, inclusive sua redução aplicável, sem custo de ataque separado. Aparar é defesa ativa, não método de ataque: custo base de referência 2 PM. Não é permitido contra Imparável.
@@ -48,6 +49,8 @@ Rapidez, economia de PM e progressão de dano ofensivo. Ficha básica: [[Adaga]]
 
 **Bônus de acerto:** +0
 
+**Habilidade adquirida neste grau:** Nenhuma habilidade de maestria; apenas os ataques básicos.
+
 | Método | Dano | Tipo/origem | Custo total (PM) | Preparo (PM) | Execução (PM) |
 | --- | --- | --- | ---: | ---: | ---: |
 | Rápido | 1d4 | Perfurante/Cortante | 2 | 0 | 2 |
@@ -60,6 +63,8 @@ Rapidez, economia de PM e progressão de dano ofensivo. Ficha básica: [[Adaga]]
 ### Adaga — Iniciante
 
 **Bônus de acerto:** +1 · **Custo para alcançar o grau:** 2 PE (2 acumulados)
+
+**Habilidade adquirida neste grau:** +1 de acerto; desbloqueia Fintar e Aparar.
 
 | Método | Dano | Tipo/origem | Custo total (PM) | Preparo (PM) | Execução (PM) |
 | --- | --- | --- | ---: | ---: | ---: |
@@ -75,6 +80,8 @@ Rapidez, economia de PM e progressão de dano ofensivo. Ficha básica: [[Adaga]]
 
 **Bônus de acerto:** +1 · **Custo para alcançar o grau:** 5 PE (7 acumulados)
 
+**Habilidade adquirida neste grau:** Rápido passa a 1d6, Normal a 1d8; o primeiro Rápido do ciclo custa 1 PM a menos.
+
 | Método | Dano | Tipo/origem | Custo total (PM) | Preparo (PM) | Execução (PM) |
 | --- | --- | --- | ---: | ---: | ---: |
 | Rápido | 1d6 | Perfurante/Cortante | 2 (1 no primeiro Rápido do ciclo) | 0 | 2 (1 no primeiro Rápido do ciclo) |
@@ -88,6 +95,8 @@ Rapidez, economia de PM e progressão de dano ofensivo. Ficha básica: [[Adaga]]
 ### Adaga — Avançado
 
 **Bônus de acerto:** +2 · **Custo para alcançar o grau:** 7 PE (14 acumulados)
+
+**Habilidade adquirida neste grau:** Bônus de acerto passa a +2; Rápido passa a 2d4 e Normal a 2d6.
 
 | Método | Dano | Tipo/origem | Custo total (PM) | Preparo (PM) | Execução (PM) |
 | --- | --- | --- | ---: | ---: | ---: |
@@ -103,6 +112,8 @@ Rapidez, economia de PM e progressão de dano ofensivo. Ficha básica: [[Adaga]]
 
 **Bônus de acerto:** +2 · **Custo para alcançar o grau:** 9 PE (23 acumulados)
 
+**Habilidade adquirida neste grau:** Uma vez por ciclo, uma falha comum ao Fintar não causa Guarda Aberta.
+
 | Método | Dano | Tipo/origem | Custo total (PM) | Preparo (PM) | Execução (PM) |
 | --- | --- | --- | ---: | ---: | ---: |
 | Rápido | 2d4 | Perfurante/Cortante | 2 (1 no primeiro Rápido do ciclo) | 0 | 2 (1 no primeiro Rápido do ciclo) |
@@ -116,6 +127,8 @@ Rapidez, economia de PM e progressão de dano ofensivo. Ficha básica: [[Adaga]]
 ### Adaga — Rei
 
 **Bônus de acerto:** +3 · **Custo para alcançar o grau:** 12 PE (35 acumulados)
+
+**Habilidade adquirida neste grau:** Bônus de acerto passa a +3; Rápido passa a 2d6, Normal a 3d6; o custo base do Rápido passa a 1 PM, substituindo o desconto anterior.
 
 | Método | Dano | Tipo/origem | Custo total (PM) | Preparo (PM) | Execução (PM) |
 | --- | --- | --- | ---: | ---: | ---: |
@@ -146,6 +159,8 @@ Defesa ativa, técnica e desarmamento; menor progressão ofensiva. Ficha básica
 
 **Bônus de acerto:** +0
 
+**Habilidade adquirida neste grau:** Nenhuma habilidade de maestria; apenas os ataques básicos.
+
 | Método | Dano | Tipo/origem | Custo total (PM) | Preparo (PM) | Execução (PM) |
 | --- | --- | --- | ---: | ---: | ---: |
 | Rápido | 2 | Perfurante | 2 | 0 | 2 |
@@ -158,6 +173,8 @@ Defesa ativa, técnica e desarmamento; menor progressão ofensiva. Ficha básica
 ### Punhal de aparo — Iniciante
 
 **Bônus de acerto:** +1 · **Custo para alcançar o grau:** 2 PE (2 acumulados)
+
+**Habilidade adquirida neste grau:** +1 de acerto; desbloqueia Fintar e Aparar.
 
 | Método | Dano | Tipo/origem | Custo total (PM) | Preparo (PM) | Execução (PM) |
 | --- | --- | --- | ---: | ---: | ---: |
@@ -172,6 +189,8 @@ Defesa ativa, técnica e desarmamento; menor progressão ofensiva. Ficha básica
 ### Punhal de aparo — Intermediário
 
 **Bônus de acerto:** +1 · **Custo para alcançar o grau:** 5 PE (7 acumulados)
+
+**Habilidade adquirida neste grau:** Rápido passa a 1d4; o primeiro Aparar do ciclo custa 1 PM a menos; desbloqueia Desarmar.
 
 | Método | Dano | Tipo/origem | Custo total (PM) | Preparo (PM) | Execução (PM) |
 | --- | --- | --- | ---: | ---: | ---: |
@@ -188,6 +207,8 @@ Defesa ativa, técnica e desarmamento; menor progressão ofensiva. Ficha básica
 
 **Bônus de acerto:** +2 · **Custo para alcançar o grau:** 7 PE (14 acumulados)
 
+**Habilidade adquirida neste grau:** Bônus de acerto passa a +2; Normal passa a 1d8; penalidade ao atacar as mãos para Desarmar passa de −3 para −2.
+
 | Método | Dano | Tipo/origem | Custo total (PM) | Preparo (PM) | Execução (PM) |
 | --- | --- | --- | ---: | ---: | ---: |
 | Rápido | 1d4 | Perfurante | 2 | 0 | 2 |
@@ -203,6 +224,8 @@ Defesa ativa, técnica e desarmamento; menor progressão ofensiva. Ficha básica
 
 **Bônus de acerto:** +2 · **Custo para alcançar o grau:** 9 PE (23 acumulados)
 
+**Habilidade adquirida neste grau:** Rápido passa a 1d6; +1 na primeira rolagem de Aparar do ciclo.
+
 | Método | Dano | Tipo/origem | Custo total (PM) | Preparo (PM) | Execução (PM) |
 | --- | --- | --- | ---: | ---: | ---: |
 | Rápido | 1d6 | Perfurante | 2 | 0 | 2 |
@@ -217,6 +240,8 @@ Defesa ativa, técnica e desarmamento; menor progressão ofensiva. Ficha básica
 ### Punhal de aparo — Rei
 
 **Bônus de acerto:** +3 · **Custo para alcançar o grau:** 12 PE (35 acumulados)
+
+**Habilidade adquirida neste grau:** Bônus de acerto passa a +3; Normal passa a 2d4; uma vez por ciclo, pode repetir uma rolagem malsucedida de Aparar.
 
 | Método | Dano | Tipo/origem | Custo total (PM) | Preparo (PM) | Execução (PM) |
 | --- | --- | --- | ---: | ---: | ---: |
