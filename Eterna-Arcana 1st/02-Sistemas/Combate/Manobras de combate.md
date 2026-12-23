@@ -15,7 +15,7 @@ As manobras vinculadas a ataques têm o mesmo custo em PM do método corresponde
 
 ## Proteções específicas
 
-As peças complementares das [[Armaduras]] podem influenciar determinadas manobras. Exemplos de propriedades possíveis: manoplas reforçadas resistem a Desarmar; grevas protegem contra Derrubar; botas especiais resistem a Empurrar. Esses efeitos dependem da ficha de cada peça, não são universais.
+As [[Peças complementares de armadura]] podem influenciar determinadas manobras. Exemplos de propriedades possíveis: manoplas reforçadas resistem a Desarmar; botas especiais resistem a Empurrar; a proteção contra Derrubar pode pertencer à armadura principal, que cobre as pernas. Grevas independentes ficam para uma etapa futura de modularidade integral. Esses efeitos dependem da ficha do equipamento, não são universais.
 
 As maestrias podem aprimorar técnicas compatíveis e desbloquear opções específicas. Os efeitos básicos acima foram definidos pelo autor, mas associação dos métodos de ataque às demais manobras, testes/dificuldades específicos, custos dos confrontos independentes e requisitos ainda precisam ser fechados. Empates seguem [[Testes disputados]].
 

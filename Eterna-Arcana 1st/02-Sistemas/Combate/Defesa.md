@@ -16,7 +16,7 @@ A DA é distinta da DP: a DA é somente o limiar mínimo de dano efetivo; a DP �
 
 > Valor de teste, não definitivo: DA base de 5–6 para um alvo comum, visível e em alcance adequado. A armadura pode incrementá-la; os valores concretos serão ajustados em combate. Distância, cobertura, tamanho e visibilidade são possíveis fatores condicionais; ainda é necessário estabelecer a DA base, seus modificadores e interações com resultados naturais. Uma DA superior à DP pode impedir que a proteção passiva seja relevante naquele ataque.
 
-Ver [[Ataques]] para a ordem de resolução.
+Em [[Ataques direcionados]], a DA é a da região escolhida: armadura principal para peito, braços e pernas; peça independente para cabeça, mãos ou pés; defesa natural se a região estiver desprotegida. Em ataques gerais, usa-se a armadura principal. Ver [[Ataques]] para a ordem de resolução.
 
 ## Defesa ativa
 
@@ -47,7 +47,7 @@ Exemplo: aparar custa 2 PM. Se a primeira tentativa falhar, outra tentativa com 
 
 Em um ataque que tenha alcançado a DA, quando não se utiliza uma defesa ativa (por escolha, por falta de PM ou impossibilidade), quando ela falha ou quando Defender deixa dano restante, aplica-se a proteção passiva. Essa proteção pode vir de armaduras, roupas, proteção natural e efeitos mágicos passivos. Não é necessário rolar a defesa nem gastar PM para aplicar essa proteção.
 
-Uma criatura comum sem proteção possui **DP natural de referência 8**, mesmo sem redução percentual de dano. Uma vestimenta sem proteção pode, portanto, limitar a frequência de críticos sem absorver dano. A DP de armadura ou proteção natural aplicável é a referência, não a soma automática das duas; penalidades, inclusive −2 de Guarda Aberta, podem reduzir a DP efetiva abaixo de 8. A DP não é utilizada quando o efeito exige somente um teste de resistência e ignora a armadura.
+Uma criatura comum sem proteção possui **DP natural de referência 8**, mesmo sem redução percentual de dano. Uma vestimenta sem proteção pode, portanto, limitar a frequência de críticos sem absorver dano. A DP de armadura, peça localizada ou proteção natural aplicável à região atingida é a referência, não a soma automática delas; penalidades, inclusive −2 de Guarda Aberta, podem reduzir a DP efetiva abaixo de 8. A DP não é utilizada quando o efeito exige somente um teste de resistência e ignora a armadura.
 
 A DP efetiva também é a referência para os graus ofensivos: uma margem de −5 ou inferior configura falha crítica do atacante, mesmo que o resultado esteja abaixo da DA. Um ataque que alcance a DA e supere a DP em 5 ou mais é crítico e causa dano dobrado, caso não seja anulado. A defesa ativa continua sendo a disputa para decidir se o golpe é evitado ou bloqueado, sem substituir a DP como referência do crítico. Aplicam-se as penalidades à DP antes da comparação (por exemplo, Guarda Aberta). Os extremos naturais ainda exigem integração detalhada.
 
@@ -74,6 +74,6 @@ Não se soma automaticamente a proteção passiva ao resultado de uma defesa ati
 
 ## Testes de resistência
 
-Efeitos que não são resolvidos mediante ataque contra DA/DP, como determinadas magias mentais, podem exigir [[Testes de resistência]]. Eles não são uma defesa ativa, não gastam PM por padrão e não utilizam a proteção da armadura quando o efeito a ignora. Equipamentos especiais podem acrescentar bônus condicionais.
+Efeitos que não são resolvidos mediante ataque contra DA/DP, como determinadas magias mentais, podem exigir [[Testes de resistência]]. Eles não são uma defesa ativa, não gastam PM por padrão e não utilizam a proteção da armadura quando o efeito a ignora. Equipamentos especiais podem acrescentar bônus condicionais. Todo elmo metálico possui pelo menos proteção psíquica baixa, que concede +1 ao teste de resistência contra ataques psíquicos; não aumenta DA/DP geral nem reduz percentualmente dano mental. Ver [[Peças complementares de armadura]].
 
 [[Testes de resistência]] · [[Ataques]] · [[Guarda Aberta]] · [[Movimento]] · [[Testes disputados]] · [[Armaduras]] · [[Escudos]] · [[Tipos e origens de dano]] · [[Redução de dano e defesas - pendências]]

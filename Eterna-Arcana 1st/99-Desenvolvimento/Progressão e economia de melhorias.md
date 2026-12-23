@@ -17,7 +17,23 @@ Se atributos, perícias narrativas e maestrias de combate disputarem todos os me
 
 Versão anterior registrada no Livro do Jogador: atributos 0–20, bônus 0 no valor 10, variação de +1 ou −1 a cada 2 pontos em relação a 10 (−5 a +5). Esta fórmula foi reconsiderada porque +1 no 3d6 tem maior efeito sobre a probabilidade perto da média que +1 no d20.
 
-Escala de trabalho aceita provisoriamente: 0–3 (−2), 4–7 (−1), 8–12 (0), 13–16 (+1), 17–20 (+2). A preocupação é que +2 no atributo máximo pareça numericamente pouco; por isso, prefere-se manter o 3d6 e tornar os atributos relevantes por benefícios condicionais, requisitos, limites físicos/mentais e redução de penalidades, sobretudo em combate.
+Escala intermediária anterior (substituída): 0–3 (−2), 4–7 (−1), 8–12 (0), 13–16 (+1), 17–20 (+2). A preocupação é que +2 no atributo máximo pareça numericamente pouco; por isso, prefere-se manter o 3d6 e tornar os atributos relevantes por benefícios condicionais, requisitos, limites físicos/mentais e redução de penalidades, sobretudo em combate.
+
+### Escala adotada
+
+Atributos de 0 a 30, com referência neutra 15 e bônus simétricos de −5 a +5 a cada 3 pontos completos de diferença. Ver a tabela vigente em [[Atributos]]. O nível máximo do personagem continua 20. A intenção é criar espaço para requisitos e especialização sem elevar o bônus a cada ponto investido.
+
+A obtenção de 30 deve ser difícil. Modelo de custo crescente proposto para testes (custo para adquirir o ponto no valor de destino):
+
+| Valor de destino | Custo por ponto (hipótese) |
+| --- | ---: |
+| 0–17 | 1 |
+| 18–20 | 2 |
+| 21–23 | 3 |
+| 24–26 | 4 |
+| 27–30 | 5 |
+
+A distribuição inicial, disponibilidade e custos definitivos dependem das classes, raças e progressão. Não tratar os custos como regra final. Contra dificuldade 12, +5 produz 90,7% de sucesso nominal em 3d6; contra DP 8, a margem ofensiva de crítico ocorre em 83,8% das rolagens com +5. Com +0, são 25,9%. Os extremos naturais, vantagem e defesas ativas podem alterar os resultados; testar junto das maestrias. Uma magia de complexidade 10 com bônus de conjuração +5 tem dificuldade padrão 19; o acesso a valores extremos e suas consequências também precisarão ser testados.
 
 Foi discutido o uso de dados com mais faces (3d8/3d10/3d12), mas a escolha do autor é manter o 3d6 por sua acessibilidade. Não modificar o dado padrão.
 

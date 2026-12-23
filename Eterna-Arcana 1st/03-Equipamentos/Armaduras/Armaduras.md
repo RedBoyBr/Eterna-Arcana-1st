@@ -7,17 +7,19 @@
 | Vestimentas | Roupas, tecidos e mantos | Proteção mínima, preserva mobilidade |
 | Leves | Gibão acolchoado, couro e proteções localizadas | Mobilidade e defesa ativa |
 | Médias | Cota de malha, brigandina e armaduras compostas | Equilíbrio entre proteção e disponibilidade de PM |
-| Pesadas | Armadura de placas e proteção integral | Proteção passiva elevada e maior comprometimento dos PM |
+| Pesadas | Armadura de placas e proteção elevada nas regiões cobertas | Proteção passiva elevada e maior comprometimento dos PM |
 
 Categorias orientam a criação de equipamentos; não são um conjunto definitivo de armaduras nem uma afirmação de equivalência histórica.
 
 ## Composição modular híbrida
 
-O personagem utiliza uma armadura principal (ou vestimenta) responsável pela maior parte da proteção e perda de PM. Pode complementá-la com peças específicas, como capacetes, manoplas, grevas e mantos.
+Na versão inicial, uma armadura principal ou vestimenta cobre **peito, braços e pernas**. É a referência de DA, DP e proteção para ataques convencionais e direcionados a essas regiões. Cabeça, mãos e pés são equipados separadamente por [[Peças complementares de armadura|capacetes/elmos, luvas/manoplas e calçados/botas]], respectivamente.
 
-Peças complementares permitem propriedades condicionais e especializadas sem exigir o cálculo defensivo de cada região do corpo em toda jogada. Não precisam aumentar a defesa passiva geral, embora suas propriedades possam influenciar situações específicas.
+Um golpe direcionado usa a DA, DP e proteção da região escolhida, sem somá-las à defesa da armadura principal. Se a região não possui equipamento protetor, usam-se a DA e DP naturais aplicáveis e sua eventual proteção natural. Não há cálculo de defesa individual de cada parte em ataques convencionais, nem pontos de Vida separados por membro. As penalidades por localização continuam em [[Ataques direcionados]].
 
-Peças complementares podem afetar [[Ataques direcionados]] e [[Manobras de combate]], especialmente Desarmar. Podem oferecer proteção específica a uma região ou bônus no teste de resistência, conforme a ficha, sem precisar calcular a DP de cada região em todo golpe. Braçadeiras são um exemplo de proteção localizada nos braços. Exemplos de propriedades possíveis, ainda não regras universais: capacete protege contra atordoamento ou determinados críticos; manoplas reforçadas dificultam desarmamento; grevas protegem contra determinadas tentativas de derrubar; botas especiais resistem a empurrões; manto concede proteção ambiental ou mágica.
+As peças independentes podem conceder proteção localizada ou propriedades condicionais, como bônus em testes contra Desarmar ou deslocamento forçado. Elas não aumentam automaticamente a DA ou DP geral. Todo elmo metálico possui pelo menos proteção psíquica baixa (+1 em testes de resistência contra ataques psíquicos), sem funcionar como redução percentual de dano mental. Peças pesadas ou restritivas podem reduzir PM se a ficha indicar; não se presume perda de PM por cada peça.
+
+Outros itens, como mantos, poderão possuir proteção ambiental ou mágica; braçadeiras e grevas não são espaços de armadura independentes nesta versão, pois braços e pernas ficam cobertos pela armadura principal. Customização integral da armadura por região é uma possibilidade futura, após testes com classes, raças e combate.
 
 ## Características de cada armadura
 
@@ -38,13 +40,13 @@ Os valores abaixo constituem uma referência provisória para testes, não uma t
 | --- | --- | ---: | ---: | ---: | ---: |
 | [[Vestimentas comuns]] | Vestimenta | 5 | 8 | 0 | — |
 | [[Gibão acolchoado]] | Leve | 5 | 8 | 1 | — |
-| [[Armadura de couro]] | Leve | 5 | 9 | 1 | 4 |
-| [[Couro reforçado]] | Leve | 6 | 9 | 2 | 6 |
-| [[Armadura de escamas]] | Média | 6 | 10 | 3 | 7 |
-| [[Cota de malha]] | Média | 5 | 10 | 3 | 8 |
-| [[Peitoral]] | Média | 6 | 11 | 4 | 10 |
-| [[Meia armadura de placas]] | Pesada | 7 | 12 | 4 | 12 |
-| [[Armadura de placas]] | Pesada | 8 | 13 | 5 | 14 |
+| [[Armadura de couro]] | Leve | 5 | 9 | 1 | — |
+| [[Couro reforçado]] | Leve | 6 | 9 | 2 | 9 |
+| [[Armadura de escamas]] | Média | 6 | 10 | 3 | 12 |
+| [[Cota de malha]] | Média | 5 | 10 | 3 | 15 |
+| [[Peitoral]] | Média | 6 | 11 | 4 | 15 |
+| [[Meia armadura de placas]] | Pesada | 7 | 12 | 4 | 18 |
+| [[Armadura de placas]] | Pesada | 8 | 13 | 5 | 21 |
 
 Os valores de DA, requisitos de Força e perfis físicos são propostas iniciais. A DP 8 das vestimentas não oferece proteção percentual. Peitoral perde 4 PM como teste de compensação pela proteção mais abrangente; não é regra de categoria. A perda de PM não é eliminada ao cumprir o requisito. Peso exato e penalidades adicionais ainda estão em aberto.
 
@@ -65,6 +67,6 @@ Ver [[Cota de malha]]. Categoria média; DA 5, DP 10; perda de 3 PM. Eficácia p
 
 Um ataque que atinja a DA, mas fique 5 ou mais abaixo de sua DP, com dano cortante, pode ter seu dano integralmente anulado pela proteção alta de uma armadura média. Um ataque de natureza psíquica não recebe redução dessa cota de malha, independentemente da margem. Os níveis de proteção da tabela são hipóteses de balanceamento de jogo, não uma classificação histórica.
 
-> A definir: validar as fichas individuais, preencher proteções não físicas ainda em aberto, criar fichas de complementos e definir compatibilidade, penalidades por requisito insuficiente e peso. Avaliar a frequência das reduções/anulações, dos críticos contra DP baixas e a economia de PM com as diferentes armaduras. Definir modificadores concretos de DA por armadura.
+> A definir: validar as fichas individuais, preencher proteções não físicas ainda em aberto, validar as fichas de complementos e definir seus valores, compatibilidade, penalidades por requisito insuficiente e peso. Avaliar a frequência das reduções/anulações, dos críticos contra DP baixas e a economia de PM com as diferentes armaduras. Definir modificadores concretos de DA por armadura.
 
 [[Equipamentos]] · [[Escudos]] · [[Defesa]] · [[Tipos e origens de dano]] · [[Redução de dano e defesas - pendências]]

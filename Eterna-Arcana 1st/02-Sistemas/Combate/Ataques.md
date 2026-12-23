@@ -12,7 +12,7 @@ Cada arma define quais métodos permite, o dano (dados e tipo), alcance, custo d
 
 ## Rolagem de ataque
 
-**Resultado de ataque = 3d6 + bônus natural do atributo aplicável + outros bônus ou penalidades aplicáveis.** O atributo utilizado é indicado pela arma, método ou magia. Como referência, Força em ataques corpo a corpo, Destreza à distância e o atributo de conjuração aplicável em ataques mágicos. A propriedade [[Propriedades das armas#Acuidade|Acuidade]] permite escolher Força ou Destreza. A aptidão natural é somada mesmo sem maestria; não se soma o valor bruto de 0–20 nem o mesmo bônus duas vezes. O atributo não é somado automaticamente ao dano: isso exige benefício ou regra expressa. Veja [[Atributos]] e [[Maestria]].
+**Resultado de ataque = 3d6 + bônus natural do atributo aplicável + outros bônus ou penalidades aplicáveis.** O atributo utilizado é indicado pela arma, método ou magia. Como referência, Força em ataques corpo a corpo, Destreza à distância e o atributo de conjuração aplicável em ataques mágicos. A propriedade [[Propriedades das armas#Acuidade|Acuidade]] permite escolher Força ou Destreza. A aptidão natural é somada mesmo sem maestria; não se soma o valor bruto de 0–30 nem o mesmo bônus duas vezes. O atributo não é somado automaticamente ao dano: isso exige benefício ou regra expressa. Veja [[Atributos]] e [[Maestria]].
 
 ## Repetição de ataques
 
@@ -24,7 +24,7 @@ A faixa de alcance da arma ou do método selecionado indica o mínimo e o máxim
 
 ## Resolução
 
-1. Declarar arma, método de ataque, alvo e região (se [[Ataques direcionados|direcionado]]), verificando alcance, requisitos, preparação e PM.
+1. Declarar arma, método de ataque, alvo e região (se [[Ataques direcionados|direcionado]]), verificando alcance, requisitos, preparação e PM. Identificar a DA, DP e proteção aplicáveis: armadura principal em ataques gerais e nas regiões que cobre; equipamento independente da região ou defesa natural em ataques localizados à cabeça, mãos ou pés.
 2. Antes de qualquer rolagem de ataque, o alvo declara se utilizará uma defesa ativa (e qual) ou se confiará na proteção passiva. A reação consome PM. Só uma defesa ativa é permitida por ataque.
 3. Conhecendo a defesa declarada, o atacante pode manter o ataque ou mudar para uma contra-defesa compatível (por exemplo, Fintar contra Aparar), mas não pode cancelar o ataque. Pagar os custos aplicáveis. Rolar 3d6 e somar o bônus natural do atributo e os modificadores aplicáveis. Se não atingir a DA, o golpe não causa dano efetivo; ainda verificar o grau de falha contra a DP. Caso contrário, resolver a defesa ativa declarada em disputa. Interpretação de trabalho: a defesa já declarada gasta PM mesmo se o ataque não alcançar a DA, mas não se presume falha da defesa por esse motivo.
 4. Esquivar ou Aparar com sucesso anula o dano. Defender com escudo com sucesso garante a redução fixa pela Resistência do escudo. Se a reação falhar, o alvo sofre [[Guarda Aberta]], que afeta inclusive a DP naquele ataque.

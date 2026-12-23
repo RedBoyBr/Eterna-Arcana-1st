@@ -6,7 +6,7 @@
 O personagem evolui em eixos distintos:
 
 - **Classe:** habilidades e caminhos próprios da classe escolhida, conforme suas respectivas progressões.
-- **Atributos:** aptidões naturais e requisitos físicos ou mentais; bônus diretos reduzidos, com benefícios condicionais.
+- **Atributos:** aptidões naturais e requisitos físicos ou mentais; escala 0–30, referência neutra 15, bônus de −5 a +5 e benefícios condicionais. Valores extremos devem exigir especialização.
 - **Maestrias:** domínio de grupos específicos de equipamentos e melhoria técnica, sobretudo em combate.
 - **Perícias:** treinamento individual em competências, com bônus próprio e custo crescente para bônus elevados.
 

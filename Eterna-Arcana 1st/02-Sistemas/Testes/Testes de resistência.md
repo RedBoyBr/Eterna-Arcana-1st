@@ -49,6 +49,6 @@ Efeitos sem dano direto devem descrever seus próprios resultados. Uma falha cr�
 
 ## Relação com armaduras
 
-Ataques e efeitos resolvidos exclusivamente por resistência são métodos distintos. Um efeito psíquico direto, por exemplo, pode ignorar DA, DP e armadura física; armaduras mágicas podem conferir bônus expressos contra certos efeitos. Não se aplica uma defesa ativa adicional ou redução passiva automaticamente a um efeito que usa resistência. A ficha informa se alguma proteção também se aplica, para evitar duplicar defesas.
+Ataques e efeitos resolvidos exclusivamente por resistência são métodos distintos. Um efeito psíquico direto, por exemplo, pode ignorar DA, DP e armadura física; armaduras mágicas podem conferir bônus expressos contra certos efeitos. Todo elmo de metal equipado tem, no mínimo, proteção psíquica baixa: **+1 no teste de resistência contra ataques psíquicos**. Esse modificador soma-se ao bônus natural do atributo aplicável, não é DP nem redução percentual de dano. Proteções psíquicas média e alta e regras de acúmulo ainda serão definidas. Ver [[Peças complementares de armadura]]. Não se aplica uma defesa ativa adicional ou redução passiva automaticamente a um efeito que usa resistência. A ficha informa se alguma proteção também se aplica, para evitar duplicar defesas.
 
 [[Atributos]] · [[Testes e dificuldades]] · [[Graus de sucesso]] · [[Defesa]] · [[Ataques]] · [[Magia]] · [[Conjuração em combate]] · [[Tipos e origens de dano]]
