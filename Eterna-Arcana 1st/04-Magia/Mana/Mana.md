@@ -34,7 +34,7 @@ Além desse processo natural, existem outros métodos de obtenção de mana, com
 
 ### Mana como recurso de personagem
 
-A classe determina os valores e a progressão da **Mana máxima** e da **Recuperação de mana**, conforme sua descrição. Mana máxima é a capacidade de armazenamento. Recuperação de mana é o valor de pontos recuperados naturalmente no início de cada turno, até a mana máxima, observadas as condições especiais da criatura e do ambiente.
+Os valores e a progressão da **Mana máxima** e da **Recuperação de mana** serão definidos ao desenvolver cada classe e suas habilidades, conforme sua descrição. Mana máxima é a capacidade de armazenamento. Recuperação de mana é o valor de pontos recuperados naturalmente no início de cada turno, até a mana máxima, observadas as condições especiais da criatura e do ambiente.
 
 A reserva máxima e a velocidade de recuperação são características distintas: uma classe pode ter grande reserva e recuperar lentamente, enquanto outra pode ter uma reserva menor e recuperar mais rapidamente.
 

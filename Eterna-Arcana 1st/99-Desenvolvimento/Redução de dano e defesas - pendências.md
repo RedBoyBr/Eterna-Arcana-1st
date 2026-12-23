@@ -10,12 +10,12 @@
 - A [[Defesa#Defesa Absoluta|Defesa Absoluta (DA)]] determina se o golpe acerta; quando não a alcança, não há dano. A DA base de 5–6 é a referência de teste; armaduras podem incrementá-la. A DP efetiva é a referência do crítico ofensivo.
 - Em [[Defesa#Defesa passiva]], se o ataque atingir a DA e superar a DP, o dano passa integralmente pela proteção. Se igualar ou ficar abaixo dela, a margem defensiva e a proteção (nenhuma, baixa, média ou alta) determinam a redução percentual.
 - Em armaduras médias/pesadas com proteção alta aplicável, uma margem defensiva de 5 ou mais anula integralmente o dano de um ataque que tenha atingido a DA. A aplicação desse efeito quando um 3 natural gera falha crítica sem margem suficiente ainda está em discussão.
-- Esquivar e Aparar bem-sucedidos anulam o dano; Defender bem-sucedido subtrai a Resistência fixa do [[Escudos|escudo]], até 0. O dano restante pode ser reduzido pela DP. Esquiva bem-sucedida também permite deslocamento lateral de até 1,5 m sem penalidade ou custo adicional.
+- Esquivar e Aparar bem-sucedidos anulam o dano; Defender bem-sucedido subtrai a Resistência fixa do [[Escudos|escudo]], até 0. O dano restante pode ser reduzido pela DP. Esquiva bem-sucedida também permite deslocamento lateral de até 1,5 m sem penalidade ou custo adicional e sem provocar ataques de oportunidade.
 - Ataques críticos dobram o dano; o ataque deve alcançar a DA e superar a DP efetiva em 5 ou mais. Uma defesa ativa não altera a referência do crítico.
 - Custos de referência: Defender 2 PM, Aparar 2 PM, Esquivar 3 PM. Sugeridos intervalos 2–3 PM, 2–3 PM e 3–4 PM, respectivamente.
-- [[Guarda Aberta]] aplica +1 PM em ações com equipamento, −1 nas rolagens de defesa ativa e −2 na DP. Persiste até fechar a guarda, salvo duração/efeito específico.
+- [[Guarda Aberta]] aplica +1 PM em ações com equipamento, −1 nas rolagens de defesa ativa e −2 na DP. Cessa automaticamente ao resolver a próxima ação da criatura, após aplicação das penalidades pertinentes, salvo reaplicação ou duração/efeito específico.
 - Aparar exige maestria. Não há mais penalidade adicional de reposicionamento após falhar ao aparar: apenas Guarda Aberta. Isso não elimina possíveis consequências de ataques pesados e outras ações.
-- Escudos possuem Resistência fixa. Durabilidade formal ainda não decidida; preferência por deixar avarias a critério do Mestre sem controle contínuo de desgaste. Resistência não se consome a cada bloqueio.
+- Escudos possuem Resistência fixa. Durabilidade formal ainda não decidida; preferência por deixar avarias a critério do Mestre sem controle contínuo de desgaste. Resistência não se consome a cada bloqueio. Catálogo inicial: escudo grande, de batalha e de cavaleiro (resistências provisórias propostas 7, 3 e 5).
 
 ## Hipóteses anteriores (registro histórico)
 
@@ -23,7 +23,7 @@ Foram discutidas redução fixa, percentual, por margem e híbrida, inclusive um
 
 Histórico: após falhar ao aparar, cogitou-se um custo adicional de reposicionamento da arma. A hipótese foi descartada porque a Guarda Aberta já pune ações com equipamento; aplicar as duas penalidades levaria um aparar de 2 PM a custar 5 PM na segunda tentativa quando a guarda estivesse aberta.
 
-A recuperação automática da guarda no início do turno foi sugerida anteriormente, mas não é regra. O padrão atual é permanecer aberta até a criatura fechar a guarda.
+A recuperação automática da guarda no início do turno foi sugerida anteriormente, mas não é regra. O padrão atual é fechar a guarda ao realizar a próxima ação, sem uma ação independente de 1 PM.
 
 ## Fluxo de resolução a completar
 
@@ -32,7 +32,7 @@ A recuperação automática da guarda no início do turno foi sugerida anteriorm
 - [x] Definir efeitos iniciais da Guarda Aberta e simplificar a falha ao Aparar.
 - [x] Diferenciar escudos por redução fixa de Resistência.
 - [x] Estabelecer referências de custos defensivos e recursos de Vida/Mana por classe.
-- [ ] Finalizar como fechar a guarda: ação proposta de 1 PM, janela de uso, reaplicação e duração; confirmar não acúmulo de penalidades.
+- [x] Guarda fecha automaticamente na próxima ação, sem pagar uma ação separada de Fechar a Guarda; penalidades aplicáveis e reaplicação na resolução (detalhes de timing e não acúmulo em teste).
 - [ ] Definir declaração da defesa ativa (antes da rolagem, depois de conhecer o resultado do ataque e antes do dano, ou depois do dano); resolver empates em disputas.
 - [x] Definir DA como requisito de acerto, distinta de DP e Defesa Ativa; dobrar dano crítico.
 - [x] DA de referência 5–6, modificável por armaduras, e DP efetiva +5 como crítico ofensivo.
@@ -41,15 +41,17 @@ A recuperação automática da guarda no início do turno foi sugerida anteriorm
 - [ ] Criar fichas concretas de armas, com dados de dano, custos em PM, alcance, requisitos, manobras e especializações. Ver [[Armas e ataques - balanceamento]].
 - [ ] Completar fichas de armaduras, escudos e peças modulares; propriedades por tipo/origem de dano, requisitos, pesos, custos, resistência e durabilidade.
 - [ ] Definir quais ataques cada defesa consegue evitar, testar custos e efeitos da Guarda Aberta e a resistência dos escudos.
-- [ ] Consolidar PM padrão, PM antes do primeiro turno, reinício dos contadores de repetição, identidade da mesma ação e iniciativa.
-- [x] Esquiva desloca lateralmente até 1,5 m, alcance corpo a corpo comum de 1,5 m (exceto lanças/chicotes); deslocar e esquivar mantêm preparo se a criatura não for atingida.
-- [ ] Fechar distância por PM, alcances específicos, saída de alcance e ataque de reação (inclusive se esquiva dispensa essa reação).
-- [ ] Definir valores de [[Vida]] e [[Mana]] por classe, multiclasse, recuperação, duração de turnos e recuperação fora de combate.
+- [x] Registrar iniciativa em ordem decrescente, com redução voluntária em 2 para organizar aliados. Ver [[Iniciativa]].
+- [ ] Consolidar PM padrão, PM antes do primeiro turno, reinício dos contadores de repetição, identidade da mesma ação, fórmula de iniciativa e desempates.
+- [x] Esquiva desloca lateralmente até 1,5 m sem ataque de oportunidade; alcance corpo a corpo comum de 1,5 m (exceto lanças/chicotes). Dano integralmente absorvido não interrompe preparo; dano positivo ou outra ação com equipamento interrompe.
+- [x] Deslocamento comum custa 1 PM por 3 m; cada nova ação de deslocamento acrescenta 1 PM cumulativo.
+- [ ] Fechar alcances específicos, frações e agrupamento de deslocamento, saída de alcance e ataque de reação (incluindo deslocamento forçado).
+- [ ] Na etapa de classes e suas habilidades, definir valores de [[Vida]], [[Mana]] e Recuperação de mana por classe; multiclasse, recuperação, duração de turnos e recuperação fora de combate.
 - [x] Fixar arredondamento do dano final para cima (0 quando anulado; não arredondar o valor removido). Manter a tabela percentual atual para teste.
 - [ ] Simular combate em diferentes situações: ataques pequenos repetidos, golpes pesados, magia, múltiplos inimigos e personagens especializados. Balancear defesa, dano, PM, Vida e Mana em conjunto.
 
 ## Próximo foco recomendado
 
-Construir um conjunto de fichas de armas e testar a frequência dos críticos (referência DP efetiva +5), o arredondamento para cima e os percentuais adotados. Antes de fixar os valores de dano e Vida, fechar as regras de declaração de defesas, empate, fechamento da guarda, movimento e reação ao sair do alcance. Depois, criar protótipos de personagens e testar o combate antes de fechar a progressão das maestrias e classes.
+Construir um conjunto de fichas de armas e testar a frequência dos críticos (referência DP efetiva +5), o arredondamento para cima e os percentuais adotados. Antes de fixar os valores de dano e Vida, fechar as regras de declaração de defesas, empate, ataques direcionados, testes de resistência e reação ao sair do alcance. Vida e Mana serão definidas na etapa das classes. Depois, criar protótipos de personagens e testar o combate antes de fechar a progressão das maestrias e classes.
 
 [[Desenvolvimento]] · [[Requisitos de equipamentos e Pontos de Movimento]] · [[Combate]] · [[Armaduras]] · [[Escudos]] · [[Vida]] · [[Mana]]

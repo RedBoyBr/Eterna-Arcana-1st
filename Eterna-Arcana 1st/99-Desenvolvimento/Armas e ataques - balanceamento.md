@@ -2,7 +2,9 @@
 
 Registro de trabalho. Os onze caminhos de família, métodos Normal/Rápido/Pesado, propriedades independentes, seis manobras, preparação conforme arma, Defesa Absoluta como mínimo de acerto, DP como referência do crítico ofensivo e dobro do dano crítico são a direção atual. Ver [[Armas]], [[Propriedades das armas]], [[Manobras de combate]], [[Preparação de ataques]], [[Ataques]] e [[Defesa]].
 
-## Protótipos de dano (não definitivos)
+## Catálogo e protótipos de dano (não definitivos)
+
+O catálogo inicial de 22 armas está em [[Armas#Catálogo inicial]] e o de três escudos está em [[Escudos#Catálogo inicial]]. Não preencher fichas numéricas de armas nesta etapa: o autor definirá danos e custos posteriormente. Os exemplos a seguir são hipóteses de discussões anteriores, preservadas apenas como referência histórica de balanceamento; não são valores adotados para as armas listadas.
 
 Escala de dados de dano semelhante à de D&D como inspiração geral. A maestria poderá elevar diretamente o dano em vez de acumular grandes bônus de acerto; técnicas e ataques combinados devem representar uma ameaça comparável a magias fortes. Aumentos temporários por habilidades/mana ficam para desenvolvimento posterior. Valores iniciais de dano, custos e benefícios ainda precisam ser testados.
 
@@ -36,14 +38,15 @@ O crítico ofensivo usa DP efetiva +5, desde que o ataque tenha atingido a DA; a
 
 - [x] DA base de 5–6 para teste, podendo aumentar com armaduras; DP efetiva é referência do crítico ofensivo (margem ≥5), dano dobrado.
 - [ ] Ajustar DA/DP em teste, definir modificadores por armadura e situações, empate e efeitos de resultados naturais; avaliar a frequência de críticos contra DP baixas.
-- [ ] Definir catálogo concreto, custos/dados de dano, efeitos de propriedades, alcance, requisitos de cada arma.
-- [x] Perde preparação ao ser atingido ou usar equipamento em outra ação; deslocar e esquivar preservam o preparo.
-- [ ] Definir duração, conclusão, repetição, acertos totalmente absorvidos e exceções da preparação por arma.
-- [x] Manobras vinculadas a ataques usam os PM do método; Mirar é independente, 1 PM e +1 no acerto à distância.
-- [ ] Definir testes, efeitos, duração (incluindo Mirar e acúmulo), compatibilidade por arma e requisitos de maestria/método.
-- [x] Alcance corpo a corpo comum de 1,5 m; exceções lanças/chicotes. Esquiva bem-sucedida permite deslocar lateralmente até 1,5 m.
-- [ ] Definir deslocamento comum por PM, alcances individuais de exceções e à distância; reação ao sair do alcance (custo, momento, métodos permitidos e eventual exceção de esquiva).
+- [x] Selecionar o catálogo inicial de 22 armas e três escudos.
+- [ ] Definir custos/dados de dano, propriedades, métodos, alcance e requisitos de cada arma; testar valores-base de resistência dos escudos (propostas 3, 5 e 7).
+- [x] Perde preparação ao receber dano positivo ou usar equipamento em outra ação; dano integralmente absorvido, deslocamento e esquiva não interrompem por si sós.
+- [ ] Definir duração, conclusão, repetição e exceções da preparação por arma.
+- [x] Registrar os efeitos das seis manobras em [[Manobras de combate]]; manobras vinculadas a ataques usam os PM do método; Mirar acrescenta 1 PM ao tiro por +1 de acerto.
+- [ ] Definir testes específicos, custos de confrontos independentes, ataques direcionados (braço/mão/pernas), limites de duração e acúmulo, compatibilidade por arma e requisitos de maestria/método.
+- [x] Alcance corpo a corpo comum de 1,5 m; exceções lanças/chicotes. Esquiva bem-sucedida permite deslocar lateralmente até 1,5 m sem provocar ataque de oportunidade. Deslocamento comum: 1 PM por 3 m, +1 PM por nova ação de deslocamento.
+- [ ] Definir alcances individuais de exceções e à distância; reação ao sair do alcance (custo, momento, métodos permitidos, deslocamentos forçados); confirmar agrupamento de deslocamento contínuo e frações.
 - [ ] Testar manobras com peças complementares, escudos e condições.
-- [ ] Testar os valores de Vida, Mana, PM, dano, proteção, frequência de críticos e progressão juntos.
+- [ ] Testar os valores de Vida, Mana, PM, dano, proteção, frequência de críticos e progressão juntos. Vida, Mana e Recuperação de mana serão definidas ao desenvolver as classes e suas habilidades.
 
 [[Desenvolvimento]] · [[Redução de dano e defesas - pendências]] · [[Maestria]]

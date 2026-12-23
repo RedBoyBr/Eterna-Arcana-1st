@@ -31,7 +31,7 @@ Esquivar, defender e aparar são ações que podem ser realizadas fora do própr
 
 ### Esquivar
 
-Defesa ativa pela mobilidade da criatura. Não depende de arma ou escudo. Destreza, limitações de mobilidade e armadura podem influenciar suas condições de uso. O sucesso anula o dano e a falha abre a guarda. Uma esquiva bem-sucedida permite também deslocar-se lateralmente em até 1,5 m sem custo adicional de PM ou penalidade pela movimentação lateral. Esse deslocamento pode retirar a criatura do alcance corpo a corpo comum de quem ela esquivou, conforme o posicionamento; lanças e chicotes podem ter alcance superior. O momento preciso do deslocamento e se ele dispensa a reação por sair do alcance continuam a definir. A cada repetição, o custo aumenta.
+Defesa ativa pela mobilidade da criatura. Não depende de arma ou escudo. Destreza, limitações de mobilidade e armadura podem influenciar suas condições de uso. O sucesso anula o dano e a falha abre a guarda. Uma esquiva bem-sucedida permite também deslocar-se lateralmente em até 1,5 m sem custo adicional de PM ou penalidade pela movimentação lateral. Esse deslocamento pode retirar a criatura do alcance corpo a corpo comum de quem ela esquivou, conforme o posicionamento; lanças e chicotes podem ter alcance superior. O deslocamento da Esquiva não provoca ataques de oportunidade. O momento preciso do deslocamento continua a definir. A cada repetição, o custo aumenta.
 
 ### Defender
 
@@ -41,7 +41,7 @@ Defesa ativa que exige um [[Escudos|escudo]] utilizável. Em caso de sucesso, su
 
 Defesa ativa feita com uma arma; exige [[Maestria]] correspondente. O sucesso anula o dano. Uma falha abre a guarda, **sem penalidade adicional de reposicionamento da arma**. A hipótese anterior de acrescentar um PM por reposicionamento após falhar foi descartada, pois tornava aparar excessivamente arriscado. Isso não altera consequências próprias de outras ações, como reerguer a arma após um ataque pesado.
 
-Exemplo: aparar custa 2 PM. Se a primeira tentativa falhar, outra tentativa com a guarda aberta custa 4 PM (2 base + 1 repetição + 1 por utilizar equipamento com a Guarda Aberta), além da penalidade de −1 na rolagem defensiva.
+Exemplo: aparar custa 2 PM. Se a primeira tentativa falhar, outra tentativa com a guarda aberta custa 4 PM (2 base + 1 repetição + 1 por utilizar equipamento com a Guarda Aberta), além da penalidade de −1 na rolagem defensiva. Ao resolver essa ação, a guarda se fecha se não for novamente aberta pela falha ou outro efeito.
 
 ## Defesa passiva
 
@@ -66,7 +66,7 @@ Modelo adotado para os primeiros testes, sujeito a balanceamento:
 
 A última linha permite que um ataque que tenha alcançado a DA, mas fique 5 ou mais abaixo da DP, seja completamente anulado por uma armadura média ou pesada com proteção alta contra aquele dano. Trata-se da margem da falha crítica do **atacante** contra a proteção passiva, não de uma falha crítica do defensor. É uma exceção ao dano mínimo.
 
-**Cálculo: dano final = dano restante × (1 − porcentagem de redução), arredondado sempre para cima ao inteiro seguinte quando houver fração.** Arredondar o dano final, não a quantidade de dano removida. Exemplo: 7 de dano com redução de 25% resulta em 5,25, portanto 6 de dano. Redução de 100% ou dano já igual a 0 resulta em 0; uma redução parcial de dano inteiro positivo deixa pelo menos 1. Os percentuais da tabela são os valores iniciais para teste em combate.
+**Cálculo: dano final = dano restante × (1 − porcentagem de redução), arredondado sempre para cima ao inteiro seguinte quando houver fração.** Arredondar o dano final, não a quantidade de dano removida. Exemplo: 7 de dano com redução de 25% resulta em 5,25, portanto 6 de dano. Redução de 100% ou dano já igual a 0 resulta em 0; um golpe integralmente absorvido não interrompe um [[Preparação de ataques|ataque preparado]]; uma redução parcial de dano inteiro positivo deixa pelo menos 1. Os percentuais da tabela são os valores iniciais para teste em combate.
 
 Não se soma automaticamente a proteção passiva ao resultado de uma defesa ativa. Ainda falta decidir se um 3 natural que rebaixe o grau de ataque para falha crítica sem alcançar margem de 5 também permite a anulação passiva.
 

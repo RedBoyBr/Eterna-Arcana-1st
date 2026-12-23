@@ -31,4 +31,4 @@ A progressão pessoal utiliza o nível total do personagem, evitando concessões
 
 ### Recursos da classe
 
-Cada classe definirá em sua descrição a **Vida máxima**, a **Mana máxima** e a **Recuperação de mana** (quantidade recuperada no início do próprio turno). Os valores e sua progressão ao longo dos níveis são específicos das classes; ainda é necessário definir como combinar os recursos na multiclasse comum e exclusiva. Ver [[Vida]] e [[Mana]].
+Na etapa de escrita das classes e suas habilidades, cada classe definirá em sua descrição a **Vida máxima**, a **Mana máxima** e a **Recuperação de mana** (quantidade recuperada no início do próprio turno). Os valores e sua progressão ao longo dos níveis são específicos das classes; ainda é necessário definir como combinar os recursos na multiclasse comum e exclusiva. Ver [[Vida]] e [[Mana]].

@@ -1,32 +1,48 @@
 # Manobras de combate
 
-As manobras básicas escolhidas são seis. O catálogo fica restrito a elas por enquanto, sem adicionar Avaliar ou Preparar como manobras ofensivas genéricas. Preparação de ataques continua existindo conforme a arma, como regra separada.
+As seis manobras básicas são Fintar, Derrubar, Empurrar, Desarmar, Agarrar e Mirar. A preparação de ataques continua sendo uma regra separada. As compatibilidades são definidas na ficha de cada arma, que pode exigir métodos de ataque, propriedades ou maestrias específicos. A família de maestria não garante acesso a todas as manobras. Uma espada normalmente não permite Agarrar, enquanto chicotes e manoplas podem permitir.
 
-| Manobra | Objetivo geral |
-| --- | --- |
-| Fintar | Enganar o adversário e prejudicar sua defesa. |
-| Derrubar | Comprometer o equilíbrio do adversário e fazê-lo cair. |
-| Empurrar | Deslocar o adversário. |
-| Desarmar | Fazer o adversário perder o controle de um equipamento. |
-| Agarrar | Restringir a movimentação de uma criatura. |
-| Mirar | Aumentar a precisão de um ataque com arma de longo alcance. |
+As manobras vinculadas a ataques têm o mesmo custo em PM do método correspondente, sem cobrar uma segunda ação separada de manobra além do ataque. Aplicam-se as regras de repetição e penalidades. Mirar modifica o custo do disparo em +1 PM; situações que usam uma defesa ativa ou um confronto sem ataque precisam ter seus custos especificados, sem criar valores não definidos.
 
-## Compatibilidade
+## Fintar
 
-Cada arma indica em sua própria descrição quais manobras podem ser feitas com ela. A família de maestria não implica que todas as armas compartilhem todas as manobras. Por exemplo, uma espada não é apropriada para Agarrar, enquanto um chicote e uma manopla podem permitir essa manobra. Manobras desarmadas poderão ter regras próprias.
+Vinculada ao **Ataque Rápido**. Custa os PM desse método e exige uma arma compatível. Se o oponente tentar Aparar o ataque, quem finta pode contra-aparar a tentativa, tornando-o vulnerável. Se a finta for bem-sucedida, o oponente sofre [[Guarda Aberta]] e desvantagem no próximo movimento com a espada (interpretação de trabalho: próxima ação com a arma usada para aparar, quando a técnica for compatível). Se o atacante falhar na finta, ele próprio fica com a Guarda Aberta.
 
-Propriedades podem habilitar ou limitar os métodos de ataque; técnicas específicas podem exigir um método de ataque, uma propriedade ou uma maestria.
+O contra-aparar integra a manobra, não uma segunda tentativa de defesa ativa contra o mesmo ataque. A desvantagem específica é separada da Guarda Aberta; fechar a guarda com alguma outra ação não elimina por si só a desvantagem na próxima ação com a arma. Teste concreto do contra-aparar, como resolver o dano do ataque, como lidar com outras respostas do defensor, duração e compatibilidade por arma ainda serão definidos.
 
-As manobras vinculadas a um ataque custam os mesmos PM do método de ataque exigido, sem somar um custo independente de manobra ao custo do ataque. Aplicam-se as demais regras pertinentes de repetição e penalidades.
+## Derrubar
 
-**Mirar:** ação independente para armas de longo alcance, com custo base de **1 PM** e bônus de **+1 na rolagem de acerto**. A duração, o momento de uso, a possibilidade de acumular e a interação com preparações ainda precisam ser definidos; não presumir acúmulo ilimitado.
+Pode ocorrer por confronto de Força entre as criaturas ou por um ataque que atinja as pernas e cujo alvo falhe em um teste de resistência. No caso bem-sucedido, o alvo cai. Todos os ataques contra uma criatura caída têm vantagem até ela se levantar. Levantar-se custa **1 PM** de base.
 
-**Fintar:** só pode ser utilizada com Ataque Rápido e tem o mesmo custo base de PM desse ataque. Não se presume a cobrança de um ataque rápido mais uma finta em separado. A resolução exata (incluindo se causa dano, efeito, duração, teste e como conta para repetição) ainda será definida. Uma arma que não permite Ataque Rápido não permite essa técnica nas condições normais.
+A definir: como declarar ataques direcionados, qual teste de resistência utilizar, custos quando não associado a um método de ataque, limitações de deslocamento e ação da criatura caída, e efeitos específicos de equipamentos.
+
+## Empurrar
+
+Confronto de Força. Quem perde é deslocado em **1,5 m**, ou mais se houver uma habilidade que aumente essa distância. A manobra não impõe desvantagem por si só: sua finalidade é reposicionar a criatura. A direção, obstáculos, custo de um confronto não vinculado a ataque e interações com ataques de oportunidade por deslocamento forçado serão definidos.
+
+## Desarmar
+
+Há duas possibilidades:
+
+- Ataque que atinja o braço ou a mão do oponente: o alvo realiza um teste de resistência para segurar sua arma. Se falhar, é desarmado.
+- Se a arma do alvo já estiver agarrada, pode-se forçar um confronto de Força para tentar desarmá-lo.
+
+A definir: regra para atingir partes do corpo, teste de resistência, perda/liberação do equipamento, custo do confronto sem método de ataque e interação com peças complementares de armadura.
+
+## Agarrar
+
+Pode-se agarrar a arma do oponente durante Aparar ou agarrar a própria criatura com um ataque compatível. A criatura agarrada tem sua movimentação restringida a **1,5 m de distância de quem a agarrou**. Agarrar uma arma pode criar a oportunidade de desarmá-la mediante confronto de Força.
+
+A definir: teste de agarrar, se agarrar a arma é opção do próprio Aparar ou uma etapa adicional, custo e requisitos específicos, como escapar ou soltar, consequências para movimentos da arma agarrada e deslocamento de quem agarrou. O limite de distância não é uma duração nem uma imobilização total.
+
+## Mirar
+
+Ao realizar um tiro com arma de longo alcance, pode-se gastar **1 PM adicional** para somar **+1 no acerto daquele tiro**. O bônus está associado ao tiro, não ao dano. A regra não estabelece acúmulo de múltiplas miras no mesmo ataque; duração em caso de preparo ou possibilidade de separar mira e disparo ainda serão definidas.
 
 ## Proteções específicas
 
-As peças complementares das [[Armaduras]] podem influenciar determinadas manobras. Exemplos de propriedades possíveis: manoplas reforçadas resistem a Desarmar; grevas protegem contra Derrubar; botas especiais resistem a Empurrar. Esses efeitos dependem da ficha da peça, não são universais.
+As peças complementares das [[Armaduras]] podem influenciar determinadas manobras. Exemplos de propriedades possíveis: manoplas reforçadas resistem a Desarmar; grevas protegem contra Derrubar; botas especiais resistem a Empurrar. Esses efeitos dependem da ficha de cada peça, não são universais.
 
-As maestrias podem aprimorar técnicas compatíveis e desbloquear opções específicas. Os custos base seguem a regra acima; testes disputados, efeitos, duração, associação de métodos às demais manobras e graus de treinamento permanecem em desenvolvimento.
+As maestrias podem aprimorar técnicas compatíveis e desbloquear opções específicas. Os efeitos básicos acima foram definidos pelo autor, mas associação dos métodos de ataque às demais manobras, testes específicos, custos dos confrontos independentes, empates e requisitos ainda precisam ser fechados.
 
-[[Armas]] · [[Maestria]] · [[Ataques]] · [[Testes disputados]] · [[Armaduras]]
+[[Armas]] · [[Maestria]] · [[Ataques]] · [[Testes disputados]] · [[Armaduras]] · [[Defesa]] · [[Movimento]]

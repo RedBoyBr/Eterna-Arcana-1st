@@ -1,6 +1,6 @@
 # Vida
 
-A Vida representa a quantidade de dano que uma criatura consegue suportar. A Vida máxima e a sua progressão são definidas por classe, em sua descrição. A Constituição está relacionada ao vigor e à saúde, mas seu efeito numérico sobre a Vida ainda será estabelecido. A integração com multiclasse e raças também precisa ser definida.
+A Vida representa a quantidade de dano que uma criatura consegue suportar. A Vida máxima e a sua progressão são definidas por classe, em sua descrição. Seus valores serão desenvolvidos junto das classes e de suas habilidades, não na etapa atual de catálogo de equipamentos. A Constituição está relacionada ao vigor e à saúde, mas seu efeito numérico sobre a Vida ainda será estabelecido. A integração com multiclasse e raças também precisa ser definida.
 
 ## Recuperação
 
