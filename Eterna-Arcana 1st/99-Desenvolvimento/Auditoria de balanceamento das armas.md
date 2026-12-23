@@ -152,3 +152,7 @@ A semelhança de dano não é suficiente para agrupar. A regra de trabalho é fa
 - [ ] Reavaliar danos quando Vida, Mana e Recuperação de Mana variarem por classe. Ainda não é possível garantir equilíbrio global sem esses parâmetros.
 
 [[Desenvolvimento]] · [[Armas e ataques - balanceamento]] · [[Armas]] · [[Maestria]] · [[Defesa]] · [[Escudos]] · [[Movimento]] · [[Manobras de combate]]
+
+## Migração de atributos
+
+As comparações e os requisitos numéricos documentados nas tabelas de auditoria anteriores são históricos (escala 0–20). Os 50 requisitos vigentes estão nas fichas de armas, agora na escala 0–30, convertidos proporcionalmente e arredondados para cima. A migração não altera danos, custos ou propriedades auditadas.

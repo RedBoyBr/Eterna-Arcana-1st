@@ -5,7 +5,7 @@
 **Empunhadura:** Versátil 
 **Peso:** 1 kg  
 **Propriedades:** Recarga Mágica (2 Mana), Armado.
-**Requisito mínimo:** 2 Força  
+**Requisito mínimo:** 3 Força  
 
 ## Métodos de ataque
 

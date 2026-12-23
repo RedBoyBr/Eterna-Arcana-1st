@@ -61,7 +61,7 @@ Total: 50 armas em 20 famílias. A inclusão da Alabarda em Lanças e da Rapieir
 ## Dados de cada arma
 
 - Nome e família.
-- [[Propriedades das armas|Propriedades]], requisitos (quando existirem, sem requisito ideal), peso, alcance e empunhadura, conforme o modelo de ficha da Adaga.
+- [[Propriedades das armas|Propriedades]], requisitos (quando existirem, sem requisito ideal), peso, alcance e empunhadura, conforme o modelo de ficha da Adaga. Os requisitos de Força das 50 fichas foram migrados para a escala 0–30: multiplicação dos antigos requisitos por 1,5 e arredondamento para cima, mantendo a proporção com o valor neutro 15. São referências para teste; não se alteram automaticamente o dano ou os custos de PM.
 - Métodos de ataque permitidos (Normal, Rápido, Pesado), custo em PM, dados de dano, tipo e origem do dano de cada um.
 - Preparação e execução: se houver, custos em PM de cada etapa e regras para manter o ataque preparado. A ficha possui campos de custo total, preparo e execução por método. Se não houver preparo, usar “Não” (ou 0). Registrar apenas os métodos disponíveis na ficha preenchida; as linhas dos três métodos nas fichas em branco servem de referência. Modelo de trabalho: o preparo compõe o custo total, não é um custo adicional (execução = custo total − preparo).
 - [[Manobras de combate|Manobras]] compatíveis, com links para suas regras; a indicação “requer maestria (grau a definir)” identifica técnica avançada da arma, ainda sem nível exato.

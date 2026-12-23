@@ -8,7 +8,7 @@
 **Empunhadura:** Uma mão  
 **Peso:** 1,5 kg  
 **Propriedades:** Arremessável  
-**Requisito mínimo:** Força 4  
+**Requisito mínimo:** Força 6  
 
 ## Métodos de ataque
 
@@ -20,7 +20,7 @@
 
 ## Manobras compatíveis
 
-- [[Fintar]]
+- [[Fintar]] — requer maestria Iniciante.
 - [[Derrubar]] — requer maestria (grau a definir).
 - [[Empurrar]]
 

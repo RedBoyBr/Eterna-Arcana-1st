@@ -8,7 +8,7 @@
 **Empunhadura:** Uma mão  
 **Peso:** 1 kg  
 **Propriedades:** Leve, Arremessável  
-**Requisito mínimo:** Força 4  
+**Requisito mínimo:** Força 6  
 
 ## Métodos de ataque
 

@@ -7,7 +7,7 @@
 **Empunhadura:** Duas mãos  
 **Peso:** 2 kg  
 **Propriedades:** —  
-**Requisito mínimo:** Força 6  
+**Requisito mínimo:** Força 9  
 
 ## Métodos de ataque
 
@@ -19,7 +19,7 @@
 
 ## Manobras compatíveis
 
-- [[Fintar]]
+- [[Fintar]] — requer maestria Iniciante.
 - [[Desarmar]] — requer maestria (grau a definir).
 
 ## Descrição

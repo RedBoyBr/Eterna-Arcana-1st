@@ -6,7 +6,7 @@
 **Empunhadura:** Uma mão 
 **Peso:** 0,5 kg 
 **Propriedades:** Leve, Acuidade, Arremessável  
-**Requisito mínimo:** 2 Força    
+**Requisito mínimo:** 3 Força    
 
 ## Métodos de ataque
 
@@ -17,7 +17,7 @@
 
 ## Manobras compatíveis
 
-- [[Fintar]]
+- [[Fintar]] — requer maestria Iniciante.
 
 ## Descrição
 

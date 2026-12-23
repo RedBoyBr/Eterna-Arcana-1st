@@ -17,7 +17,10 @@ Valores adotados como referência inicial de teste, inspirados na granularidade 
 
 - Declarar a região antes da defesa. Ver [[Ataques#Resolução]].
 - Uma manobra que dependa de acertar determinada região (Desarmar no braço/mão, Derrubar nas pernas) exige o acerto e o teste de resistência correspondente, quando aplicável. Se todo o dano for absorvido, não aplicar efeito adicional que dependa do dano daquele ataque. Técnicas independentes de dano, como confrontos de Força, seguem suas próprias regras.
-- Peças complementares de [[Armaduras]] podem oferecer propriedades condicionais, modificadores no teste de resistência ou proteção localizada contra o efeito; capacete, manoplas, braçadeiras, grevas e botas são exemplos. Não calcular defesa individual de cada parte em todo ataque.
+- Ataques gerais e ataques direcionados ao peito/tronco, braços ou pernas usam a DA, DP e proteção da armadura principal. Ataques direcionados à cabeça, mãos ou pés usam a defesa e proteção do equipamento independente da região, se houver; não somar a armadura principal. Sem proteção equipada na região, usar a DA e DP naturais aplicáveis e a eventual proteção natural. A região escolhida determina a DP de referência para os graus críticos e a redução percentual. A declaração e resolução de defesas ativas e os modificadores de Guarda Aberta não mudam.
+- [[Peças complementares de armadura]] podem ainda oferecer propriedades e bônus condicionais em testes de resistência, conforme a ficha. Não calcular defesa individual de cada parte em ataques convencionais.
+
+Exemplo: um cavaleiro com placas (DA 8, DP 13) sem elmo usa sua DA e DP naturais (DA de referência 5–6, DP 8) contra ataque direcionado à cabeça, que continua sujeito a −4 na rolagem. Não há crítico automático por localização.
 
 A definir: modificadores por tamanho e anatomia, criaturas sem certas regiões, interações de peças específicas e dificuldades dos testes de resistência. A cabeça é apenas uma localização de trabalho; efeitos particulares serão definidos nas habilidades e equipamentos, sem multiplicador de dano universal.
 

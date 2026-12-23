@@ -5,7 +5,7 @@
 **Empunhadura:** Versátil
 **Peso:** 2,5 kg
 **Propriedades:** Acuidade
-**Requisito mínimo:** 4 Força
+**Requisito mínimo:** 6 Força
 
 ## Métodos de ataque
 

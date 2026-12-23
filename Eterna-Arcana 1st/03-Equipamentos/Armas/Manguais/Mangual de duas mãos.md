@@ -6,8 +6,8 @@
 **Alcance corpo a corpo:** 1,5 m  
 **Empunhadura:** Duas mãos  
 **Peso:** 3,5 kg  
-**Propriedades:** Flexível  
-**Requisito mínimo:** Força 9  
+**Propriedades:** Flexível, Imparável  
+**Requisito mínimo:** Força 14  
 
 ## Métodos de ataque
 

@@ -7,7 +7,7 @@
 **Empunhadura:** Duas mãos  
 **Peso:** 3 kg  
 **Propriedades:** —  
-**Requisito mínimo:** Força 10  
+**Requisito mínimo:** Força 15  
 
 ## Métodos de ataque
 

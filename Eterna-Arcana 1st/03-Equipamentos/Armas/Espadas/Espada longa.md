@@ -7,7 +7,7 @@
 **Empunhadura:** Versátil  
 **Peso:** 2 kg  
 **Propriedades:** —  
-**Requisito mínimo:** Força 5  
+**Requisito mínimo:** Força 8  
 
 ## Métodos de ataque
 
@@ -19,7 +19,7 @@
 
 ## Manobras compatíveis
 
-- [[Fintar]]
+- [[Fintar]] — requer maestria Iniciante.
 - [[Desarmar]] — requer maestria (grau a definir).
 
 ## Descrição

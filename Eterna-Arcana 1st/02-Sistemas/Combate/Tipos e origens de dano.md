@@ -35,6 +35,6 @@ A distinção permite que armaduras, itens e efeitos tenham propriedades especí
 
 ## Método de resolução
 
-O tipo ou a origem do dano não determinam sozinhos seu método de resolução. A ficha do efeito indica se há rolagem de ataque, teste de resistência ou outra resolução. Um projétil mágico pode ser um ataque de dano físico; um efeito diretamente psíquico normalmente exige resistência de Vontade e ignora DA, DP e proteção física. Armaduras mágicas podem conceder bônus condicionais de resistência, se descritos na ficha; não se presume proteção mental pela armadura. Ver [[Testes de resistência]].
+O tipo ou a origem do dano não determinam sozinhos seu método de resolução. A ficha do efeito indica se há rolagem de ataque, teste de resistência ou outra resolução. Um projétil mágico pode ser um ataque de dano físico; um efeito diretamente psíquico normalmente exige resistência de Vontade e ignora DA, DP e proteção física. Armaduras mágicas podem conceder bônus condicionais de resistência, se descritos na ficha; não se presume proteção mental pela armadura principal. Elmos de metal possuem pelo menos proteção psíquica baixa, que concede +1 ao teste de resistência contra ataques psíquicos, independentemente de serem mágicos por si próprios. Não se aplica a tabela de redução física a esse bônus. Ver [[Testes de resistência]].
 
 [[Armaduras]] · [[Defesa]] · [[Magia]] · [[Elementos]]

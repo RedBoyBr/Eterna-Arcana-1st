@@ -5,7 +5,7 @@
 **Empunhadura:** Duas mãos  
 **Peso:** 6 kg  
 **Propriedades:** Recarga Mágica (3 Mana), Armado
-**Requisito mínimo:** Força 8  
+**Requisito mínimo:** Força 12  
 
 ## Métodos de ataque
 

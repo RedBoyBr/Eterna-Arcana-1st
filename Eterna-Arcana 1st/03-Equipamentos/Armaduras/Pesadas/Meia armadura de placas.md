@@ -8,11 +8,12 @@ DP e DA maiores que as do peitoral, mas menor proteção perfurante e maior requ
 | Característica | Valor |
 | --- | --- |
 | Categoria | Pesada |
+| Cobertura | Peito, braços e pernas |
 | DA de referência | 7 |
 | DP | 12 |
 | Perda inerente de PM | 4 |
 | PM máximos antes de outras penalidades (base 15) | 11 |
-| Requisito de Força | 12 (proposto) |
+| Requisito de Força | 18 (referência de teste) |
 | Peso | — |
 
 ## Proteção por tipo de dano
@@ -34,6 +35,6 @@ A perda inerente de PM sempre se aplica. A penalidade adicional por Força insuf
 
 ## Propriedades e complementos
 
-— A definir conforme a composição modular e a proteção localizada. A DA de referência corresponde à criatura comum equipada, não a um bônus que se soma integralmente à DA natural.
+A cobertura principal inclui peito, braços e pernas; mãos, cabeça e pés utilizam [[Peças complementares de armadura|itens independentes]]. Propriedades adicionais a definir. A DA de referência corresponde à criatura comum equipada, não a um bônus que se soma integralmente à DA natural.
 
 [[Armaduras]] · [[Defesa#Defesa passiva]] · [[Tipos e origens de dano]] · [[Maestria]] · [[Requisitos de equipamentos e Pontos de Movimento]]

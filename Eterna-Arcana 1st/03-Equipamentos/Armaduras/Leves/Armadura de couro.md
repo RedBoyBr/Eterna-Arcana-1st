@@ -8,11 +8,12 @@ Proteção contra cortes e DP maior que a do gibão; menor eficácia contra impa
 | Característica | Valor |
 | --- | --- |
 | Categoria | Leve |
+| Cobertura | Peito, braços e pernas |
 | DA de referência | 5 |
 | DP | 9 |
 | Perda inerente de PM | 1 |
 | PM máximos antes de outras penalidades (base 15) | 14 |
-| Requisito de Força | 4 (proposto) |
+| Requisito de Força | Nenhum no protótipo |
 | Peso | — |
 
 ## Proteção por tipo de dano
@@ -30,10 +31,10 @@ Proteção contra cortes e DP maior que a do gibão; menor eficácia contra impa
 
 A origem e as propriedades específicas do efeito podem alterar a aplicação desta proteção. Os campos — permanecem a definir.
 
-A perda inerente de PM sempre se aplica. A penalidade adicional por Força insuficiente ainda será definida; não há um segundo requisito ideal.
+A perda inerente de PM continua aplicável. Não há requisito de Força neste protótipo.
 
 ## Propriedades e complementos
 
-— A definir conforme a composição modular e a proteção localizada. A DA de referência corresponde à criatura comum equipada, não a um bônus que se soma integralmente à DA natural.
+A cobertura principal inclui peito, braços e pernas; mãos, cabeça e pés utilizam [[Peças complementares de armadura|itens independentes]]. Propriedades adicionais a definir. A DA de referência corresponde à criatura comum equipada, não a um bônus que se soma integralmente à DA natural.
 
 [[Armaduras]] · [[Defesa#Defesa passiva]] · [[Tipos e origens de dano]] · [[Maestria]] · [[Requisitos de equipamentos e Pontos de Movimento]]

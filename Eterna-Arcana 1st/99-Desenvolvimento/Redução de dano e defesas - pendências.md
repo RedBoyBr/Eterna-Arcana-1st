@@ -5,7 +5,7 @@
 
 ## Base atual
 
-- [[Armaduras]] seguem o modelo modular híbrido (armadura principal + complementos). Catálogo experimental atualizado com DP de 8 a 13 e perdas de 0 a 5 PM; 9 fichas individuais. A DP 8 sem proteção serve de referência contra críticos, mas não reduz dano. O antigo catálogo com DP 3–13 é hipótese substituída.
+- [[Armaduras]] seguem o modelo modular híbrido (armadura principal cobre peito/braços/pernas; cabeça, mãos e pés independentes). Catálogo experimental atualizado com DP de 8 a 13 e perdas de 0 a 5 PM; 9 fichas individuais. A DP 8 sem proteção serve de referência contra críticos, mas não reduz dano. O antigo catálogo com DP 3–13 é hipótese substituída.
 - [[Tipos e origens de dano|Tipo e origem do dano]] são distintos e podem interferir nas propriedades defensivas.
 - A [[Defesa#Defesa Absoluta|Defesa Absoluta (DA)]] determina se há dano efetivo; abaixo dela o golpe pode tocar sem causar dano. Falha crítica é um erro do atacante, definido pela margem contra DP, não por ficar abaixo da DA. A DA base de 5–6 é a referência de teste; armaduras podem incrementá-la. A DP efetiva é a referência do crítico ofensivo.
 - Em [[Defesa#Defesa passiva]], se o ataque atingir a DA e superar a DP, o dano passa integralmente pela proteção. Se igualar ou ficar abaixo dela, a margem defensiva e a proteção (nenhuma, baixa, média ou alta) determinam a redução percentual.
@@ -42,7 +42,8 @@ A recuperação automática da guarda no início do turno foi sugerida anteriorm
 - [x] Criar fichas individuais de armas (50 no catálogo atual), incluindo campo de preparo e execução para cada método.
 - [ ] Revisar as fichas preenchidas e completar dúvidas remanescentes com dados de dano, custos em PM, alcance, requisitos, manobras e especializações. Ver [[Armas e ataques - balanceamento]].
 - [x] Criar fichas individuais experimentais de 9 armaduras e 3 escudos, com DA/DP, proteção física, requisitos de armadura propostos, resistência e custos.
-- [ ] Validar fichas e completar peças modulares, proteção não física, peso, requisitos dos escudos, penalidades por insuficiência de Força e durabilidade.
+- [x] Definir cobertura e defesa localizada: região desprotegida usa defesa natural, sem somar a armadura principal. Todo elmo metálico oferece no mínimo +1 em resistência psíquica.
+- [ ] Validar fichas e completar estatísticas das peças complementares, proteção não física, peso, requisitos dos escudos, penalidades por insuficiência de Força e durabilidade.
 - [ ] Definir quais ataques cada defesa consegue evitar, testar custos e efeitos da Guarda Aberta e a resistência dos escudos.
 - [x] Registrar iniciativa em ordem decrescente, com redução voluntária em 2 para organizar aliados. Ver [[Iniciativa]].
 - [x] PM base 15, todos começam com máximo efetivo após penalidades e recuperam tudo no início do turno. Iniciativa 2d6 + Destreza; empate entre jogadores por acordo, com inimigos por nova rolagem 2d6.
@@ -61,6 +62,10 @@ A recuperação automática da guarda no início do turno foi sugerida anteriorm
 
 ## Próximo foco recomendado
 
-Testar as fichas de armas, armaduras e escudos, a frequência de críticos (referência DP efetiva +5), o arredondamento para cima e os percentuais adotados. Definir os complementos e dificuldades específicas de resistência, modificadores do desempate, efeitos de deslocamento forçado, e a economia de preparo quando atravessa ciclos (contador de repetição dos ataques definido). Desenvolver as maestrias antes das habilidades das classes marciais. Vida e Mana serão definidas na etapa das classes. Depois, criar protótipos de personagens e testar o combate antes de fechar a progressão das maestrias e classes.
+Testar as fichas de armas, armaduras e escudos, a frequência de críticos (referência DP efetiva +5), o arredondamento para cima e os percentuais adotados. Definir os valores dos complementos (estrutura e cobertura acordadas) e dificuldades específicas de resistência, modificadores do desempate, efeitos de deslocamento forçado, e a economia de preparo quando atravessa ciclos (contador de repetição dos ataques definido). Desenvolver as maestrias antes das habilidades das classes marciais. Vida e Mana serão definidas na etapa das classes. Depois, criar protótipos de personagens e testar o combate antes de fechar a progressão das maestrias e classes.
 
 [[Desenvolvimento]] · [[Requisitos de equipamentos e Pontos de Movimento]] · [[Combate]] · [[Armaduras]] · [[Escudos]] · [[Vida]] · [[Mana]]
+
+## Imparável
+
+A propriedade [[Propriedades das armas#Imparável|Imparável]] já foi definida: certos Ataques Pesados não admitem Aparar e reduzem a Resistência efetiva de um Defender bem-sucedido em 1 (mínimo 0). Testar a distribuição da propriedade entre as armas de maior impacto, sua interação com fortes golpes e os custos de Esquivar/Defender. Não é redução permanente de resistência nem perda de durabilidade.

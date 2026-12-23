@@ -6,8 +6,8 @@
 **Alcance corpo a corpo:** 1,5 m  
 **Empunhadura:** Duas mãos  
 **Peso:** 3,5 kg  
-**Propriedades:** Desequilibrada  
-**Requisito mínimo:** Força 10  
+**Propriedades:** Desequilibrada, Imparável  
+**Requisito mínimo:** Força 15  
 
 ## Métodos de ataque
 

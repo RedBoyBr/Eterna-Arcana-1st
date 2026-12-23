@@ -8,7 +8,7 @@
 **Empunhadura:** Versátil  
 **Peso:** 2 kg  
 **Propriedades:** Arremessável  
-**Requisito mínimo:** Força 6  
+**Requisito mínimo:** Força 9  
 
 ## Métodos de ataque
 

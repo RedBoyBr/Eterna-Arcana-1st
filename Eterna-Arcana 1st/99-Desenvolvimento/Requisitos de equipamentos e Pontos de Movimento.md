@@ -11,7 +11,7 @@ Separar a capacidade física ou mental da criatura de sua técnica no uso de equ
 
 Nem todo equipamento precisa ter um requisito. Quando necessário, indicar o atributo e o valor requerido; a consequência de não atendê-lo (restrição de uso ou penalidade específica) depende do equipamento. Não existe um requisito ideal adicional. A hipótese anterior de dois limiares foi descartada.
 
-Exemplos: Força para manejar arma pesada ou suportar uma armadura, Destreza para executar determinada manobra.
+Exemplos: Força para manejar arma pesada ou suportar uma armadura, Destreza para executar determinada manobra. Os requisitos usam o valor integral de [[Atributos|atributo (0–30)]], não seu bônus; 15 é a referência neutra.
 
 ## Armaduras e Pontos de Movimento (PM)
 
@@ -63,3 +63,9 @@ A base inicial de 15 PM foi definida para os primeiros testes; os limiares e as 
 ## Fichas experimentais
 
 As notas individuais em [[Armaduras#Catálogo inicial (protótipo)]] e [[Escudos#Catálogo inicial]] registram perdas inerentes de PM. As armaduras possuem requisitos de Força propostos quando pertinentes; os requisitos dos escudos, o peso em unidades de carga e as consequências exatas de não atender ao requisito permanecem em aberto. A perda inerente não desaparece ao cumprir o requisito.
+
+## Migração para a escala 0–30
+
+Todos os 50 requisitos de Força das armas foram recalibrados: novo requisito = antigo × 1,5, arredondado para cima (por exemplo, 2 → 3; 5 → 8; 10 → 15). A relação com o valor neutro é preservada; os valores ímpares são arredondados para não diminuir o requisito relativo. Não é uma regra de cálculo durante o jogo: as fichas já registram os números novos. A tabela de armaduras foi revisada separadamente conforme o modelo aprovado; couro não exige Força, malha e peitoral exigem 15, meia armadura de placas 18 e placas 21. Requisitos sem valor definido (escudos e novos complementos) não foram inventados. Reavaliar limitações de armas mais pesadas em testes de combate; dano, custo, peso e manobras não foram alterados pela migração.
+
+Os exemplos no histórico de dois limiares acima usam a escala antiga, não a vigente.

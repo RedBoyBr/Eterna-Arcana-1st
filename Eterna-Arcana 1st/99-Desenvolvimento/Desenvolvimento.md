@@ -14,3 +14,6 @@ As regras acordadas, ainda em redação bruta, foram distribuídas em suas respe
 
 - [[Testes de resistência]] — fórmula aprovada para resistência a magias e relação com as defesas.
 - [[Armaduras#Catálogo inicial (protótipo)]] · [[Escudos#Catálogo inicial]] — fichas experimentais; próxima etapa de teste: complementos, requisitos e comparação da economia de PM.
+
+- [[Peças complementares de armadura]] — catálogo de cabeça, mãos e pés; fichas iniciais e defesa localizada, proteção psíquica dos elmos. Modularidade integral fica para depois dos testes.
+- [[Atributos]] — escala vigente de 0–30, valor neutro 15; requisitos de armas e armaduras recalibrados. Custos de progressão ainda a testar em [[Progressão e economia de melhorias]].
