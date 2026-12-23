@@ -9,6 +9,8 @@
 - [[Lança de uma mão]]
 - [[Pique]]
 - [[Tridente]]
+- [[Gleiva]]
+- [[Lança de cavalaria]]
 
 ## Caminho de maestria
 

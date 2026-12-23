@@ -20,6 +20,6 @@
 
 ## Descrição
 
-—
+Não possui Ataque Pesado: a potência da besta é limitada pelo próprio equipamento, sem possibilidade de aumentar o carregamento para obter esse método.
 
 [[Armas]] · [[Propriedades das armas]] · [[Ataques]] · [[Preparação de ataques]] · [[Manobras de combate]] · [[Tipos e origens de dano]]

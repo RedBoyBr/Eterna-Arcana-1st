@@ -6,6 +6,7 @@
 
 - [[Bastão curto]]
 - [[Bastão longo]]
+- [[Tonfa]]
 
 ## Caminho de maestria
 

@@ -20,6 +20,6 @@
 
 ## Descrição
 
-—
+A propriedade Recarga Mágica consome 3 Mana a cada disparo, conforme a ficha. Não é um pagamento por várias cargas.
 
 [[Armas]] · [[Propriedades das armas]] · [[Ataques]] · [[Preparação de ataques]] · [[Manobras de combate]] · [[Tipos e origens de dano]]

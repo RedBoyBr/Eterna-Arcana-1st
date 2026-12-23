@@ -5,6 +5,7 @@
 ## Equipamentos
 
 - [[Adaga]]
+- [[Punhal de aparo]]
 
 ## Caminho de maestria
 

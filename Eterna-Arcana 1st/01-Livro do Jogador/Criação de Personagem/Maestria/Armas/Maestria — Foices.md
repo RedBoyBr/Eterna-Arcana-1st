@@ -5,6 +5,7 @@
 ## Equipamentos
 
 - [[Foice de mão]]
+- [[Foice de guerra]]
 
 ## Caminho de maestria
 

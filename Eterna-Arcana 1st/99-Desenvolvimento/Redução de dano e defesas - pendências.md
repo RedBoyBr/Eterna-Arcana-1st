@@ -39,7 +39,7 @@ A recuperação automática da guarda no início do turno foi sugerida anteriorm
 - [x] DA de referência 5–6, modificável por armaduras, e DP efetiva +5 como crítico ofensivo.
 - [ ] Ajustar DA/DP, definir modificadores concretos e demais efeitos dos graus críticos e naturais em disputas e anulação passiva.
 - [x] Definir famílias, métodos de ataque, propriedades, manobras básicas e preparação por arma.
-- [x] Criar fichas individuais de armas (32 no catálogo atual), incluindo campo de preparo e execução para cada método.
+- [x] Criar fichas individuais de armas (50 no catálogo atual), incluindo campo de preparo e execução para cada método.
 - [ ] Revisar as fichas preenchidas e completar dúvidas remanescentes com dados de dano, custos em PM, alcance, requisitos, manobras e especializações. Ver [[Armas e ataques - balanceamento]].
 - [ ] Completar fichas de armaduras, escudos e peças modulares; propriedades por tipo/origem de dano, requisitos, pesos, custos, resistência e durabilidade.
 - [ ] Definir quais ataques cada defesa consegue evitar, testar custos e efeitos da Guarda Aberta e a resistência dos escudos.
@@ -50,7 +50,7 @@ A recuperação automática da guarda no início do turno foi sugerida anteriorm
 - [x] Deslocamento curto 1 PM por até 1,5 m, completo 2 PM por até o deslocamento base da criatura (4,5 m na maioria); ambos compartilham o acréscimo por repetição.
 - [x] Ataques de oportunidade só Normal/Rápido, custo convencional e contador independente.
 - [x] Ataques direcionados e referências de resistência das manobras registrados.
-- [ ] Fechar alcances específicos, efeitos de terreno, momento exato do ataque de oportunidade e deslocamentos forçados; fórmulas e dificuldades dos testes de resistência.
+- [ ] Testar alcances específicos (desvantagem abaixo do mínimo e acima do máximo nas faixas à distância) e fechar efeitos de terreno, momento exato do ataque de oportunidade e deslocamentos forçados; fórmulas e dificuldades dos testes de resistência.
 - [x] Aos 0 de Vida, cai e realiza testes contra a morte; ao recuperar consciência, recebe metade dos PM máximos efetivos, arredondando para baixo. Confirmar proposta 3d6 contra 11, três sucessos/falhas, efeitos adicionais.
 - [x] Conjuração: custo de PM por magia, pode atravessar turnos; não pode interromper voluntariamente, pode deslocar e esquivar, teste de resistência ao ser atingido. Ver [[Conjuração em combate]].
 - [ ] Na etapa de classes e suas habilidades, definir valores de [[Vida]], [[Mana]] e Recuperação de mana por classe; multiclasse, recuperação, duração de turnos e recuperação fora de combate.

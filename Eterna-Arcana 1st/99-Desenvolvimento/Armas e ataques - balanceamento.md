@@ -1,10 +1,10 @@
 # Armas e ataques — balanceamento
 
-Registro de trabalho. Os quinze caminhos de família, métodos Normal/Rápido/Pesado, propriedades independentes, seis manobras, preparação conforme arma, Defesa Absoluta como mínimo de acerto, DP como referência do crítico ofensivo e dobro do dano crítico são a direção atual. Ver [[Armas]], [[Propriedades das armas]], [[Manobras de combate]], [[Preparação de ataques]], [[Ataques]] e [[Defesa]].
+Registro de trabalho. Os vinte caminhos de família, métodos Normal/Rápido/Pesado, propriedades independentes, seis manobras, preparação conforme arma, Defesa Absoluta como mínimo de acerto, DP como referência do crítico ofensivo e dobro do dano crítico são a direção atual. Ver [[Armas]], [[Propriedades das armas]], [[Manobras de combate]], [[Preparação de ataques]], [[Ataques]] e [[Defesa]].
 
 ## Catálogo e protótipos de dano (não definitivos)
 
-O catálogo atual de 32 armas está em [[Armas#Catálogo inicial]] e o de três escudos está em [[Escudos#Catálogo inicial]]. Dez fichas preenchidas pelo autor foram preservadas; os valores das demais são propostas de teste, com dúvidas deixadas em aberto (especialmente Martelos de batalha). Os exemplos a seguir são hipóteses de discussões anteriores, preservadas apenas como referência histórica de balanceamento; não são valores adotados para as armas listadas.
+O catálogo atual de 50 armas está em [[Armas#Catálogo inicial]] e o de três escudos está em [[Escudos#Catálogo inicial]]. Dez fichas preenchidas pelo autor foram preservadas; os valores das demais são propostas de teste, com dúvidas deixadas em aberto. Os exemplos a seguir são hipóteses de discussões anteriores, preservadas apenas como referência histórica de balanceamento; não são valores adotados para as armas listadas.
 
 Escala de dados de dano semelhante à de D&D como inspiração geral. A maestria poderá elevar diretamente o dano em vez de acumular grandes bônus de acerto; técnicas e ataques combinados devem representar uma ameaça comparável a magias fortes. Aumentos temporários por habilidades/mana ficam para desenvolvimento posterior. Valores iniciais de dano, custos e benefícios ainda precisam ser testados.
 
@@ -38,17 +38,26 @@ O crítico ofensivo usa DP efetiva +5, desde que o ataque tenha atingido a DA; a
 
 - Os custos somam corretamente preparo + execução nas dez fichas preenchidas pelo autor. Os métodos de maior dano geralmente têm maior comprometimento de preparo. A separação diferencia ataques rápidos, normais e pesados sem importar a economia de ações de D&D.
 - O [[Bastão longo]] é um ponto de atenção: em duas mãos, o ataque rápido de 1d8 (2 PM) permite quatro ataques por 14 PM (2+3+4+5), média bruta teórica de 18; o normal de 1d10 (3 PM) permite três por 12 PM, média 16,5. Isso ignora acerto, crítico, escudo, DP, deslocamento, manobras e reserva de defesa. O alcance de 3 m e requisito de Força 4 também dão utilidade; não alterar esses valores antes de teste. Confirmar interpretação dos pares de dados como empunhadura de uma ou duas mãos.
-- Arcos, bestas e armas rúnicas têm identidades distintas pelo alcance, preparo, munição e Armado/Recarga Mágica. O arco curto normal é econômico (2 PM). A Besta pesada tem 1d12 no Normal por 4 PM, comparável ao Pesado do rifle. É importante estabelecer a recarga de ambos antes de afirmar superioridade de qualquer arma.
-- A propriedade Pesada, e não o nome, impede Rápido. A [[Besta pesada]] possui ataque rápido e não contém a propriedade Pesada; preservada. Confirmar se é intencional.
+- Arcos, bestas e armas rúnicas têm identidades distintas pelo alcance, preparo, munição e Armado/Recarga Mágica. O arco curto normal é econômico (2 PM). A Besta pesada tem 1d12 no Normal por 4 PM, comparável ao Pesado do rifle. O rifle consome 3 Mana a cada disparo e a besta usa munição; detalhes de recarga e disponibilidade de recursos ainda influenciam a comparação.
+- A propriedade Pesada, e não o nome, impede Rápido. A [[Besta pesada]] possui ataque rápido e não contém a propriedade Pesada; preservada. A ausência de Ataque Pesado nas bestas foi confirmada: o limite de potência é próprio do equipamento.
 - Marca de maestria é adequada para agarrar/desarmar com Chicote, derrubar com Bastão longo e desarmar com Bastão curto; não fixar grau antes da progressão. Nas propostas, técnicas difíceis foram marcadas individualmente, enquanto Mirar, Empurrar básico e Agarrar com Manopla não receberam a marca por padrão.
+
+### Atualização — 23/12/2026 (decisões do autor)
+
+- [[Martelos de batalha]] são martelos pequenos; [[Martelo de guerra]] é o grande. As fichas foram ajustadas; valores de dano, peso, PM e Força são propostas de balanceamento.
+- [[Besta leve]], [[Besta pesada]] e a proposta [[Besta de repetição]] não têm Ataque Pesado: o mecanismo da arma tem potência limitada e não admite um ataque mais carregado.
+- O intervalo de alcance indica mínimo e máximo, incluindo os dois limites. Fora da faixa há desvantagem (mesmo abaixo do mínimo). Se o método tem faixa própria, ela prevalece sobre a geral. Não foi estabelecido um alcance absoluto adicional.
+- Recarga Mágica custa Mana a cada disparo: 2 para [[Pistola]], 3 para [[Rifle]].
+- Ampliação proposta de 18 armas, para 50 ao todo em 20 famílias. Cinco novos caminhos: Correntes, Armas articuladas, Dardos, Zarabatanas e Leques. O objetivo é variar as opções de controle, impacto, corte, perfuração, alcance e empunhadura; os dados e custos novos precisam ser testados, e especializações/benefícios não estão finalizados.
 
 ### Dúvidas e campos em aberto
 
-1. [[Martelos de batalha]]: arma pesada única ou par de martelos? Peso, empunhadura, requisitos, propriedades e números dos ataques ficam em branco até esclarecer.
-2. Alcance à distância: as faixas por método são alcance mínimo/máximo, alcance normal/longo com algum modificador, ou outra regra? Em qual método entra a distância que coincide com o limite, e como tratar distâncias menores que o primeiro número? Besta pesada tem faixa geral sem faixa por método; mantida. Adaga possui alcance 6-18 m mas não a propriedade Arremessável; confirmar se toda ficha com alcance à distância permite arremesso ou se a propriedade é necessária. Nas propostas de armas arremessáveis, custos e métodos específicos de arremesso ainda estão em aberto.
-3. Leve e Acuidade: a descrição inspirada em D&D é provisória. Não adicionar automaticamente ataque extra nem bônus de atributo; confirmar efeitos no sistema de PM/maestria. Munição: confirmar consumo e tipos; Recarga Mágica: pagamento por disparo ou por recarga/quantas cargas. Armado: interpreta-se como manter o estado preparado, não como imunidade automática à manobra Desarmar; confirmar outros usos de equipamento e efeitos não físicos.
+1. [[Martelos de batalha]]: a identidade está resolvida; os números são propostas. Regras para uso simultâneo de duas armas ainda não foram decididas.
+2. Alcance à distância: mínimo/máximo e desvantagem fora da faixa estão definidos. Se houver um limite absoluto para distâncias extremas, ainda precisa de decisão. Besta pesada tem faixa geral sem faixa por método; mantida. Adaga possui alcance 6-18 m mas não a propriedade Arremessável; confirmar se toda ficha com alcance à distância permite arremesso ou se a propriedade é necessária. Nas propostas de armas arremessáveis com alcance corpo a corpo, custos e métodos específicos de arremesso ainda estão em aberto.
+3. Leve e Acuidade: a descrição inspirada em D&D é provisória. Não adicionar automaticamente ataque extra nem bônus de atributo; confirmar efeitos no sistema de PM/maestria. Munição: confirmar consumo e tipos; Recarga Mágica: paga por disparo (definido). Armado: interpreta-se como manter o estado preparado, não como imunidade automática à manobra Desarmar; confirmar outros usos de equipamento e efeitos não físicos.
 4. O alcance de 4,5 m do Pique, requisitos de Força, pesos e dano das novas fichas são propostas de jogo, não valores finais. Propriedades ausentes são indicadas por —; nenhum novo efeito foi inventado para elas.
 5. Os graus de maestria exigidos pelas manobras avançadas ficam em aberto no caminho de cada família. A diversidade de armas poderá pedir novos efeitos condicionais, sem importar as maestrias de D&D.
+6. [[Lança de cavalaria]]: empunhadura e regras de combate montado em aberto. [[Besta de repetição]]: capacidade de munição e recarga específica a definir. [[Manopla com garras]]: decidir compatibilidade com Agarrar. Eventuais efeitos especiais de munição mágica para [[Zarabatana]] e outras armas serão desenvolvidos depois.
 
 ### Referências de inspiração
 
@@ -60,10 +69,10 @@ O crítico ofensivo usa DP efetiva +5, desde que o ataque tenha atingido a DA; a
 
 - [x] DA base de 5–6 para teste, podendo aumentar com armaduras; DP efetiva é referência do crítico ofensivo (margem ≥5), dano dobrado.
 - [ ] Ajustar DA/DP em teste, definir modificadores por armadura e situações e efeitos de resultados naturais; avaliar a frequência de críticos contra DP baixas.
-- [x] Selecionar o catálogo de 32 armas e três escudos (11 adições propostas).
+- [x] Selecionar o catálogo de 50 armas e três escudos (29 adições propostas em duas ampliações).
 - [x] Criar fichas individuais editáveis para cada arma, com campos de custo total, preparo e execução.
 - [x] Elaborar propostas de danos, custos, métodos, pesos e requisitos para as fichas restantes e as novas armas, preservando valores do autor.
-- [ ] Confirmar a identidade de Martelos de batalha (pares ou arma pesada), propriedades, alcance à distância e graus de maestria; testar os números de todas as fichas e resistência 3/5/7 dos escudos.
+- [ ] Confirmar propriedades ainda abertas e graus de maestria; testar os números de todas as fichas e resistência 3/5/7 dos escudos. Identidade dos martelos, limite das bestas, alcance mínimo/máximo e custo de Mana por disparo definidos.
 - [x] Perde preparação por padrão ao receber dano positivo ou usar equipamento em outra ação; dano integralmente absorvido, deslocamento e esquiva não interrompem por si sós. Armado mantém o estado diante de ataques físicos ou falta de concentração.
 - [ ] Definir duração, conclusão, repetição e exceções da preparação por arma.
 - [x] Registrar os efeitos das seis manobras em [[Manobras de combate]]; manobras vinculadas a ataques usam os PM do método; Mirar acrescenta 1 PM ao tiro por +1 de acerto.
