@@ -5,7 +5,7 @@
 **Alcance à distância:** 6-18 m  
 **Empunhadura:** Uma mão 
 **Peso:** 0,5 kg 
-**Propriedades:** Leve, Acuidade
+**Propriedades:** Leve, Acuidade, Arremessável  
 **Requisito mínimo:** 2 Força    
 
 ## Métodos de ataque
@@ -21,6 +21,6 @@
 
 ## Descrição
 
-—
+Arma leve voltada a golpes rápidos e à economia de PM. O método Rápido custa 2 PM no modelo de teste; eventual redução para 1 PM depende de benefício específico de maestria e de seus requisitos, ainda a definir.
 
 [[Armas]] · [[Propriedades das armas]] · [[Ataques]] · [[Preparação de ataques]] · [[Manobras de combate]] · [[Tipos e origens de dano]]

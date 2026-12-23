@@ -4,15 +4,15 @@ A resolução defensiva distingue três conceitos:
 
 | Conceito | Função |
 | --- | --- |
-| **Defesa Absoluta (DA)** | Valor necessário para acertar fisicamente um golpe. |
+| **Defesa Absoluta (DA)** | Limiar mínimo para um ataque produzir dano efetivo. |
 | **Defesa Passiva (DP)** | Proteção que reduz o dano percentualmente conforme a margem defensiva e a eficácia contra o dano. |
 | **Defesa Ativa** | Categoria de ações defensivas que consomem PM: Esquivar, Defender e Aparar. Não possui sigla. |
 
 ## Defesa Absoluta
 
-O ataque precisa igualar ou superar a DA para atingir o alvo. Se não alcançar esse valor, erra; não se calcula dano de armadura. Uma defesa ativa pode já ter sido declarada antes de se conhecer esse resultado; um ataque que erra a DA não causa dano.
+O ataque precisa igualar ou superar a DA para causar dano efetivo. Abaixo dela, o golpe pode errar fisicamente ou até tocar o alvo sem produzir dano perceptível. Não se calcula redução de dano nesse caso. A DA não define o grau de falha: uma falha crítica representa um erro do atacante e é determinada pela margem contra a DP efetiva, independentemente de alcançar a DA.
 
-A DA é distinta da DP: a DA é somente o limiar mínimo de acerto; a DP é a principal referência da defesa, da redução de dano e dos graus ofensivos. Uma armadura pode também aumentar a DA, conforme suas características. A expressão anterior “Classe de Acerto (CA)” é substituída por **Defesa Absoluta (DA)**.
+A DA é distinta da DP: a DA é somente o limiar mínimo de dano efetivo; a DP é a principal referência da defesa, da redução de dano e dos graus ofensivos. Uma armadura pode também aumentar a DA, conforme suas características. A expressão anterior “Classe de Acerto (CA)” é substituída por **Defesa Absoluta (DA)**.
 
 > Valor de teste, não definitivo: DA base de 5–6 para um alvo comum, visível e em alcance adequado. A armadura pode incrementá-la; os valores concretos serão ajustados em combate. Distância, cobertura, tamanho e visibilidade são possíveis fatores condicionais; ainda é necessário estabelecer a DA base, seus modificadores e interações com resultados naturais. Uma DA superior à DP pode impedir que a proteção passiva seja relevante naquele ataque.
 
@@ -26,8 +26,8 @@ Esquivar, defender e aparar são ações que podem ser realizadas fora do própr
 - Esquivar e aparar com sucesso anulam o dano ao personagem. Defender com sucesso reduz o dano em um valor fixo determinado pelo escudo, podendo anulá-lo.
 - Uma defesa ativa malsucedida causa [[Guarda Aberta]], inclusive para o ataque que causou a falha. A proteção passiva continua atuando, com a penalidade da condição.
 - Repetir a mesma defesa eleva seu custo cumulativamente em 1 PM.
-- Custos de referência para os primeiros testes: Defender 2 PM, Aparar 2 PM, Esquivar 3 PM. Os intervalos sugeridos são 2–3 PM para Defender/Aparar e 3–4 PM para Esquivar; equipamentos, atributos e maestrias podem influenciar os custos finais.
-- Empates nos testes disputados exigem nova verificação com 3d6 (ver [[Testes disputados]]). Ainda é necessário decidir quais ataques cada defesa consegue evitar e os efeitos de uma defesa declarada quando o golpe não alcança a DA.
+- Custos de referência para os primeiros testes: Defender 2–3 PM conforme a ficha do escudo, Aparar 2 PM, Esquivar 3 PM. Os intervalos sugeridos são 2–3 PM para Defender/Aparar e 3–4 PM para Esquivar; equipamentos, atributos e maestrias podem influenciar os custos finais.
+- Empates nos testes disputados exigem nova verificação com 3d6 (ver [[Testes disputados]]). Ainda é necessário decidir quais ataques cada defesa consegue evitar. Como referência de trabalho, não se considera uma defesa ativa malsucedida apenas porque o ataque não alcançou a DA; os PM já comprometidos permanecem gastos.
 
 ### Esquivar
 
@@ -39,7 +39,7 @@ Defesa ativa que exige um [[Escudos|escudo]] utilizável. Em caso de sucesso, su
 
 ### Aparar
 
-Defesa ativa feita com uma arma; exige [[Maestria]] correspondente. O sucesso anula o dano. Uma falha abre a guarda, **sem penalidade adicional de reposicionamento da arma**. A hipótese anterior de acrescentar um PM por reposicionamento após falhar foi descartada, pois tornava aparar excessivamente arriscado. Isso não altera consequências próprias de outras ações, como reerguer a arma após um ataque pesado.
+Defesa ativa feita com uma arma; exige [[Maestria]] correspondente. Contra o ataque de arma com [[Propriedades das armas#Flexível|Flexível]], o teste de Aparar sofre −1, sem alterar Esquivar ou Defender. O sucesso anula o dano. Uma falha abre a guarda, **sem penalidade adicional de reposicionamento da arma**. A hipótese anterior de acrescentar um PM por reposicionamento após falhar foi descartada, pois tornava aparar excessivamente arriscado. Isso não altera consequências próprias de outras ações, como reerguer a arma após um ataque pesado.
 
 Exemplo: aparar custa 2 PM. Se a primeira tentativa falhar, outra tentativa com a guarda aberta custa 4 PM (2 base + 1 repetição + 1 por utilizar equipamento com a Guarda Aberta), além da penalidade de −1 na rolagem defensiva. Ao resolver essa ação, a guarda se fecha se não for novamente aberta pela falha ou outro efeito.
 
@@ -47,7 +47,9 @@ Exemplo: aparar custa 2 PM. Se a primeira tentativa falhar, outra tentativa com 
 
 Em um ataque que tenha alcançado a DA, quando não se utiliza uma defesa ativa (por escolha, por falta de PM ou impossibilidade), quando ela falha ou quando Defender deixa dano restante, aplica-se a proteção passiva. Essa proteção pode vir de armaduras, roupas, proteção natural e efeitos mágicos passivos. Não é necessário rolar a defesa nem gastar PM para aplicar essa proteção.
 
-A DP efetiva também é a referência para o crítico ofensivo: um ataque que alcance a DA e supere a DP em 5 ou mais é crítico e causa dano dobrado, caso não seja anulado. A defesa ativa continua sendo a disputa para decidir se o golpe é evitado ou bloqueado, sem substituir a DP como referência do crítico. Aplicam-se as penalidades à DP antes da comparação (por exemplo, Guarda Aberta). Os extremos naturais ainda exigem integração detalhada.
+Uma criatura comum sem proteção possui **DP natural de referência 8**, mesmo sem redução percentual de dano. Uma vestimenta sem proteção pode, portanto, limitar a frequência de críticos sem absorver dano. A DP de armadura ou proteção natural aplicável é a referência, não a soma automática das duas; penalidades, inclusive −2 de Guarda Aberta, podem reduzir a DP efetiva abaixo de 8. A DP não é utilizada quando o efeito exige somente um teste de resistência e ignora a armadura.
+
+A DP efetiva também é a referência para os graus ofensivos: uma margem de −5 ou inferior configura falha crítica do atacante, mesmo que o resultado esteja abaixo da DA. Um ataque que alcance a DA e supere a DP em 5 ou mais é crítico e causa dano dobrado, caso não seja anulado. A defesa ativa continua sendo a disputa para decidir se o golpe é evitado ou bloqueado, sem substituir a DP como referência do crítico. Aplicam-se as penalidades à DP antes da comparação (por exemplo, Guarda Aberta). Os extremos naturais ainda exigem integração detalhada.
 
 Modelo adotado para os primeiros testes, sujeito a balanceamento:
 
@@ -70,4 +72,8 @@ A última linha permite que um ataque que tenha alcançado a DA, mas fique 5 ou 
 
 Não se soma automaticamente a proteção passiva ao resultado de uma defesa ativa. Ainda falta decidir se um 3 natural que rebaixe o grau de ataque para falha crítica sem alcançar margem de 5 também permite a anulação passiva.
 
-[[Ataques]] · [[Guarda Aberta]] · [[Movimento]] · [[Testes disputados]] · [[Armaduras]] · [[Escudos]] · [[Tipos e origens de dano]] · [[Redução de dano e defesas - pendências]]
+## Testes de resistência
+
+Efeitos que não são resolvidos mediante ataque contra DA/DP, como determinadas magias mentais, podem exigir [[Testes de resistência]]. Eles não são uma defesa ativa, não gastam PM por padrão e não utilizam a proteção da armadura quando o efeito a ignora. Equipamentos especiais podem acrescentar bônus condicionais.
+
+[[Testes de resistência]] · [[Ataques]] · [[Guarda Aberta]] · [[Movimento]] · [[Testes disputados]] · [[Armaduras]] · [[Escudos]] · [[Tipos e origens de dano]] · [[Redução de dano e defesas - pendências]]

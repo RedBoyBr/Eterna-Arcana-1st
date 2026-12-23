@@ -4,7 +4,7 @@
 **Alcance corpo a corpo:** 3 m
 **Empunhadura:** Uma mão  
 **Peso:** 1,5 kg  
-**Propriedades:** Acuidade  
+**Propriedades:** Acuidade, Flexível  
 **Requisito mínimo:** 3 Força  
 
 ## Métodos de ataque

@@ -2,6 +2,8 @@
 
 Registro de trabalho. Os vinte caminhos de família, métodos Normal/Rápido/Pesado, propriedades independentes, seis manobras, preparação conforme arma, Defesa Absoluta como mínimo de acerto, DP como referência do crítico ofensivo e dobro do dano crítico são a direção atual. Ver [[Armas]], [[Propriedades das armas]], [[Manobras de combate]], [[Preparação de ataques]], [[Ataques]] e [[Defesa]].
 
+A análise quantitativa e os ajustes sugeridos estão em [[Auditoria de balanceamento das armas]]. A seção histórica de DA/DP abaixo usa a DP 3 das vestimentas como hipótese anterior; a decisão atual é DP natural 8, DA como limiar de dano efetivo e DP como referência tanto de sucesso quanto de falha crítica. Ataques somam o bônus natural do atributo; Acuidade permite escolher o atributo no acerto mesmo sem maestria. Veja [[Ataques]], [[Defesa]] e [[Testes de resistência]].
+
 ## Catálogo e protótipos de dano (não definitivos)
 
 O catálogo atual de 50 armas está em [[Armas#Catálogo inicial]] e o de três escudos está em [[Escudos#Catálogo inicial]]. Dez fichas preenchidas pelo autor foram preservadas; os valores das demais são propostas de teste, com dúvidas deixadas em aberto. Os exemplos a seguir são hipóteses de discussões anteriores, preservadas apenas como referência histórica de balanceamento; não são valores adotados para as armas listadas.
@@ -28,7 +30,7 @@ Ataques rápidos podem pressionar os PM do defensor; ataques pesados podem super
 
 As fichas reais precisam especificar a natureza do dano de cada método, o alcance (inclusive à distância), preparação, requisitos e manobras. Os exemplos não definem automaticamente os valores do grupo inteiro.
 
-## DA e dano crítico: atenção ao balanceamento
+## DA e dano crítico: atenção ao balanceamento (histórico anterior à DP natural 8)
 
 A DA base de 5–6 é a referência provisória; armaduras podem incrementá-la. Sem bônus, vantagem ou desvantagem, a chance de um resultado de 3d6 ficar abaixo de 5 é 4/216 (1,85%). Com uma DP 10, apenas um resultado final 5 que alcance DA 5 pode produzir margem defensiva ≥5; aumentar a DA para 6 elimina a possibilidade de anulação dessa armadura por margem, pois os ataques com resultado ≤5 já erraram. A DP 3 das vestimentas comuns também não reduz golpes que atinjam uma DA 5. Conferir essa relação ao balancear o catálogo.
 
@@ -39,7 +41,7 @@ O crítico ofensivo usa DP efetiva +5, desde que o ataque tenha atingido a DA; a
 - Os custos somam corretamente preparo + execução nas dez fichas preenchidas pelo autor. Os métodos de maior dano geralmente têm maior comprometimento de preparo. A separação diferencia ataques rápidos, normais e pesados sem importar a economia de ações de D&D.
 - O [[Bastão longo]] é um ponto de atenção: em duas mãos, o ataque rápido de 1d8 (2 PM) permite quatro ataques por 14 PM (2+3+4+5), média bruta teórica de 18; o normal de 1d10 (3 PM) permite três por 12 PM, média 16,5. Isso ignora acerto, crítico, escudo, DP, deslocamento, manobras e reserva de defesa. O alcance de 3 m e requisito de Força 4 também dão utilidade; não alterar esses valores antes de teste. Confirmar interpretação dos pares de dados como empunhadura de uma ou duas mãos.
 - Arcos, bestas e armas rúnicas têm identidades distintas pelo alcance, preparo, munição e Armado/Recarga Mágica. O arco curto normal é econômico (2 PM). A Besta pesada tem 1d12 no Normal por 4 PM, comparável ao Pesado do rifle. O rifle consome 3 Mana a cada disparo e a besta usa munição; detalhes de recarga e disponibilidade de recursos ainda influenciam a comparação.
-- A propriedade Pesada, e não o nome, impede Rápido. A [[Besta pesada]] possui ataque rápido e não contém a propriedade Pesada; preservada. A ausência de Ataque Pesado nas bestas foi confirmada: o limite de potência é próprio do equipamento.
+- Na auditoria anterior, a propriedade Pesada impedia Rápido; ela foi removida posteriormente, e os métodos disponíveis são definidos pela ficha. A [[Besta pesada]] possui ataque rápido e não contém a propriedade Pesada; preservada. A ausência de Ataque Pesado nas bestas foi confirmada: o limite de potência é próprio do equipamento.
 - Marca de maestria é adequada para agarrar/desarmar com Chicote, derrubar com Bastão longo e desarmar com Bastão curto; não fixar grau antes da progressão. Nas propostas, técnicas difíceis foram marcadas individualmente, enquanto Mirar, Empurrar básico e Agarrar com Manopla não receberam a marca por padrão.
 
 ### Atualização — 23/12/2026 (decisões do autor)
@@ -50,11 +52,29 @@ O crítico ofensivo usa DP efetiva +5, desde que o ataque tenha atingido a DA; a
 - Recarga Mágica custa Mana a cada disparo: 2 para [[Pistola]], 3 para [[Rifle]].
 - Ampliação proposta de 18 armas, para 50 ao todo em 20 famílias. Cinco novos caminhos: Correntes, Armas articuladas, Dardos, Zarabatanas e Leques. O objetivo é variar as opções de controle, impacto, corte, perfuração, alcance e empunhadura; os dados e custos novos precisam ser testados, e especializações/benefícios não estão finalizados.
 
+### Decisões após a auditoria (23/12/2026)
+
+- O autor confirmou o contador único para ataques convencionais: a repetição se aplica ao ataque, mesmo trocando método, arma ou alvo. Ataques de oportunidade mantêm um contador separado. A contagem do preparo entre ciclos permanece a definir.
+- Maestrias têm caminho compartilhado por família, mas benefícios podem ser gerais, condicionais ou específicos de uma arma. Não se pressupõe que a Adaga receba os mesmos bônus do Punhal de aparo. Ver [[Maestria#Benefícios gerais e específicos]].
+- Valores de teste atualizados nas fichas: Adaga Rápido 1 PM (1d4); Rapieira Normal 1d8 (3 PM); Estoque Pesado 2d6 (4 PM, escolhido como ajuste conservador); Besta de repetição Rápido 1 PM (1d4). Os demais números ficam preservados até novos testes.
+- Propostas de especialização registradas nas respectivas notas de maestria de Adagas, Espadas, Bastões, Armas articuladas e Bestas: Punhal defensivo (−1 PM no primeiro Aparar com ele, após desbloqueio em grau a definir), Tonfa defensiva, Bastão de três seções de controle, Rapieira de precisão, Estoque de ataque pesado, Besta de repetição de cadência. Não fixar outros benefícios ou graus ainda.
+- As fusões de famílias e os ajustes de escudos seguem propostas, sem reorganização definitiva. Ver [[Auditoria de balanceamento das armas]].
+
+### Revisão de propriedades e combate com duas armas (23/12/2026)
+
+- Leve: duas armas Leves que atendam aos requisitos permitem pagar o mesmo acréscimo de repetição em dois ataques alternados consecutivos. Os pares não iniciam contadores independentes; mudança de método/arma não zera penalidade. Sequências irregulares, preparo e arremesso seguem as orientações e pendências de [[Propriedades das armas#Leve]].
+- Acuidade: escolha de Força ou Destreza somente quando um bônus de atributo estiver autorizado por maestria/regra aplicável; não concede bônus por si só nem dispensa requisitos.
+- Flexível: −1 no teste de Aparar contra a arma, sem efeito automático contra Defender/Esquivar. Aplicada ao Chicote, Corrente, Manguais e Bastões articulados.
+- Desequilibrada: provoca Guarda Aberta depois de executar um ataque pesado, acertando ou errando. Aplicada ao Machado grande e Martelo de guerra; benefícios de maestria poderão evitar a condição em grau a definir.
+- Pesada, Longa, Duas mãos, Versátil e Perfurante não são mais propriedades independentes; limites existentes permanecem nos campos das fichas. Adaga já possuía intervalo à distância e recebeu Arremessável para explicitar seu uso.
+- Valores para teste: Adaga (Rápido 1d4/2 PM, revertendo a experiência de 1 PM), Espada curta (Rápido 1d4/2 PM), Cimitarra (Pesado 1d12/5 PM, 3 de preparo e 2 de execução), Machado grande (Pesado 2d10/5 PM, 3 de preparo e 2 de execução), Martelo de guerra (Pesado 2d12/6 PM). Espada grande e Maça de duas mãos conservam seus danos/custos e não são Desequilibradas. Demais armas Leves mantidas; avaliar recarga de duas bestas leves e custo de repor armas arremessadas. Não fixar ainda os graus da maestria da Adaga que permitiriam 1 PM.
+- A revisão numérica de Leve consta em [[Auditoria de balanceamento das armas]]. Os valores de dano e PM continuam sujeitos ao teste com armaduras e escudos.
+
 ### Dúvidas e campos em aberto
 
 1. [[Martelos de batalha]]: a identidade está resolvida; os números são propostas. Regras para uso simultâneo de duas armas ainda não foram decididas.
 2. Alcance à distância: mínimo/máximo e desvantagem fora da faixa estão definidos. Se houver um limite absoluto para distâncias extremas, ainda precisa de decisão. Besta pesada tem faixa geral sem faixa por método; mantida. Adaga possui alcance 6-18 m mas não a propriedade Arremessável; confirmar se toda ficha com alcance à distância permite arremesso ou se a propriedade é necessária. Nas propostas de armas arremessáveis com alcance corpo a corpo, custos e métodos específicos de arremesso ainda estão em aberto.
-3. Leve e Acuidade: a descrição inspirada em D&D é provisória. Não adicionar automaticamente ataque extra nem bônus de atributo; confirmar efeitos no sistema de PM/maestria. Munição: confirmar consumo e tipos; Recarga Mágica: paga por disparo (definido). Armado: interpreta-se como manter o estado preparado, não como imunidade automática à manobra Desarmar; confirmar outros usos de equipamento e efeitos não físicos.
+3. Leve e Acuidade: efeitos definidos em [[Propriedades das armas]], sem ataque gratuito nem bônus automático de atributo. Ainda testar custo de preparação entre ciclos, reposição de armas e aplicação de Leve a ataques de oportunidade. Munição: confirmar consumo e tipos; Recarga Mágica: paga por disparo (definido). Armado: interpreta-se como manter o estado preparado, não como imunidade automática à manobra Desarmar; confirmar outros usos de equipamento e efeitos não físicos.
 4. O alcance de 4,5 m do Pique, requisitos de Força, pesos e dano das novas fichas são propostas de jogo, não valores finais. Propriedades ausentes são indicadas por —; nenhum novo efeito foi inventado para elas.
 5. Os graus de maestria exigidos pelas manobras avançadas ficam em aberto no caminho de cada família. A diversidade de armas poderá pedir novos efeitos condicionais, sem importar as maestrias de D&D.
 6. [[Lança de cavalaria]]: empunhadura e regras de combate montado em aberto. [[Besta de repetição]]: capacidade de munição e recarga específica a definir. [[Manopla com garras]]: decidir compatibilidade com Agarrar. Eventuais efeitos especiais de munição mágica para [[Zarabatana]] e outras armas serão desenvolvidos depois.
@@ -79,9 +99,17 @@ O crítico ofensivo usa DP efetiva +5, desde que o ataque tenha atingido a DA; a
 - [x] Ataques direcionados: torso/geral 0; braços/pernas −2; mãos/pés −3; cabeça −4; efeitos por manobra com dano positivo, quando dependem do golpe. Desarmar via Destreza; Força apenas com arma agarrada. Ver [[Ataques direcionados]].
 - [ ] Definir dificuldades e fórmulas dos testes de resistência, custos de confrontos independentes, limites de duração e acúmulo, compatibilidade por arma e requisitos de maestria/método.
 - [x] Alcance corpo a corpo comum de 1,5 m; exceções indicadas nas fichas, incluindo lanças, chicotes e Bastão longo. Esquiva bem-sucedida permite deslocar lateralmente até 1,5 m sem provocar ataque de oportunidade. Deslocamento curto 1 PM por até 1,5 m e completo 2 PM por até o deslocamento base (4,5 m na maioria), compartilhando a repetição de +1 PM por nova ação.
+- [x] Ataques convencionais: contador único de repetição para todos os métodos e armas.
 - [x] Ataques de oportunidade: Normal ou Rápido, custo base convencional, contador separado dos ataques comuns. Defesa declarada antes da rolagem; contra-defesa compatível após saber a escolha, sem cancelar ataque.
 - [ ] Definir alcances individuais de exceções e à distância; momento exato das reações, deslocamentos forçados e situações especiais.
 - [ ] Testar manobras com peças complementares, escudos e condições.
 - [ ] Testar os valores de Vida, Mana, PM (base 15, recuperação completa no início do turno), dano, proteção, frequência de críticos e progressão juntos. Vida, Mana e Recuperação de mana serão definidas ao desenvolver as classes e suas habilidades.
 
 [[Desenvolvimento]] · [[Redução de dano e defesas - pendências]] · [[Maestria]]
+
+## Atualização: defesas e resistência
+
+- DP natural 8; valores de DA das armaduras são experimentais (5–8). Abaixo da DA não existe dano efetivo, mas falha crítica por margem contra DP permanece possível.
+- Ataques acrescentam o bônus natural do atributo pertinente; Acuidade muda a escolha do atributo, sem acrescentar dano automaticamente. As referências anteriores de Acuidade condicionada à maestria são histórico da versão substituída.
+- [[Testes de resistência]] registra a fórmula geral e a dificuldade padrão para magias. As dificuldades de manobras e da manutenção da conjuração ainda exigem decisão.
+- [[Armaduras]] e [[Escudos]] possuem fichas individuais para os testes.

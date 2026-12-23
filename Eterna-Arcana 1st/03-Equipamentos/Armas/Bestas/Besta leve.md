@@ -22,4 +22,6 @@
 
 Não possui Ataque Pesado: a potência da besta é limitada pelo próprio equipamento, sem possibilidade de aumentar o carregamento para obter esse método.
 
+*Hipótese de balanceamento para Leve:* duas bestas leves já carregadas podem participar de um par de ataques alternados. Testar a exigência de uma mão disponível para repor munição, inclusive em métodos sem custo de preparo; manter duas cargas prontas, manipular equipamento e recarregar entre disparos requerem detalhamento. Não presumir disparos sucessivos com ambas as mãos ocupadas sem reposição de munição. Ver [[Propriedades das armas#Leve]].
+
 [[Armas]] · [[Propriedades das armas]] · [[Ataques]] · [[Preparação de ataques]] · [[Manobras de combate]] · [[Tipos e origens de dano]]

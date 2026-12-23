@@ -2,7 +2,7 @@
 
 ## Famílias
 
-Cada família de armas possui um caminho de maestria compartilhado. As propriedades, métodos disponíveis e especializações podem variar dentro de uma mesma família.
+Cada família de armas possui um caminho de maestria compartilhado, mas os benefícios podem ser gerais, condicionados a características ou específicos de uma arma. Por exemplo, Adaga e Punhal de aparo pertencem à mesma família, sem necessariamente receber o mesmo bônus. As propriedades, métodos disponíveis e especializações podem variar dentro de uma mesma família. Ver [[Maestria#Benefícios gerais e específicos]].
 
 | Família | Exemplos de diferenças que podem existir entre armas |
 | --- | --- |
@@ -68,7 +68,7 @@ Total: 50 armas em 20 famílias. A inclusão da Alabarda em Lanças e da Rapieir
 - Link para a nota de maestria da família. Benefícios de maestria não são descritos na ficha individual.
 - Consequências de preparo interrompido e características compartilhadas ficam nas propriedades aplicáveis, não em blocos repetidos em cada ficha.
 
-A descrição individual determina as manobras compatíveis. Nos danos separados por uma barra em armas de empunhadura Versátil, o primeiro valor corresponde a uma mão e o segundo a duas (interpretado a partir do Bastão longo e aplicado às propostas). Não se presume que a espada possa agarrar ou que todas as lanças exijam duas mãos. As propriedades são independentes das famílias. A propriedade Pesada impede ataques rápidos. Bestas não possuem o método Pesado, pois a potência tem limite definido pelo próprio equipamento.
+A descrição individual determina as manobras compatíveis. Nos danos separados por uma barra em armas de empunhadura Versátil, o primeiro valor corresponde a uma mão e o segundo a duas (interpretado a partir do Bastão longo e aplicado às propostas). Não se presume que a espada possa agarrar ou que todas as lanças exijam duas mãos. As propriedades são independentes das famílias. Métodos de ataque indisponíveis não aparecem nas tabelas. Alcance e empunhadura não são propriedades adicionais; Leve, Acuidade, Flexível e Desequilibrada possuem regras próprias em [[Propriedades das armas]]. Bestas não possuem o método Pesado, pois a potência tem limite definido pelo próprio equipamento.
 
 ## Alcance
 

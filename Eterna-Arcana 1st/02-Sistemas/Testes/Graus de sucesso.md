@@ -31,6 +31,6 @@ Não possui uma faixa de margem obrigatória. O Mestre pode conceder um sucesso 
 
 ## Pendências
 
-Um ataque que atinja a DA e supere a DP efetiva em 5 ou mais é um sucesso crítico ofensivo; caso cause dano, ele é dobrado (ver [[Ataques]]). A DA não é a referência do crítico, e a defesa ativa não substitui a DP para esse cálculo. Os efeitos de outros graus em ataques/defesas e conjuração e a interação dos resultados naturais das duas criaturas ainda serão definidos. Não presumir efeito automático de Guarda Aberta para toda falha crítica.
+Um ataque que atinja a DA e supere a DP efetiva em 5 ou mais é um sucesso crítico ofensivo; caso cause dano, ele é dobrado (ver [[Ataques]]). A DA não é a referência do crítico, e a defesa ativa não substitui a DP para esse cálculo. Uma margem de −5 ou inferior contra a DP caracteriza falha crítica do atacante, ainda que não se alcance a DA. A falha crítica representa um erro da execução, enquanto a DA apenas estabelece se há dano efetivo. Os efeitos de outros graus em ataques/defesas e conjuração e a interação dos resultados naturais das duas criaturas ainda serão definidos. Não presumir efeito automático de Guarda Aberta para toda falha crítica.
 
 [[Testes e dificuldades]] · [[Testes disputados]] · [[Ataques]] · [[Defesa]]

@@ -14,7 +14,7 @@
 | Método | Dano | Tipo/origem | Custo total (PM) | Preparo (PM) | Execução (PM) |
 | --- | --- | --- | ---: | ---: | ---: |
 | Rápido | 1d4 | Perfurante | 2 | 0 | 2 |
-| Normal | 1d10 | Perfurante | 3 | 1 | 2 |
+| Normal | 1d8 | Perfurante | 3 | 1 | 2 |
 
 ## Manobras compatíveis
 

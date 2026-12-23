@@ -20,3 +20,5 @@
 
 [[Ataques direcionados]]
 [[Conjuração em combate]]
+
+[[Testes de resistência]]

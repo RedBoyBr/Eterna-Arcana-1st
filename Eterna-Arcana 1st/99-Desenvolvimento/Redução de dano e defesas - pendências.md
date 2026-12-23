@@ -5,9 +5,9 @@
 
 ## Base atual
 
-- [[Armaduras]] seguem o modelo modular híbrido (armadura principal + complementos). Catálogo inicial experimental com DP de 3 a 13 e perdas de 0 a 5 PM.
+- [[Armaduras]] seguem o modelo modular híbrido (armadura principal + complementos). Catálogo experimental atualizado com DP de 8 a 13 e perdas de 0 a 5 PM; 9 fichas individuais. A DP 8 sem proteção serve de referência contra críticos, mas não reduz dano. O antigo catálogo com DP 3–13 é hipótese substituída.
 - [[Tipos e origens de dano|Tipo e origem do dano]] são distintos e podem interferir nas propriedades defensivas.
-- A [[Defesa#Defesa Absoluta|Defesa Absoluta (DA)]] determina se o golpe acerta; quando não a alcança, não há dano. A DA base de 5–6 é a referência de teste; armaduras podem incrementá-la. A DP efetiva é a referência do crítico ofensivo.
+- A [[Defesa#Defesa Absoluta|Defesa Absoluta (DA)]] determina se há dano efetivo; abaixo dela o golpe pode tocar sem causar dano. Falha crítica é um erro do atacante, definido pela margem contra DP, não por ficar abaixo da DA. A DA base de 5–6 é a referência de teste; armaduras podem incrementá-la. A DP efetiva é a referência do crítico ofensivo.
 - Em [[Defesa#Defesa passiva]], se o ataque atingir a DA e superar a DP, o dano passa integralmente pela proteção. Se igualar ou ficar abaixo dela, a margem defensiva e a proteção (nenhuma, baixa, média ou alta) determinam a redução percentual.
 - Em armaduras médias/pesadas com proteção alta aplicável, uma margem defensiva de 5 ou mais anula integralmente o dano de um ataque que tenha atingido a DA. A aplicação desse efeito quando um 3 natural gera falha crítica sem margem suficiente ainda está em discussão.
 - Esquivar e Aparar bem-sucedidos anulam o dano; Defender bem-sucedido subtrai a Resistência fixa do [[Escudos|escudo]], até 0. O dano restante pode ser reduzido pela DP. Esquiva bem-sucedida também permite deslocamento lateral de até 1,5 m sem penalidade ou custo adicional e sem provocar ataques de oportunidade.
@@ -41,16 +41,18 @@ A recuperação automática da guarda no início do turno foi sugerida anteriorm
 - [x] Definir famílias, métodos de ataque, propriedades, manobras básicas e preparação por arma.
 - [x] Criar fichas individuais de armas (50 no catálogo atual), incluindo campo de preparo e execução para cada método.
 - [ ] Revisar as fichas preenchidas e completar dúvidas remanescentes com dados de dano, custos em PM, alcance, requisitos, manobras e especializações. Ver [[Armas e ataques - balanceamento]].
-- [ ] Completar fichas de armaduras, escudos e peças modulares; propriedades por tipo/origem de dano, requisitos, pesos, custos, resistência e durabilidade.
+- [x] Criar fichas individuais experimentais de 9 armaduras e 3 escudos, com DA/DP, proteção física, requisitos de armadura propostos, resistência e custos.
+- [ ] Validar fichas e completar peças modulares, proteção não física, peso, requisitos dos escudos, penalidades por insuficiência de Força e durabilidade.
 - [ ] Definir quais ataques cada defesa consegue evitar, testar custos e efeitos da Guarda Aberta e a resistência dos escudos.
 - [x] Registrar iniciativa em ordem decrescente, com redução voluntária em 2 para organizar aliados. Ver [[Iniciativa]].
 - [x] PM base 15, todos começam com máximo efetivo após penalidades e recuperam tudo no início do turno. Iniciativa 2d6 + Destreza; empate entre jogadores por acordo, com inimigos por nova rolagem 2d6.
-- [ ] Confirmar valor integral ou bônus de Destreza na iniciativa, identidade da mesma ação para métodos diferentes e reinício dos contadores no início do turno (modelo de trabalho).
+- [x] Todos os métodos de ataque convencional compartilham um contador de repetição, mesmo ao trocar de arma; Leve permite pares alternados com o mesmo acréscimo. Ver [[Propriedades das armas#Leve]].
+- [ ] Confirmar valor integral ou bônus de Destreza na iniciativa e reinício dos contadores no início do turno (modelo de trabalho); definir a contabilização do preparo quando atravessa ciclos.
 - [x] Esquiva desloca lateralmente até 1,5 m sem ataque de oportunidade; alcance corpo a corpo comum de 1,5 m (exceto alcances específicos da ficha). Dano integralmente absorvido não interrompe preparo; dano positivo ou outra ação com equipamento interrompe por padrão; Armado é exceção contra ataques físicos e falta de concentração.
 - [x] Deslocamento curto 1 PM por até 1,5 m, completo 2 PM por até o deslocamento base da criatura (4,5 m na maioria); ambos compartilham o acréscimo por repetição.
 - [x] Ataques de oportunidade só Normal/Rápido, custo convencional e contador independente.
 - [x] Ataques direcionados e referências de resistência das manobras registrados.
-- [ ] Testar alcances específicos (desvantagem abaixo do mínimo e acima do máximo nas faixas à distância) e fechar efeitos de terreno, momento exato do ataque de oportunidade e deslocamentos forçados; fórmulas e dificuldades dos testes de resistência.
+- [ ] Testar alcances específicos (desvantagem abaixo do mínimo e acima do máximo nas faixas à distância) e fechar efeitos de terreno, momento exato do ataque de oportunidade e deslocamentos forçados; dificuldades específicas das manobras e efeitos não mágicos; fórmula geral e dificuldade padrão de magias já registradas em [[Testes de resistência]].
 - [x] Aos 0 de Vida, cai e realiza testes contra a morte; ao recuperar consciência, recebe metade dos PM máximos efetivos, arredondando para baixo. Confirmar proposta 3d6 contra 11, três sucessos/falhas, efeitos adicionais.
 - [x] Conjuração: custo de PM por magia, pode atravessar turnos; não pode interromper voluntariamente, pode deslocar e esquivar, teste de resistência ao ser atingido. Ver [[Conjuração em combate]].
 - [ ] Na etapa de classes e suas habilidades, definir valores de [[Vida]], [[Mana]] e Recuperação de mana por classe; multiclasse, recuperação, duração de turnos e recuperação fora de combate.
@@ -59,6 +61,6 @@ A recuperação automática da guarda no início do turno foi sugerida anteriorm
 
 ## Próximo foco recomendado
 
-Construir um conjunto de fichas de armas e testar a frequência dos críticos (referência DP efetiva +5), o arredondamento para cima e os percentuais adotados. Antes dos testes, fechar dificuldades de resistência, modificadores do desempate, efeitos de deslocamento forçado, e a economia de repetição por método de ataque. Desenvolver as maestrias antes das habilidades das classes marciais. Vida e Mana serão definidas na etapa das classes. Depois, criar protótipos de personagens e testar o combate antes de fechar a progressão das maestrias e classes.
+Testar as fichas de armas, armaduras e escudos, a frequência de críticos (referência DP efetiva +5), o arredondamento para cima e os percentuais adotados. Definir os complementos e dificuldades específicas de resistência, modificadores do desempate, efeitos de deslocamento forçado, e a economia de preparo quando atravessa ciclos (contador de repetição dos ataques definido). Desenvolver as maestrias antes das habilidades das classes marciais. Vida e Mana serão definidas na etapa das classes. Depois, criar protótipos de personagens e testar o combate antes de fechar a progressão das maestrias e classes.
 
 [[Desenvolvimento]] · [[Requisitos de equipamentos e Pontos de Movimento]] · [[Combate]] · [[Armaduras]] · [[Escudos]] · [[Vida]] · [[Mana]]

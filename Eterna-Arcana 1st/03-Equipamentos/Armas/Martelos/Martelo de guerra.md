@@ -6,7 +6,7 @@
 **Alcance corpo a corpo:** 1,5 m  
 **Empunhadura:** Duas mãos  
 **Peso:** 5 kg  
-**Propriedades:** Pesada  
+**Propriedades:** Desequilibrada  
 **Requisito mínimo:** Força 10  
 
 ## Métodos de ataque
@@ -14,7 +14,7 @@
 | Método | Dano | Tipo/origem | Custo total (PM) | Preparo (PM) | Execução (PM) |
 | --- | --- | --- | ---: | ---: | ---: |
 | Normal | 2d6 | Concussão | 4 | 2 | 2 |
-| Pesado | 2d10 | Concussão | 6 | 3 | 3 |
+| Pesado | 2d12 | Concussão | 6 | 3 | 3 |
 
 ## Manobras compatíveis
 

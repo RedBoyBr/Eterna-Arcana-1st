@@ -12,17 +12,17 @@ O golpe precisa atingir a DA. Em um Defender bem-sucedido, aplica-se a redução
 
 Exemplo: um escudo de Resistência 5 bloqueando um ataque de 10 de dano deixa 5 de dano restante; se o dano for 5 ou inferior, ele é anulado. O dano restante ainda pode sofrer redução percentual pela DP da armadura (arredondando o dano final para cima), caso o resultado do ataque não supere a DP e a proteção seja aplicável. Se o ataque superar a DP, a redução fixa do escudo bem-sucedido continua valendo. Caso a Resistência anule o dano, não há dano restante para a DP reduzir. A resistência fixa diferencia escudos da redução percentual das armaduras.
 
-O custo base inicial de Defender é 2 PM (intervalo de 2–3 PM em estudo), favorecendo bloquear sucessivos ataques de menor dano. Aplicam-se o custo crescente de repetições e os efeitos da Guarda Aberta. Em uma falha, não se aplica a Resistência do escudo e o defensor sofre [[Guarda Aberta]] (−2 na DP naquele ataque). Só uma defesa ativa pode ser realizada contra cada ataque. A Resistência não é uma reserva de pontos de durabilidade.
+O custo base inicial de Defender é de 2–3 PM conforme a ficha (valores em teste), favorecendo bloquear sucessivos ataques de menor dano. Aplicam-se o custo crescente de repetições e os efeitos da Guarda Aberta. Em uma falha, não se aplica a Resistência do escudo e o defensor sofre [[Guarda Aberta]] (−2 na DP naquele ataque). Só uma defesa ativa pode ser realizada contra cada ataque. A Resistência não é uma reserva de pontos de durabilidade.
 
 ## Catálogo inicial
 
-| Escudo | Descrição | Resistência base proposta (teste) |
-| --- | --- | ---: |
-| Escudo grande | Quadrangular, quase do tamanho de uma pessoa | 7 |
-| Escudo de batalha | Menor, predominantemente circular | 3 |
-| Escudo de cavaleiro | Formato medieval, associado aos cavaleiros | 5 |
+| Escudo | Resistência | Defender (PM) | Perda de PM |
+| --- | ---: | ---: | ---: |
+| [[Escudo de batalha]] | 3 | 2 | 0 |
+| [[Escudo de cavaleiro]] | 5 | 2 | 1 |
+| [[Escudo grande]] | 7 | 3 | 2 |
 
-Os números são sugestões iniciais para facilitar a compreensão do sistema: não foram aprovados como valores finais. Cada escudo poderá variar sua Resistência conforme materiais, construção, propriedades e a ficha individual. O custo de Defender ainda segue as referências gerais (2–3 PM); não foram estabelecidos custos, requisitos nem perdas de PM específicos por escudo. Testar em conjunto com o dano das armas e a repetição de defesas.
+Estes são valores iniciais para testes, não definitivos. As perdas de PM propostas distinguem os escudos menores e maiores; requisitos de Força ainda serão definidos, com maiores exigências para escudos maiores. A Resistência pode variar com materiais, construção e propriedades. Testar com a repetição de defesas e os danos reais das armas.
 
 ## Durabilidade
 
@@ -30,6 +30,6 @@ Durabilidade pode ser uma propriedade separada da Resistência. O modelo de redu
 
 Escudos também podem influenciar os PM disponíveis, os custos de ações e possuir requisitos, propriedades e maestrias específicas.
 
-> A definir: testar as resistências propostas e completar as fichas dos escudos, requisitos, interações com tipos de dano, eventuais proteções passivas e regras de durabilidade/reparo.
+> A definir: testar as resistências e os custos propostos, definir requisitos, pesos, interações com tipos de dano, eventuais proteções passivas e regras de durabilidade/reparo.
 
 [[Equipamentos]] · [[Armaduras]] · [[Defesa]] · [[Maestria]] · [[Movimento]] · [[Redução de dano e defesas - pendências]]

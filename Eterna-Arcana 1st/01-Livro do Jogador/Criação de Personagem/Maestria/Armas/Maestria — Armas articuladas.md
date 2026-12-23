@@ -13,6 +13,9 @@
 
 ## Especializações
 
-*Em desenvolvimento.*
+*Direções em teste; graus e valores ainda em aberto.*
+
+- [[Bastão de três seções]]: foco na eficiência de manobras de controle, especialmente Derrubar e Desarmar, sem aumentar automaticamente o dano base nem estender o benefício ao Bastão de duas seções.
+- [[Bastão de duas seções]]: especializações próprias a definir.
 
 [[Maestria]] · [[Armas]]
