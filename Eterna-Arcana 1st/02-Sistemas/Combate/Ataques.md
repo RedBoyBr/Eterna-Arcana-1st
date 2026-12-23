@@ -10,6 +10,10 @@ Os três métodos básicos são **Ataque Normal**, **Ataque Rápido** e **Ataque
 
 Cada arma define quais métodos permite, o dano (dados e tipo), alcance, custo de PM, propriedades, eventuais requisitos de preparação e consequências. A propriedade Pesada impede ataques rápidos. Bestas não têm Ataque Pesado, devido ao limite de potência do próprio equipamento. Os valores não são universais. [[Maestria|Maestrias]] podem melhorar a técnica, aumentar o dano (em vez de depender de bônus crescentes de acerto), reduzir custos ou evitar consequências específicas. Os aumentos de dano concretos serão balanceados.
 
+## Repetição de ataques
+
+A penalidade cumulativa de +1 PM por ataque convencional anterior no ciclo é compartilhada por todos os métodos, independentemente de arma, alvo ou técnica vinculada. Trocar de método não reinicia a penalidade. O contador de ataques de oportunidade é independente, conforme [[Movimento#Ataque de oportunidade]]. Preparo e execução são etapas do mesmo ataque; a contabilização quando atravessam ciclos ainda será definida.
+
 ## Alcance à distância
 
 A faixa de alcance da arma ou do método selecionado indica o mínimo e o máximo sem desvantagem por distância, incluindo os dois limites. Abaixo do mínimo ou acima do máximo, o ataque sofre desvantagem. Se o método tiver uma faixa própria, ela prevalece sobre a faixa geral da arma. Ver [[Armas#Alcance]]. Armas com Recarga Mágica consomem a Mana indicada a cada disparo.

@@ -52,6 +52,14 @@ O crítico ofensivo usa DP efetiva +5, desde que o ataque tenha atingido a DA; a
 - Recarga Mágica custa Mana a cada disparo: 2 para [[Pistola]], 3 para [[Rifle]].
 - Ampliação proposta de 18 armas, para 50 ao todo em 20 famílias. Cinco novos caminhos: Correntes, Armas articuladas, Dardos, Zarabatanas e Leques. O objetivo é variar as opções de controle, impacto, corte, perfuração, alcance e empunhadura; os dados e custos novos precisam ser testados, e especializações/benefícios não estão finalizados.
 
+### Decisões após a auditoria (23/12/2026)
+
+- O autor confirmou o contador único para ataques convencionais: a repetição se aplica ao ataque, mesmo trocando método, arma ou alvo. Ataques de oportunidade mantêm um contador separado. A contagem do preparo entre ciclos permanece a definir.
+- Maestrias têm caminho compartilhado por família, mas benefícios podem ser gerais, condicionais ou específicos de uma arma. Não se pressupõe que a Adaga receba os mesmos bônus do Punhal de aparo. Ver [[Maestria#Benefícios gerais e específicos]].
+- Valores de teste atualizados nas fichas: Adaga Rápido 1 PM (1d4); Rapieira Normal 1d8 (3 PM); Estoque Pesado 2d6 (4 PM, escolhido como ajuste conservador); Besta de repetição Rápido 1 PM (1d4). Os demais números ficam preservados até novos testes.
+- Propostas de especialização registradas nas respectivas notas de maestria de Adagas, Espadas, Bastões, Armas articuladas e Bestas: Punhal defensivo (−1 PM no primeiro Aparar com ele, após desbloqueio em grau a definir), Tonfa defensiva, Bastão de três seções de controle, Rapieira de precisão, Estoque de ataque pesado, Besta de repetição de cadência. Não fixar outros benefícios ou graus ainda.
+- As fusões de famílias e os ajustes de escudos seguem propostas, sem reorganização definitiva. Ver [[Auditoria de balanceamento das armas]].
+
 ### Dúvidas e campos em aberto
 
 1. [[Martelos de batalha]]: a identidade está resolvida; os números são propostas. Regras para uso simultâneo de duas armas ainda não foram decididas.
@@ -81,6 +89,7 @@ O crítico ofensivo usa DP efetiva +5, desde que o ataque tenha atingido a DA; a
 - [x] Ataques direcionados: torso/geral 0; braços/pernas −2; mãos/pés −3; cabeça −4; efeitos por manobra com dano positivo, quando dependem do golpe. Desarmar via Destreza; Força apenas com arma agarrada. Ver [[Ataques direcionados]].
 - [ ] Definir dificuldades e fórmulas dos testes de resistência, custos de confrontos independentes, limites de duração e acúmulo, compatibilidade por arma e requisitos de maestria/método.
 - [x] Alcance corpo a corpo comum de 1,5 m; exceções indicadas nas fichas, incluindo lanças, chicotes e Bastão longo. Esquiva bem-sucedida permite deslocar lateralmente até 1,5 m sem provocar ataque de oportunidade. Deslocamento curto 1 PM por até 1,5 m e completo 2 PM por até o deslocamento base (4,5 m na maioria), compartilhando a repetição de +1 PM por nova ação.
+- [x] Ataques convencionais: contador único de repetição para todos os métodos e armas.
 - [x] Ataques de oportunidade: Normal ou Rápido, custo base convencional, contador separado dos ataques comuns. Defesa declarada antes da rolagem; contra-defesa compatível após saber a escolha, sem cancelar ataque.
 - [ ] Definir alcances individuais de exceções e à distância; momento exato das reações, deslocamentos forçados e situações especiais.
 - [ ] Testar manobras com peças complementares, escudos e condições.

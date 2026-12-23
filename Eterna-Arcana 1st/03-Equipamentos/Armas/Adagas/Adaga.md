@@ -12,7 +12,7 @@
 
 | Método | Dano | Tipo/origem         | Custo total (PM) | Preparo (PM) | Execução (PM) |
 | ------ | ---- | ------------------- | ---------------: | -----------: | ------------: |
-| Rápido | 1d4  | Perfurante/Cortante |                2 |            0 |             2 |
+| Rápido | 1d4  | Perfurante/Cortante |                1 |            0 |             1 |
 | Normal | 1d6  | Perfurante/Cortante |                3 |            1 |             2 |
 
 ## Manobras compatíveis
@@ -21,6 +21,6 @@
 
 ## Descrição
 
-—
+Arma leve voltada a golpes rápidos e à economia de PM. O custo de 1 PM do método Rápido é experimental, para balanceamento; não se estende automaticamente às outras armas da família.
 
 [[Armas]] · [[Propriedades das armas]] · [[Ataques]] · [[Preparação de ataques]] · [[Manobras de combate]] · [[Tipos e origens de dano]]

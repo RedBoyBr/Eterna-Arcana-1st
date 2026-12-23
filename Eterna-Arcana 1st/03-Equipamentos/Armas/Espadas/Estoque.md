@@ -15,7 +15,7 @@
 | --- | --- | --- | ---: | ---: | ---: |
 | Rápido | 1d4 | Perfurante | 2 | 0 | 2 |
 | Normal | 1d10 | Perfurante | 3 | 1 | 2 |
-| Pesado | 1d12 | Perfurante | 4 | 2 | 2 |
+| Pesado | 2d6 | Perfurante | 4 | 2 | 2 |
 
 ## Manobras compatíveis
 

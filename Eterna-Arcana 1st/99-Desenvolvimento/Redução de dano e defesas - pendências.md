@@ -45,7 +45,8 @@ A recuperação automática da guarda no início do turno foi sugerida anteriorm
 - [ ] Definir quais ataques cada defesa consegue evitar, testar custos e efeitos da Guarda Aberta e a resistência dos escudos.
 - [x] Registrar iniciativa em ordem decrescente, com redução voluntária em 2 para organizar aliados. Ver [[Iniciativa]].
 - [x] PM base 15, todos começam com máximo efetivo após penalidades e recuperam tudo no início do turno. Iniciativa 2d6 + Destreza; empate entre jogadores por acordo, com inimigos por nova rolagem 2d6.
-- [ ] Confirmar valor integral ou bônus de Destreza na iniciativa, identidade da mesma ação para métodos diferentes e reinício dos contadores no início do turno (modelo de trabalho).
+- [x] Todos os métodos de ataque convencional compartilham um contador de repetição, mesmo ao trocar de arma.
+- [ ] Confirmar valor integral ou bônus de Destreza na iniciativa e reinício dos contadores no início do turno (modelo de trabalho); definir a contabilização do preparo quando atravessa ciclos.
 - [x] Esquiva desloca lateralmente até 1,5 m sem ataque de oportunidade; alcance corpo a corpo comum de 1,5 m (exceto alcances específicos da ficha). Dano integralmente absorvido não interrompe preparo; dano positivo ou outra ação com equipamento interrompe por padrão; Armado é exceção contra ataques físicos e falta de concentração.
 - [x] Deslocamento curto 1 PM por até 1,5 m, completo 2 PM por até o deslocamento base da criatura (4,5 m na maioria); ambos compartilham o acréscimo por repetição.
 - [x] Ataques de oportunidade só Normal/Rápido, custo convencional e contador independente.
@@ -59,6 +60,6 @@ A recuperação automática da guarda no início do turno foi sugerida anteriorm
 
 ## Próximo foco recomendado
 
-Construir um conjunto de fichas de armas e testar a frequência dos críticos (referência DP efetiva +5), o arredondamento para cima e os percentuais adotados. Antes dos testes, fechar dificuldades de resistência, modificadores do desempate, efeitos de deslocamento forçado, e a economia de repetição por método de ataque. Desenvolver as maestrias antes das habilidades das classes marciais. Vida e Mana serão definidas na etapa das classes. Depois, criar protótipos de personagens e testar o combate antes de fechar a progressão das maestrias e classes.
+Construir um conjunto de fichas de armas e testar a frequência dos críticos (referência DP efetiva +5), o arredondamento para cima e os percentuais adotados. Antes dos testes, fechar dificuldades de resistência, modificadores do desempate, efeitos de deslocamento forçado, e a economia de preparo quando atravessa ciclos (contador de repetição dos ataques definido). Desenvolver as maestrias antes das habilidades das classes marciais. Vida e Mana serão definidas na etapa das classes. Depois, criar protótipos de personagens e testar o combate antes de fechar a progressão das maestrias e classes.
 
 [[Desenvolvimento]] · [[Requisitos de equipamentos e Pontos de Movimento]] · [[Combate]] · [[Armaduras]] · [[Escudos]] · [[Vida]] · [[Mana]]

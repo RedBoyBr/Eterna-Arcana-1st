@@ -19,7 +19,7 @@ Cavaleiro com 12 PM corre gastando 10 e utiliza 2 PM para erguer a espada. O ata
 
 - Definir a interação com condições especiais, desarmamento, derrubada e efeitos que prejudiquem o preparo sem causar dano positivo nem exigir outra ação com equipamento.
 - Distinguir preparação de golpe e carregamento de arma (por exemplo, uma besta carregada pode conservar sua carga mesmo quando um golpe previamente preparado não poderia). Regras definidas pelas propriedades aplicáveis aos grupos de armas, sem presumir exceções universais. Armado conserva o estado preparado diante dos eventos especificados; faltam detalhes de interação com recargas e outras ações.
-- Definir duração máxima, repetição de ações, custo crescente, interação com Guarda Aberta, reações e maestrias.
+- Definir duração máxima, momento de contabilizar a repetição quando o preparo atravessa ciclos, interação com Guarda Aberta, reações e maestrias. A regra de contador compartilhado entre todos os ataques convencionais está definida em [[Movimento#Custos e repetição]]; preparo e execução compõem um mesmo ataque.
 
 Preparar uma magia segue regras distintas (ver [[Conjuração em combate]]).
 

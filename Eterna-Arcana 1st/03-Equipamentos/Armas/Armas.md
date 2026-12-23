@@ -2,7 +2,7 @@
 
 ## Famílias
 
-Cada família de armas possui um caminho de maestria compartilhado. As propriedades, métodos disponíveis e especializações podem variar dentro de uma mesma família.
+Cada família de armas possui um caminho de maestria compartilhado, mas os benefícios podem ser gerais, condicionados a características ou específicos de uma arma. Por exemplo, Adaga e Punhal de aparo pertencem à mesma família, sem necessariamente receber o mesmo bônus. As propriedades, métodos disponíveis e especializações podem variar dentro de uma mesma família. Ver [[Maestria#Benefícios gerais e específicos]].
 
 | Família | Exemplos de diferenças que podem existir entre armas |
 | --- | --- |

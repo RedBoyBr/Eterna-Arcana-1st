@@ -12,6 +12,18 @@ Maestria é a afinidade ou o domínio técnico de uma criatura com um grupo deli
 
 > Em desenvolvimento: caminhos e especializações das vinte famílias, graus de domínio, custos, limites, aumentos de dano, eventual bônus de acerto reduzido e a interação com requisitos de equipamento ainda serão definidos. Benefícios qualitativos e condicionais têm prioridade sobre grandes bônus cumulativos.
 
+## Benefícios gerais e específicos
+
+Dominar uma família não significa receber os mesmos bônus em todos os equipamentos que a compõem. O caminho de maestria é compartilhado, mas cada benefício informa seu escopo e o grau necessário para ser aplicado:
+
+- **Geral da família:** aplica-se aos equipamentos daquela família que atendam às condições expressas do benefício.
+- **Condicional:** aplica-se apenas a um conjunto de armas que possua determinada propriedade, método de ataque, empunhadura ou outra característica indicada.
+- **Específico de arma:** aplica-se apenas à arma ou ao conjunto de armas expressamente identificado na descrição do benefício, mesmo quando outras armas pertençam à mesma família.
+
+Por exemplo, [[Adaga]] e [[Punhal de aparo]] compartilham [[Maestria — Adagas|a maestria de Adagas]]. Um benefício geral pode favorecer ambos, enquanto uma técnica de ataque rápido pode se aplicar somente à Adaga e um aprimoramento de Aparar somente ao Punhal de aparo. Um benefício específico não é automaticamente transferido aos demais equipamentos nem implica obrigatoriamente criar uma nova família ou uma progressão independente por arma.
+
+Os graus exatos, as formas de desbloquear benefícios e a possibilidade de escolher especializações ainda serão definidos. Esses benefícios devem ser registrados na nota de maestria da família; as fichas mostram as características básicas e as manobras compatíveis.
+
 ## Maestrias de armas
 
 Cada família tem uma nota própria para registrar seu caminho, graus e especializações. Os benefícios de maestria ficam nesta área, separados da ficha individual; a arma aponta para sua família e pode indicar uma manobra que exige maestria. Técnicas marcadas dessa forma só ficam disponíveis após atingir o grau exigido para aquela arma, a definir no caminho de maestria; não presumir que o primeiro grau desbloqueia todas.

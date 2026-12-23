@@ -1,4 +1,4 @@
-Todas as ações de combate consomem [[Movimento|Pontos de Movimento]]. Seus custos variam conforme a ação e os equipamentos utilizados. A repetição da mesma ação aumenta o custo cumulativamente em 1 ponto, incluindo as defesas fora do turno.
+Todas as ações de combate consomem [[Movimento|Pontos de Movimento]]. Seus custos variam conforme a ação e os equipamentos utilizados. A repetição da mesma ação aumenta o custo cumulativamente em 1 ponto, incluindo as defesas fora do turno. Todos os métodos de ataque convencional (Rápido, Normal e Pesado) compartilham a mesma contagem de ataques no ciclo, mesmo ao trocar de arma, alvo ou técnica.
 
 Algumas ações podem ser feitas fora do próprio turno, utilizando os PM restantes: Esquivar, Aparar, Defender e a reação de ataque quando um inimigo sai do alcance (exceto se for pelo deslocamento concedido pela Esquiva). Só é permitido tentar uma defesa ativa por ataque recebido, declarada assim que o ataque for anunciado e antes das rolagens. O atacante pode mudar para contra-defesa compatível após a declaração defensiva, sem cancelar o ataque.
 

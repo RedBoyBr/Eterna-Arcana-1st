@@ -17,6 +17,10 @@
 
 ## Especializações
 
-*Em desenvolvimento.*
+*Direções em teste; graus e efeitos numéricos ainda em aberto.*
+
+- [[Rapieira]]: precisão e Fintar, favorecendo técnicas de uma mão, sem bônus universal de acerto definido.
+- [[Estoque]]: eficiência e potencial do ataque pesado de perfuração, exclusivo da arma, sem extensão automática à Rapieira.
+- Benefícios das demais espadas podem ser gerais, condicionais ou específicos conforme o caminho.
 
 [[Maestria]] · [[Armas]]

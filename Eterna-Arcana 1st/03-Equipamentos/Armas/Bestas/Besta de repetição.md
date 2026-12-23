@@ -13,7 +13,7 @@
 
 | Método | Dano | Alcance | Tipo/origem | Custo total (PM) | Preparo (PM) | Execução (PM) |
 | --- | --- | --- | --- | ---: | ---: | ---: |
-| Rápido | 1d4 | 6-12 m | Perfurante | 2 | 0 | 2 |
+| Rápido | 1d4 | 6-12 m | Perfurante | 1 | 0 | 1 |
 | Normal | 1d6 | 12-48 m | Perfurante | 2 | 1 | 1 |
 
 ## Manobras compatíveis

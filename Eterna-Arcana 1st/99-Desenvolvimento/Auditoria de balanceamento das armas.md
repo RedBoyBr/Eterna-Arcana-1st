@@ -2,12 +2,29 @@
 
 > **Registro experimental, não é regra.** Auditoria das 50 fichas vigentes em 23/12/2026 (commit de referência `c9b44f5`). Não altera dano, custo, requisito, propriedade, manobra ou família de nenhuma arma. A intenção é que nenhuma escolha seja simplesmente superior a outra quando ambas atendem ao mesmo propósito. Diferenças de custo, defesa, alcance, tipo de dano e estilo devem sustentar escolhas reais; requisitos ou capacidades futuras, isoladamente, não são garantia de equilíbrio.
 
-## Método
+## Atualização após a revisão do autor (23/12/2026)
+
+A hipótese de contador compartilhado foi **confirmada**: toda ação de ataque convencional entra no mesmo contador, mesmo se método, arma ou alvo forem alterados. Ataques de oportunidade mantêm contador próprio. A regra consta em [[Movimento#Custos e repetição]]. A contagem do preparo ao atravessar ciclos continua em aberto.
+
+A maestria é por família, mas os benefícios não são obrigatoriamente iguais para todas as armas. Uma família pode conter benefícios gerais, condicionais e específicos; registrar as especializações na nota de maestria, sem exigir por padrão uma progressão independente da arma. Ver [[Maestria#Benefícios gerais e específicos]].
+
+Os dados abaixo são o retrato histórico anterior aos ajustes. As seguintes alterações experimentais foram implementadas após esta auditoria:
+
+| Arma | Antes | Proposta aplicada |
+| --- | --- | --- |
+| [[Adaga]] | Rápido 1d4, 2 PM | Rápido 1d4, 1 PM |
+| [[Rapieira]] | Normal 1d10, 3 PM | Normal 1d8, 3 PM |
+| [[Estoque]] | Pesado 1d12, 4 PM | Pesado 2d6, 4 PM |
+| [[Besta de repetição]] | Rápido 1d4, 2 PM | Rápido 1d4, 1 PM |
+
+O benefício proposto de aparo exclusivo do Punhal foi registrado em [[Maestria — Adagas]] (grau a definir). As direções da Tonfa, Bastão de três seções e demais armas também foram registradas nas notas de maestria pertinentes, ainda sem números ou desbloqueios definitivos. As fusões de famílias seguem em discussão. A tabela e as comparações abaixo continuam sendo referência do estado anterior ao ajuste; não representam as fichas atualizadas.
+
+## Método (auditoria original)
 
 - Dano médio de um dado dN = (N + 1)/2, somando os dados. Dano fixo mantém seu valor.
 - PM efetivos por ciclo variam por armadura, deslocamento e reserva defensiva. Com base 15, comparar orçamentos de ataque 9, 12 e 15 PM. Por exemplo, 9 PM podem representar armadura média (−3 PM) e reserva de 3 PM; 12 PM representam um personagem sem perda de PM mantendo 3 para reagir; 15 PM pressupõem gastar tudo atacando.
 - Hipótese de teste: todos os ataques convencionais compartilham um contador de repetição (+1 PM por novo ataque, mesmo ao mudar de método). Preparação integra custo total e é paga no mesmo ciclo. Sem ataques preparados anteriormente, penalidades adicionais, manobras, deslocamento, custos de repor guarda, críticos, acerto, defesa, munição/Mana ou maestria na tabela abaixo. Para Versátil, tabela na empunhadura de duas mãos. Armas arremessáveis com método corpo a corpo são comparadas no corpo a corpo; custos de arremesso de várias fichas não estão definidos. Para armas exclusivamente à distância, exercícios no melhor alcance válido em que os métodos da sequência não sofrem desvantagem (um único valor de distância por sequência).
-- Busca exaustiva de combinações de métodos até o orçamento. A tabela mostra dano bruto médio máximo **condicional a acertar todos os golpes**, não DPS real. Não compara naturalmente efetividade de controle, acesso a técnicas avançadas ou mão livre. A escolha de contadores compartilhados ainda requer confirmação do autor; contadores separados foram avaliados como cenário alternativo.
+- Busca exaustiva de combinações de métodos até o orçamento. A tabela mostra dano bruto médio máximo **condicional a acertar todos os golpes**, não DPS real. Não compara naturalmente efetividade de controle, acesso a técnicas avançadas ou mão livre. Os contadores compartilhados foram confirmados após a auditoria; contadores separados eram apenas cenário comparativo.
 
 ## Resultados de todas as armas
 
@@ -104,7 +121,8 @@ A semelhança de dano não é suficiente para agrupar. A regra de trabalho é fa
 
 ## Próximas decisões
 
-- [ ] Aprovar ou ajustar a hipótese de contador de repetição compartilhado entre todos os ataques convencionais; definir preparo/executar atravessando ciclos.
+- [x] Confirmar contador de repetição compartilhado entre todos os ataques convencionais.
+- [ ] Definir contabilização do preparo/executar atravessando ciclos.
 - [ ] Definir propriedades que geram vantagens concretas (Leve, Acuidade, Flexível, Desequilibrada etc.) e benefícios condicionais de maestria, sem empilhar bônus universais.
 - [ ] Fechar custos/requisitos de escudos e os limites de defesa de cada equipamento.
 - [ ] Rever armas com dominância aparente, começando por Manopla/Bastão curto, Rapieira/Estoque, Bastão longo/Bastão de três seções e Besta leve/de repetição.
