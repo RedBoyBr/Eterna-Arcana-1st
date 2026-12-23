@@ -5,6 +5,7 @@
 ## Equipamentos
 
 - [[Funda]]
+- [[Funda de haste]]
 
 ## Caminho de maestria
 

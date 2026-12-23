@@ -5,6 +5,7 @@
 ## Equipamentos
 
 - [[Mangual]]
+- [[Mangual de duas mãos]]
 
 ## Caminho de maestria
 

@@ -21,6 +21,11 @@ Cada família de armas possui um caminho de maestria compartilhado. As proprieda
 | Manguais | Armas flexíveis de impacto e controle |
 | Fundas | Armas de projeção à distância e munição |
 | Foices | Lâminas curvas e técnicas de controle |
+| Correntes | Alcance e manobras de controle |
+| Armas articuladas | Número de seções, alcance e controle |
+| Dardos | Arremesso, alcance e custos |
+| Zarabatanas | Munição, alcance e baixo dano |
+| Leques | Leveza, técnicas e controle |
 
 Uma lança curta e uma lança pesada seguem o mesmo caminho de maestria de Lanças, mas uma delas pode ser arremessável, pesada ou exigir duas mãos e a outra não. Uma maestria ou técnica avançada pode exigir uma propriedade específica além da família.
 
@@ -31,22 +36,27 @@ Cada arma tem uma ficha individual editável, organizada por família. Os valore
 | Família de maestria | Armas |
 | --- | --- |
 | [[Maestria — Maças|Maças]] | [[Maça de duas mãos]]; [[Maça de uma mão]] |
-| [[Maestria — Espadas|Espadas]] | [[Cimitarra]]; [[Espada curta]]; [[Espada grande]]; [[Espada longa]]; [[Rapieira]] |
-| [[Maestria — Lanças|Lanças]] | [[Alabarda]]; [[Azagaia]]; [[Lança de uma mão]]; [[Pique]]; [[Tridente]] |
-| [[Maestria — Martelos|Martelos]] | [[Martelo de guerra]]; [[Martelo leve]]; [[Martelos de batalha]] |
-| [[Maestria — Manoplas|Manoplas]] | [[Manopla]] |
-| [[Maestria — Arcos|Arcos]] | [[Arco curto]]; [[Arco longo]] |
-| [[Maestria — Adagas|Adagas]] | [[Adaga]] |
-| [[Maestria — Bestas|Bestas]] | [[Besta leve]]; [[Besta pesada]] |
+| [[Maestria — Espadas|Espadas]] | [[Cimitarra]]; [[Espada curta]]; [[Espada grande]]; [[Espada longa]]; [[Rapieira]]; [[Estoque]] |
+| [[Maestria — Lanças|Lanças]] | [[Alabarda]]; [[Azagaia]]; [[Lança de uma mão]]; [[Pique]]; [[Tridente]]; [[Gleiva]]; [[Lança de cavalaria]] |
+| [[Maestria — Martelos|Martelos]] | [[Martelo de guerra]]; [[Martelo leve]]; [[Martelos de batalha]]; [[Picareta de guerra]] |
+| [[Maestria — Manoplas|Manoplas]] | [[Manopla]]; [[Manopla com garras]] |
+| [[Maestria — Arcos|Arcos]] | [[Arco curto]]; [[Arco longo]]; [[Arco composto]] |
+| [[Maestria — Adagas|Adagas]] | [[Adaga]]; [[Punhal de aparo]] |
+| [[Maestria — Bestas|Bestas]] | [[Besta leve]]; [[Besta pesada]]; [[Besta de repetição]] |
 | [[Maestria — Armas de fogo rúnicas|Armas de fogo rúnicas]] | [[Pistola]]; [[Rifle]] |
 | [[Maestria — Chicotes|Chicotes]] | [[Chicote]] |
-| [[Maestria — Bastões|Bastões]] | [[Bastão curto]]; [[Bastão longo]] |
+| [[Maestria — Bastões|Bastões]] | [[Bastão curto]]; [[Bastão longo]]; [[Tonfa]] |
 | [[Maestria — Machados|Machados]] | [[Machado de batalha]]; [[Machado de mão]]; [[Machado grande]] |
-| [[Maestria — Manguais|Manguais]] | [[Mangual]] |
-| [[Maestria — Fundas|Fundas]] | [[Funda]] |
-| [[Maestria — Foices|Foices]] | [[Foice de mão]] |
+| [[Maestria — Manguais|Manguais]] | [[Mangual]]; [[Mangual de duas mãos]] |
+| [[Maestria — Fundas|Fundas]] | [[Funda]]; [[Funda de haste]] |
+| [[Maestria — Foices|Foices]] | [[Foice de mão]]; [[Foice de guerra]] |
+| [[Maestria — Correntes|Correntes]] | [[Corrente de combate]] |
+| [[Maestria — Armas articuladas|Armas articuladas]] | [[Bastão de duas seções]]; [[Bastão de três seções]] |
+| [[Maestria — Dardos|Dardos]] | [[Dardo]] |
+| [[Maestria — Zarabatanas|Zarabatanas]] | [[Zarabatana]] |
+| [[Maestria — Leques|Leques]] | [[Leque de guerra]] |
 
-Total: 32 armas em 15 famílias. A inclusão da Alabarda em Lanças e da Rapieira em Espadas é uma classificação de trabalho. Machados, Manguais, Fundas e Foices têm caminhos próprios; sua criação é proposta para evitar transferir domínio entre armas tecnicamente distintas. O catálogo inclui as fichas preenchidas pelo autor e propostas de teste, identificadas em cada ficha. Não atribuir automaticamente propriedades ou métodos apenas a partir da família.
+Total: 50 armas em 20 famílias. A inclusão da Alabarda em Lanças e da Rapieira em Espadas é uma classificação de trabalho. Machados, Manguais, Fundas, Foices, Correntes, Armas articuladas, Dardos, Zarabatanas e Leques têm caminhos próprios; sua criação é proposta para evitar transferir domínio entre armas tecnicamente distintas. O catálogo inclui as fichas preenchidas pelo autor e propostas de teste, identificadas em cada ficha. Não atribuir automaticamente propriedades ou métodos apenas a partir da família.
 
 ## Dados de cada arma
 
@@ -58,11 +68,11 @@ Total: 32 armas em 15 famílias. A inclusão da Alabarda em Lanças e da Rapieir
 - Link para a nota de maestria da família. Benefícios de maestria não são descritos na ficha individual.
 - Consequências de preparo interrompido e características compartilhadas ficam nas propriedades aplicáveis, não em blocos repetidos em cada ficha.
 
-A descrição individual determina as manobras compatíveis. Nos danos separados por uma barra em armas de empunhadura Versátil, o primeiro valor corresponde a uma mão e o segundo a duas (interpretado a partir do Bastão longo e aplicado às propostas). Não se presume que a espada possa agarrar ou que todas as lanças exijam duas mãos. As propriedades são independentes das famílias. A propriedade Pesada impede ataques rápidos.
+A descrição individual determina as manobras compatíveis. Nos danos separados por uma barra em armas de empunhadura Versátil, o primeiro valor corresponde a uma mão e o segundo a duas (interpretado a partir do Bastão longo e aplicado às propostas). Não se presume que a espada possa agarrar ou que todas as lanças exijam duas mãos. As propriedades são independentes das famílias. A propriedade Pesada impede ataques rápidos. Bestas não possuem o método Pesado, pois a potência tem limite definido pelo próprio equipamento.
 
 ## Alcance
 
-O alcance corpo a corpo padrão é 1,5 m; algumas armas, como lanças, chicotes e Bastão longo, possuem alcances próprios definidos na ficha. O Pique de 4,5 m é uma proposta de teste. Para arcos, bestas, armas de fogo rúnicas e armas arremessáveis, 1,5 m não é o alcance do disparo ou arremesso; suas distâncias à distância serão especificadas individualmente.
+O alcance corpo a corpo padrão é 1,5 m; algumas armas, como lanças, chicotes e Bastão longo, possuem alcances próprios definidos na ficha. O Pique de 4,5 m é uma proposta de teste. Para arcos, bestas, armas de fogo rúnicas e armas arremessáveis, 1,5 m não é o alcance do disparo ou arremesso; as distâncias de disparo ou arremesso são especificadas individualmente. Uma faixa (por exemplo, 6–18 m) indica as distâncias mínima e máxima, inclusive, dentro das quais não há desvantagem devido ao alcance. Antes do mínimo ou depois do máximo, o ataque sofre desvantagem. Se o método escolhido possui uma faixa própria, utilizar essa faixa; caso contrário, utilizar a faixa geral da arma.
 
 ## Dano
 

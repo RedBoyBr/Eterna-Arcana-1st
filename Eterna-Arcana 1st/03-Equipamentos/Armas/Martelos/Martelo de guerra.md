@@ -4,18 +4,17 @@
 
 **Família de maestria:** [[Maestria — Martelos|Martelos]]  
 **Alcance corpo a corpo:** 1,5 m  
-**Empunhadura:** Versátil  
-**Peso:** 2,5 kg  
-**Propriedades:** —  
-**Requisito mínimo:** Força 6  
+**Empunhadura:** Duas mãos  
+**Peso:** 5 kg  
+**Propriedades:** Pesada  
+**Requisito mínimo:** Força 10  
 
 ## Métodos de ataque
 
 | Método | Dano | Tipo/origem | Custo total (PM) | Preparo (PM) | Execução (PM) |
 | --- | --- | --- | ---: | ---: | ---: |
-| Rápido | 1d4/1d6 | Concussão | 2 | 0 | 2 |
-| Normal | 1d8/1d10 | Concussão | 3 | 1 | 2 |
-| Pesado | 1d10/1d12 | Concussão | 4 | 2 | 2 |
+| Normal | 2d6 | Concussão | 4 | 2 | 2 |
+| Pesado | 2d10 | Concussão | 6 | 3 | 3 |
 
 ## Manobras compatíveis
 
@@ -24,6 +23,6 @@
 
 ## Descrição
 
-O primeiro dado corresponde à empunhadura de uma mão; o segundo, à de duas.
+Martelo de grandes dimensões, destinado a golpes pesados. O autor confirmou que este é o martelo grande, em contraste com os Martelos de batalha. Valores numéricos em teste.
 
 [[Armas]] · [[Propriedades das armas]] · [[Ataques]] · [[Preparação de ataques]] · [[Manobras de combate]] · [[Tipos e origens de dano]]

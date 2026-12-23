@@ -9,6 +9,7 @@
 - [[Espada grande]]
 - [[Espada longa]]
 - [[Rapieira]]
+- [[Estoque]]
 
 ## Caminho de maestria
 

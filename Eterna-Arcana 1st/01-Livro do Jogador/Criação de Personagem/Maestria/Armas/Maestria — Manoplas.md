@@ -5,6 +5,7 @@
 ## Equipamentos
 
 - [[Manopla]]
+- [[Manopla com garras]]
 
 ## Caminho de maestria
 

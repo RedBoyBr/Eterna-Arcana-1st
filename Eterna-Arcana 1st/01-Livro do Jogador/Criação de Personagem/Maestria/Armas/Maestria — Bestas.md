@@ -6,6 +6,7 @@
 
 - [[Besta leve]]
 - [[Besta pesada]]
+- [[Besta de repetição]]
 
 ## Caminho de maestria
 

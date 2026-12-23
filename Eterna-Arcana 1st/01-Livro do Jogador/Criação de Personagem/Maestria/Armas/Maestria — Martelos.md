@@ -7,6 +7,7 @@
 - [[Martelo de guerra]]
 - [[Martelo leve]]
 - [[Martelos de batalha]]
+- [[Picareta de guerra]]
 
 ## Caminho de maestria
 

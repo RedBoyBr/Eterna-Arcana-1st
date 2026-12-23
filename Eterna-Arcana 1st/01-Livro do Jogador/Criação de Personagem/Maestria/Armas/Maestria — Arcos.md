@@ -6,6 +6,7 @@
 
 - [[Arco curto]]
 - [[Arco longo]]
+- [[Arco composto]]
 
 ## Caminho de maestria
 

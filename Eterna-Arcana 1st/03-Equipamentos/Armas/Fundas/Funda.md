@@ -22,6 +22,6 @@
 
 ## Descrição
 
-Opção à distância de concussão. A interpretação exata das faixas de alcance ainda será definida.
+Opção à distância de concussão. A faixa de cada método indica sua distância mínima e máxima sem desvantagem.
 
 [[Armas]] · [[Propriedades das armas]] · [[Ataques]] · [[Preparação de ataques]] · [[Manobras de combate]] · [[Tipos e origens de dano]]
