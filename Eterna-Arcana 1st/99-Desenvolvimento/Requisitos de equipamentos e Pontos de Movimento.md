@@ -9,6 +9,31 @@ Separar a capacidade física ou mental da criatura de sua técnica no uso de equ
 
 ## Requisitos seletivos
 
+Nem todo equipamento precisa ter um requisito. Quando necessário, indicar o atributo e o valor requerido; a consequência de não atendê-lo (restrição de uso ou penalidade específica) depende do equipamento. Não existe um requisito ideal adicional. A hipótese anterior de dois limiares foi descartada.
+
+Exemplos: Força para manejar arma pesada ou suportar uma armadura, Destreza para executar determinada manobra.
+
+## Armaduras e Pontos de Movimento (PM)
+
+O peso de uma armadura reduz os PM disponíveis independentemente de cumprir o requisito. Força insuficiente pode gerar perda adicional, conforme a regra do equipamento. Armas e escudos também podem afetar a economia de PM. A base inicial de PM é 15 antes das penalidades. Valores concretos por equipamento ainda serão balanceados; os limiares antigos abaixo não são fichas atuais.
+
+## Maestrias
+
+A maestria não substitui automaticamente os atributos nem elimina as características físicas do equipamento. Pode melhorar a eficiência de ações, reduzir custos de ataques pesados ou evitar consequências conforme os benefícios da família. A interação com requisitos de atributo específicos será definida nos caminhos de maestria.
+
+## Pontos a definir
+
+- Quais equipamentos possuem requisitos e quais atributos são relevantes.
+- Consequências de não atender ao requisito de cada equipamento.
+- Penalidades inerentes e adicionais; interação com armas e escudos.
+- Interações com maestria, repetição de ações, defesa e disponibilidade de PM.
+
+## Histórico (modelo substituído)
+
+> O texto abaixo é o registro da proposta anterior de dois limiares, preservado para consulta; não se aplica como regra vigente. Nenhum desses valores foi confirmado como requisito único.
+
+### Requisitos seletivos
+
 Nem todo equipamento precisa ter um requisito. Equipamentos que justificarem essa distinção podem possuir dois limiares:
 
 - **Requisito mínimo:** capacidade necessária para utilizar adequadamente o equipamento. Abaixo desse valor, determinados usos podem ser inviáveis ou limitados, conforme a descrição do equipamento.
@@ -16,7 +41,7 @@ Nem todo equipamento precisa ter um requisito. Equipamentos que justificarem ess
 
 Exemplos: Força para manejar uma arma pesada ou sustentar uma armadura; Destreza para executar determinadas manobras. O atributo relevante e as consequências devem ser especificados individualmente, evitando impor requisitos desnecessários a todo item.
 
-## Armaduras e Pontos de Movimento (PM)
+### Armaduras e Pontos de Movimento (PM)
 
 O peso de uma armadura reduz os PM disponíveis independentemente da Força da criatura. Uma criatura com Força insuficiente pode sofrer uma redução adicional. Armas e escudos também podem afetar a economia de PM conforme suas características.
 
@@ -32,19 +57,5 @@ Exemplo ilustrativo, com uma base inicial de 15 PM (para teste):
 Para fins de teste, pode-se considerar uma perda adicional de 1 PM quando a Força alcança o mínimo, mas não o ideal. Assim, uma criatura com Força 11 e armadura média teria 11 PM (15 − 3 − 1); com Força 12, teria 12 PM (15 − 3). Armaduras mais pesadas não perdem sua penalidade inerente ao atingir o requisito ideal.
 
 A base inicial de 15 PM foi definida para os primeiros testes; os limiares e as penalidades específicas permanecem sujeitos a balanceamento. A consequência exata de estar abaixo do requisito mínimo também deve ser definida.
-
-## Maestrias
-
-A maestria não substitui automaticamente os atributos nem elimina as características físicas do equipamento. Ela pode melhorar a eficiência de determinadas ações (por exemplo, reduzir o custo de um ataque pesado ou evitar a necessidade de gastar um PM adicional para reerguer a arma). Pode-se testar se determinadas maestrias compensam parte de uma penalidade por não alcançar o requisito ideal, sem permitir ignorar o mínimo. Essa possibilidade ainda não é uma regra.
-
-## Pontos a definir
-
-- Quais equipamentos possuem requisitos e quais atributos são relevantes.
-- Consequências abaixo do mínimo e entre o mínimo e o ideal.
-- Penalidades inerentes e adicionais; interação com armas e escudos.
-- Como as maestrias interagem com esses requisitos e com a repetição de ações.
-- Balanceamento com a defesa, a disponibilidade de PM e os custos de ações.
-
-## Notas relacionadas
 
 [[Desenvolvimento]] · [[Equipamentos]] · [[Movimento]] · [[Ações]] · [[Maestria]] · [[Atributos]]

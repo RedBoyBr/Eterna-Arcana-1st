@@ -23,12 +23,12 @@ Peças complementares podem afetar [[Ataques direcionados]] e [[Manobras de comb
 
 - Proteção passiva (DP) e eventuais modificações da DA.
 - Peso e penalidade inerente de PM.
-- Requisito mínimo e ideal de atributo, quando aplicáveis.
+- Requisitos de atributo, quando aplicáveis.
 - Resistências, vulnerabilidades e propriedades específicas.
 
 Cada armadura possui uma Defesa Passiva (DP) base e níveis de proteção por tipo de dano: nenhuma, baixa, média ou alta. A DP é diferente da Defesa Absoluta (DA), que determina o acerto. A DA base de trabalho é 5–6; determinadas armaduras poderão aumentá-la, conforme a ficha. A DP serve de referência para a margem de crítico do ataque. Se o ataque não atingir a DA, não se calcula redução pela armadura. A origem do dano também pode influenciar a aplicabilidade de uma proteção conforme as propriedades do equipamento. A Destreza não é somada automaticamente à defesa passiva. A tabela de redução percentual (dano final arredondado para cima) e a regra de anulação para armaduras médias e pesadas estão em [[Defesa#Defesa passiva]].
 
-O peso reduz os PM disponíveis mesmo quando a criatura atende aos requisitos ideais. A falta de Força pode gerar perda adicional. Ver [[Requisitos de equipamentos e Pontos de Movimento]].
+O peso reduz os PM disponíveis mesmo quando a criatura atende aos requisitos. A falta de Força pode gerar perda adicional. Ver [[Requisitos de equipamentos e Pontos de Movimento]].
 
 ## Catálogo inicial (protótipo)
 

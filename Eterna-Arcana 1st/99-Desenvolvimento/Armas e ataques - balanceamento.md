@@ -4,7 +4,7 @@ Registro de trabalho. Os onze caminhos de família, métodos Normal/Rápido/Pesa
 
 ## Catálogo e protótipos de dano (não definitivos)
 
-O catálogo inicial de 22 armas está em [[Armas#Catálogo inicial]] e o de três escudos está em [[Escudos#Catálogo inicial]]. As 22 fichas individuais foram criadas nas pastas das famílias de armas e vinculadas ao catálogo. O autor preencherá danos, custos, propriedades, preparo e execução, técnicas e requisitos diretamente nas fichas. Os exemplos a seguir são hipóteses de discussões anteriores, preservadas apenas como referência histórica de balanceamento; não são valores adotados para as armas listadas.
+O catálogo inicial de 22 armas está em [[Armas#Catálogo inicial]] e o de três escudos está em [[Escudos#Catálogo inicial]]. As 22 fichas individuais foram criadas nas pastas das famílias de armas e vinculadas ao catálogo. O autor preencherá danos, custos, propriedades, preparo e execução, técnicas e requisitos diretamente nas fichas. A [[Adaga]] já foi preenchida: seus valores atuais são os da ficha, não os protótipos deste registro. Seu formato serve de referência para outras armas. Os exemplos a seguir são hipóteses de discussões anteriores, preservadas apenas como referência histórica de balanceamento; não são valores adotados para as armas listadas.
 
 Escala de dados de dano semelhante à de D&D como inspiração geral. A maestria poderá elevar diretamente o dano em vez de acumular grandes bônus de acerto; técnicas e ataques combinados devem representar uma ameaça comparável a magias fortes. Aumentos temporários por habilidades/mana ficam para desenvolvimento posterior. Valores iniciais de dano, custos e benefícios ainda precisam ser testados.
 

@@ -10,6 +10,22 @@ Maestria é a afinidade ou o domínio técnico de uma criatura com um grupo deli
 - Exemplos de possíveis benefícios: aumentar o dano de um método de ataque; reduzir o custo em PM de um ataque pesado; dispensar o PM adicional para reerguer a arma ou evitar uma consequência prevista para o ataque; permitir técnicas específicas.
 - A progressão das maestrias será separada da evolução das perícias, dos atributos e das habilidades de classe. Investir em competências narrativas não deve impedir o personagem de desenvolver suas maestrias.
 
-> Em desenvolvimento: caminhos e especializações das onze famílias, graus de domínio, custos, limites, aumentos de dano, eventual bônus de acerto reduzido e a interação com requisitos ideais ainda serão definidos. Benefícios qualitativos e condicionais têm prioridade sobre grandes bônus cumulativos.
+> Em desenvolvimento: caminhos e especializações das onze famílias, graus de domínio, custos, limites, aumentos de dano, eventual bônus de acerto reduzido e a interação com requisitos de equipamento ainda serão definidos. Benefícios qualitativos e condicionais têm prioridade sobre grandes bônus cumulativos.
+
+## Maestrias de armas
+
+Cada família tem uma nota própria para registrar seu caminho, graus e especializações. Os benefícios de maestria ficam nesta área, separados da ficha individual; a arma apenas aponta para sua família.
+
+- [[Maestria — Armas de fogo rúnicas]]
+- [[Maestria — Arcos]]
+- [[Maestria — Adagas]]
+- [[Maestria — Espadas]]
+- [[Maestria — Bestas]]
+- [[Maestria — Manoplas]]
+- [[Maestria — Bastões]]
+- [[Maestria — Maças]]
+- [[Maestria — Martelos]]
+- [[Maestria — Lanças]]
+- [[Maestria — Chicotes]]
 
 [[Atributos]] · [[Progressão do personagem]] · [[Equipamentos]] · [[Movimento]] · [[Ataques]] · [[Defesa]] · [[Progressão e economia de melhorias]]
