@@ -18,7 +18,7 @@
 ## Manobras compatíveis
 
 - [[Empurrar]]
-- [[Desarmar]]
+- [[Desarmar]] — requer maestria (grau a definir).
 
 ## Descrição
 

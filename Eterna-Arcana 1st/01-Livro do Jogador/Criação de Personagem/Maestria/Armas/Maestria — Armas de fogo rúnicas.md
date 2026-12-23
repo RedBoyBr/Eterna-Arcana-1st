@@ -4,8 +4,8 @@
 
 ## Equipamentos
 
-- [[Rifle]]
 - [[Pistola]]
+- [[Rifle]]
 
 ## Caminho de maestria
 

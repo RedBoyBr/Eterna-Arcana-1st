@@ -23,7 +23,7 @@ O modelo geral de [[Graus de sucesso]] continua adotado. Para a margem crítica 
 
 ## Preparação e manobras
 
-Certos ataques podem ser preparados num turno e executados no seguinte, conforme o custo e as condições indicados na descrição da arma. Dano integralmente absorvido não interrompe o preparo; receber dano positivo ou realizar outra ação com equipamento o interrompe. Ver [[Preparação de ataques]].
+Certos ataques podem ser preparados num turno e executados no seguinte, conforme o custo e as condições indicados na descrição da arma. Dano integralmente absorvido não interrompe o preparo; receber dano positivo ou realizar outra ação com equipamento o interrompe por padrão, salvo propriedades como Armado. Ver [[Preparação de ataques]].
 
 As [[Manobras de combate|manobras e habilidades]] vinculadas a métodos de ataque específicos usam o custo daquele ataque. Por exemplo: Fintar requer Ataque Rápido e custa o mesmo que ele. Mirar acrescenta 1 PM ao custo de um tiro para conceder +1 de acerto àquele tiro; os detalhes de duração e aplicação em caso de preparo permanecem em estudo. A descrição da arma determina quais manobras são compatíveis.
 

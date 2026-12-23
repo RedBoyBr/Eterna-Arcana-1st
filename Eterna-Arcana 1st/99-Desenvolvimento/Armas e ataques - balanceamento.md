@@ -1,10 +1,10 @@
 # Armas e ataques — balanceamento
 
-Registro de trabalho. Os onze caminhos de família, métodos Normal/Rápido/Pesado, propriedades independentes, seis manobras, preparação conforme arma, Defesa Absoluta como mínimo de acerto, DP como referência do crítico ofensivo e dobro do dano crítico são a direção atual. Ver [[Armas]], [[Propriedades das armas]], [[Manobras de combate]], [[Preparação de ataques]], [[Ataques]] e [[Defesa]].
+Registro de trabalho. Os quinze caminhos de família, métodos Normal/Rápido/Pesado, propriedades independentes, seis manobras, preparação conforme arma, Defesa Absoluta como mínimo de acerto, DP como referência do crítico ofensivo e dobro do dano crítico são a direção atual. Ver [[Armas]], [[Propriedades das armas]], [[Manobras de combate]], [[Preparação de ataques]], [[Ataques]] e [[Defesa]].
 
 ## Catálogo e protótipos de dano (não definitivos)
 
-O catálogo inicial de 22 armas está em [[Armas#Catálogo inicial]] e o de três escudos está em [[Escudos#Catálogo inicial]]. As 22 fichas individuais foram criadas nas pastas das famílias de armas e vinculadas ao catálogo. O autor preencherá danos, custos, propriedades, preparo e execução, técnicas e requisitos diretamente nas fichas. A [[Adaga]] já foi preenchida: seus valores atuais são os da ficha, não os protótipos deste registro. Seu formato serve de referência para outras armas. Os exemplos a seguir são hipóteses de discussões anteriores, preservadas apenas como referência histórica de balanceamento; não são valores adotados para as armas listadas.
+O catálogo atual de 32 armas está em [[Armas#Catálogo inicial]] e o de três escudos está em [[Escudos#Catálogo inicial]]. Dez fichas preenchidas pelo autor foram preservadas; os valores das demais são propostas de teste, com dúvidas deixadas em aberto (especialmente Martelos de batalha). Os exemplos a seguir são hipóteses de discussões anteriores, preservadas apenas como referência histórica de balanceamento; não são valores adotados para as armas listadas.
 
 Escala de dados de dano semelhante à de D&D como inspiração geral. A maestria poderá elevar diretamente o dano em vez de acumular grandes bônus de acerto; técnicas e ataques combinados devem representar uma ameaça comparável a magias fortes. Aumentos temporários por habilidades/mana ficam para desenvolvimento posterior. Valores iniciais de dano, custos e benefícios ainda precisam ser testados.
 
@@ -34,19 +34,42 @@ A DA base de 5–6 é a referência provisória; armaduras podem incrementá-la.
 
 O crítico ofensivo usa DP efetiva +5, desde que o ataque tenha atingido a DA; a rolagem de defesa ativa não substitui a DP como referência do crítico. O dano do crítico dobra se não for anulado. Em 3d6 sem bônus e antes das alterações de grau por naturais: contra DP 10, 20/216 (9,26%) das rolagens atingem 15 ou mais; contra DP 3, 181/216 (83,80%) atingem 8 ou mais. A DP baixa de vestimentas pode tornar críticos muito frequentes, mesmo que a DA seja 5–6. Testar em combate antes de mudar a escala da DP ou as regras de crítico. Os naturais 3/18 e demais efeitos de graus em disputas continuam a definir.
 
+## Avaliação rápida do catálogo (23/12/2026)
+
+- Os custos somam corretamente preparo + execução nas dez fichas preenchidas pelo autor. Os métodos de maior dano geralmente têm maior comprometimento de preparo. A separação diferencia ataques rápidos, normais e pesados sem importar a economia de ações de D&D.
+- O [[Bastão longo]] é um ponto de atenção: em duas mãos, o ataque rápido de 1d8 (2 PM) permite quatro ataques por 14 PM (2+3+4+5), média bruta teórica de 18; o normal de 1d10 (3 PM) permite três por 12 PM, média 16,5. Isso ignora acerto, crítico, escudo, DP, deslocamento, manobras e reserva de defesa. O alcance de 3 m e requisito de Força 4 também dão utilidade; não alterar esses valores antes de teste. Confirmar interpretação dos pares de dados como empunhadura de uma ou duas mãos.
+- Arcos, bestas e armas rúnicas têm identidades distintas pelo alcance, preparo, munição e Armado/Recarga Mágica. O arco curto normal é econômico (2 PM). A Besta pesada tem 1d12 no Normal por 4 PM, comparável ao Pesado do rifle. É importante estabelecer a recarga de ambos antes de afirmar superioridade de qualquer arma.
+- A propriedade Pesada, e não o nome, impede Rápido. A [[Besta pesada]] possui ataque rápido e não contém a propriedade Pesada; preservada. Confirmar se é intencional.
+- Marca de maestria é adequada para agarrar/desarmar com Chicote, derrubar com Bastão longo e desarmar com Bastão curto; não fixar grau antes da progressão. Nas propostas, técnicas difíceis foram marcadas individualmente, enquanto Mirar, Empurrar básico e Agarrar com Manopla não receberam a marca por padrão.
+
+### Dúvidas e campos em aberto
+
+1. [[Martelos de batalha]]: arma pesada única ou par de martelos? Peso, empunhadura, requisitos, propriedades e números dos ataques ficam em branco até esclarecer.
+2. Alcance à distância: as faixas por método são alcance mínimo/máximo, alcance normal/longo com algum modificador, ou outra regra? Em qual método entra a distância que coincide com o limite, e como tratar distâncias menores que o primeiro número? Besta pesada tem faixa geral sem faixa por método; mantida. Adaga possui alcance 6-18 m mas não a propriedade Arremessável; confirmar se toda ficha com alcance à distância permite arremesso ou se a propriedade é necessária. Nas propostas de armas arremessáveis, custos e métodos específicos de arremesso ainda estão em aberto.
+3. Leve e Acuidade: a descrição inspirada em D&D é provisória. Não adicionar automaticamente ataque extra nem bônus de atributo; confirmar efeitos no sistema de PM/maestria. Munição: confirmar consumo e tipos; Recarga Mágica: pagamento por disparo ou por recarga/quantas cargas. Armado: interpreta-se como manter o estado preparado, não como imunidade automática à manobra Desarmar; confirmar outros usos de equipamento e efeitos não físicos.
+4. O alcance de 4,5 m do Pique, requisitos de Força, pesos e dano das novas fichas são propostas de jogo, não valores finais. Propriedades ausentes são indicadas por —; nenhum novo efeito foi inventado para elas.
+5. Os graus de maestria exigidos pelas manobras avançadas ficam em aberto no caminho de cada família. A diversidade de armas poderá pedir novos efeitos condicionais, sem importar as maestrias de D&D.
+
+### Referências de inspiração
+
+- [D&D 5e — regras básicas de equipamento (2024)](https://www.dndbeyond.com/sources/dnd/br-2024/equipment): catálogo e conceitos de propriedades, incluindo Light, Finesse, Ammunition, Thrown e Versatile. Foram usados como inspiração de categorias, não como conversão direta de valores, progressão ou economia de ações.
+- [D&D 5e — regras básicas de equipamento (2014)](https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment): referência adicional de categorias.
+- [GURPS — categorias de perícias (Steve Jackson Games)](https://www.sjgames.com/ill/img/retailerimages/Munchkin%20OTD/Game%20Support/GURPS/GURPS_Skill_Caregories.pdf): referência de especialização distinta de armas flexíveis; inspirou caminho próprio para Manguais, não a importação de modificadores de defesa.
+
 ## Pendências
 
 - [x] DA base de 5–6 para teste, podendo aumentar com armaduras; DP efetiva é referência do crítico ofensivo (margem ≥5), dano dobrado.
 - [ ] Ajustar DA/DP em teste, definir modificadores por armadura e situações e efeitos de resultados naturais; avaliar a frequência de críticos contra DP baixas.
-- [x] Selecionar o catálogo inicial de 22 armas e três escudos.
+- [x] Selecionar o catálogo de 32 armas e três escudos (11 adições propostas).
 - [x] Criar fichas individuais editáveis para cada arma, com campos de custo total, preparo e execução.
-- [ ] Preencher custos/dados de dano, propriedades, métodos, alcance e requisitos de cada arma; testar valores-base de resistência dos escudos (propostas 3, 5 e 7).
-- [x] Perde preparação ao receber dano positivo ou usar equipamento em outra ação; dano integralmente absorvido, deslocamento e esquiva não interrompem por si sós.
+- [x] Elaborar propostas de danos, custos, métodos, pesos e requisitos para as fichas restantes e as novas armas, preservando valores do autor.
+- [ ] Confirmar a identidade de Martelos de batalha (pares ou arma pesada), propriedades, alcance à distância e graus de maestria; testar os números de todas as fichas e resistência 3/5/7 dos escudos.
+- [x] Perde preparação por padrão ao receber dano positivo ou usar equipamento em outra ação; dano integralmente absorvido, deslocamento e esquiva não interrompem por si sós. Armado mantém o estado diante de ataques físicos ou falta de concentração.
 - [ ] Definir duração, conclusão, repetição e exceções da preparação por arma.
 - [x] Registrar os efeitos das seis manobras em [[Manobras de combate]]; manobras vinculadas a ataques usam os PM do método; Mirar acrescenta 1 PM ao tiro por +1 de acerto.
 - [x] Ataques direcionados: torso/geral 0; braços/pernas −2; mãos/pés −3; cabeça −4; efeitos por manobra com dano positivo, quando dependem do golpe. Desarmar via Destreza; Força apenas com arma agarrada. Ver [[Ataques direcionados]].
 - [ ] Definir dificuldades e fórmulas dos testes de resistência, custos de confrontos independentes, limites de duração e acúmulo, compatibilidade por arma e requisitos de maestria/método.
-- [x] Alcance corpo a corpo comum de 1,5 m; exceções lanças/chicotes. Esquiva bem-sucedida permite deslocar lateralmente até 1,5 m sem provocar ataque de oportunidade. Deslocamento curto 1 PM por até 1,5 m e completo 2 PM por até o deslocamento base (4,5 m na maioria), compartilhando a repetição de +1 PM por nova ação.
+- [x] Alcance corpo a corpo comum de 1,5 m; exceções indicadas nas fichas, incluindo lanças, chicotes e Bastão longo. Esquiva bem-sucedida permite deslocar lateralmente até 1,5 m sem provocar ataque de oportunidade. Deslocamento curto 1 PM por até 1,5 m e completo 2 PM por até o deslocamento base (4,5 m na maioria), compartilhando a repetição de +1 PM por nova ação.
 - [x] Ataques de oportunidade: Normal ou Rápido, custo base convencional, contador separado dos ataques comuns. Defesa declarada antes da rolagem; contra-defesa compatível após saber a escolha, sem cancelar ataque.
 - [ ] Definir alcances individuais de exceções e à distância; momento exato das reações, deslocamentos forçados e situações especiais.
 - [ ] Testar manobras com peças complementares, escudos e condições.

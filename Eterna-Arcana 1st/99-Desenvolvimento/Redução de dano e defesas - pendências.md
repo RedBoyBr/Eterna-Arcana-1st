@@ -39,14 +39,14 @@ A recuperação automática da guarda no início do turno foi sugerida anteriorm
 - [x] DA de referência 5–6, modificável por armaduras, e DP efetiva +5 como crítico ofensivo.
 - [ ] Ajustar DA/DP, definir modificadores concretos e demais efeitos dos graus críticos e naturais em disputas e anulação passiva.
 - [x] Definir famílias, métodos de ataque, propriedades, manobras básicas e preparação por arma.
-- [x] Criar 22 fichas individuais de armas, incluindo campo de preparo e execução para cada método.
-- [ ] Preencher as fichas com dados de dano, custos em PM, alcance, requisitos, manobras e especializações. Ver [[Armas e ataques - balanceamento]].
+- [x] Criar fichas individuais de armas (32 no catálogo atual), incluindo campo de preparo e execução para cada método.
+- [ ] Revisar as fichas preenchidas e completar dúvidas remanescentes com dados de dano, custos em PM, alcance, requisitos, manobras e especializações. Ver [[Armas e ataques - balanceamento]].
 - [ ] Completar fichas de armaduras, escudos e peças modulares; propriedades por tipo/origem de dano, requisitos, pesos, custos, resistência e durabilidade.
 - [ ] Definir quais ataques cada defesa consegue evitar, testar custos e efeitos da Guarda Aberta e a resistência dos escudos.
 - [x] Registrar iniciativa em ordem decrescente, com redução voluntária em 2 para organizar aliados. Ver [[Iniciativa]].
 - [x] PM base 15, todos começam com máximo efetivo após penalidades e recuperam tudo no início do turno. Iniciativa 2d6 + Destreza; empate entre jogadores por acordo, com inimigos por nova rolagem 2d6.
 - [ ] Confirmar valor integral ou bônus de Destreza na iniciativa, identidade da mesma ação para métodos diferentes e reinício dos contadores no início do turno (modelo de trabalho).
-- [x] Esquiva desloca lateralmente até 1,5 m sem ataque de oportunidade; alcance corpo a corpo comum de 1,5 m (exceto lanças/chicotes). Dano integralmente absorvido não interrompe preparo; dano positivo ou outra ação com equipamento interrompe.
+- [x] Esquiva desloca lateralmente até 1,5 m sem ataque de oportunidade; alcance corpo a corpo comum de 1,5 m (exceto alcances específicos da ficha). Dano integralmente absorvido não interrompe preparo; dano positivo ou outra ação com equipamento interrompe por padrão; Armado é exceção contra ataques físicos e falta de concentração.
 - [x] Deslocamento curto 1 PM por até 1,5 m, completo 2 PM por até o deslocamento base da criatura (4,5 m na maioria); ambos compartilham o acréscimo por repetição.
 - [x] Ataques de oportunidade só Normal/Rápido, custo convencional e contador independente.
 - [x] Ataques direcionados e referências de resistência das manobras registrados.

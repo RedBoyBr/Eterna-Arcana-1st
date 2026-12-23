@@ -17,7 +17,7 @@
 
 ## Manobras compatíveis
 
-- [[Derrubar]]
+- [[Derrubar]] — requer maestria (grau a definir).
 - [[Empurrar]]
 
 ## Descrição

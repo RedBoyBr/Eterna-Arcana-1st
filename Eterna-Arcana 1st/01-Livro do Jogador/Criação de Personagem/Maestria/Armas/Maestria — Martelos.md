@@ -5,6 +5,7 @@
 ## Equipamentos
 
 - [[Martelo de guerra]]
+- [[Martelo leve]]
 - [[Martelos de batalha]]
 
 ## Caminho de maestria

@@ -17,8 +17,8 @@
 
 ## Manobras compatíveis
 
-- [[Agarrar]]
-- [[Desarmar]]
+- [[Agarrar]] — requer maestria (grau a definir).
+- [[Desarmar]] — requer maestria (grau a definir).
 
 ## Descrição
 

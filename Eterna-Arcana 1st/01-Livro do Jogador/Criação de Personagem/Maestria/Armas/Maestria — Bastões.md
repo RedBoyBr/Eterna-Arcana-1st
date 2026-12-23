@@ -4,9 +4,8 @@
 
 ## Equipamentos
 
-- [[Bastão pequeno]]
-- [[Bastão longo]]
 - [[Bastão curto]]
+- [[Bastão longo]]
 
 ## Caminho de maestria
 

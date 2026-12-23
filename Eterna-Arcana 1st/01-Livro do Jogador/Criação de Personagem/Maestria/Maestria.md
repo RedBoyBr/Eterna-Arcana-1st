@@ -3,18 +3,18 @@
 Maestria é a afinidade ou o domínio técnico de uma criatura com um grupo delimitado de equipamentos semelhantes, sejam armas, armaduras, escudos, ferramentas ou equipamentos mágicos (como grimórios). Não representa uma classe, um nível de personagem nem uma lista genérica de habilidades.
 
 - Uma criatura pode usar um equipamento sem maestria, respeitando os requisitos do próprio equipamento, mas não recebe os benefícios técnicos da maestria.
-- Armas são agrupadas em onze famílias, cada qual com seu próprio caminho de maestria (ver [[Armas]]). Uma lança curta e uma lança pesada compartilham o caminho de Lanças, mas podem ter propriedades e técnicas diferentes. Benefícios gerais da família e especializações por propriedade/arma não são necessariamente iguais. O exemplo anterior de separar espada curta e espada grande em caminhos totalmente distintos é substituído pela organização por família, com especializações a definir.
+- Armas são agrupadas em quinze famílias, cada qual com seu próprio caminho de maestria (ver [[Armas]]). Uma lança curta e uma lança pesada compartilham o caminho de Lanças, mas podem ter propriedades e técnicas diferentes. Benefícios gerais da família e especializações por propriedade/arma não são necessariamente iguais. O exemplo anterior de separar espada curta e espada grande em caminhos totalmente distintos é substituído pela organização por família, com especializações a definir.
 - A maestria pode melhorar dano, eficiência, acesso a técnicas compatíveis e consequências do uso do equipamento. Aumentar diretamente o dano é uma opção preferida à escalada de bônus de acerto: o praticante mais experiente pode causar mais dano e combinar técnicas e ataques para rivalizar com magias de alto poder ao longo do turno, mesmo sem igualar cada magia em um único golpe. Valores e formas de progressão ainda a definir. As manobras possíveis são informadas na descrição de cada arma; não se presume que todas as armas de uma família possam executar as mesmas técnicas.
 - Atributos representam aptidão natural; maestrias representam domínio técnico. O bônus de ataque não deve depender automaticamente do atributo bruto. A possibilidade de aplicar parte de um bônus de atributo por meio de maestria ainda precisa ser balanceada.
 - Maestria com a arma é necessária para [[Defesa#Aparar|aparar]].
 - Exemplos de possíveis benefícios: aumentar o dano de um método de ataque; reduzir o custo em PM de um ataque pesado; dispensar o PM adicional para reerguer a arma ou evitar uma consequência prevista para o ataque; permitir técnicas específicas.
 - A progressão das maestrias será separada da evolução das perícias, dos atributos e das habilidades de classe. Investir em competências narrativas não deve impedir o personagem de desenvolver suas maestrias.
 
-> Em desenvolvimento: caminhos e especializações das onze famílias, graus de domínio, custos, limites, aumentos de dano, eventual bônus de acerto reduzido e a interação com requisitos de equipamento ainda serão definidos. Benefícios qualitativos e condicionais têm prioridade sobre grandes bônus cumulativos.
+> Em desenvolvimento: caminhos e especializações das quinze famílias, graus de domínio, custos, limites, aumentos de dano, eventual bônus de acerto reduzido e a interação com requisitos de equipamento ainda serão definidos. Benefícios qualitativos e condicionais têm prioridade sobre grandes bônus cumulativos.
 
 ## Maestrias de armas
 
-Cada família tem uma nota própria para registrar seu caminho, graus e especializações. Os benefícios de maestria ficam nesta área, separados da ficha individual; a arma apenas aponta para sua família.
+Cada família tem uma nota própria para registrar seu caminho, graus e especializações. Os benefícios de maestria ficam nesta área, separados da ficha individual; a arma aponta para sua família e pode indicar uma manobra que exige maestria. Técnicas marcadas dessa forma só ficam disponíveis após atingir o grau exigido para aquela arma, a definir no caminho de maestria; não presumir que o primeiro grau desbloqueia todas.
 
 - [[Maestria — Armas de fogo rúnicas]]
 - [[Maestria — Arcos]]
@@ -23,9 +23,13 @@ Cada família tem uma nota própria para registrar seu caminho, graus e especial
 - [[Maestria — Bestas]]
 - [[Maestria — Manoplas]]
 - [[Maestria — Bastões]]
-- [[Maestria — Maças 1]]
+- [[Maestria — Maças]]
 - [[Maestria — Martelos]]
 - [[Maestria — Lanças]]
 - [[Maestria — Chicotes]]
+- [[Maestria — Machados]]
+- [[Maestria — Manguais]]
+- [[Maestria — Fundas]]
+- [[Maestria — Foices]]
 
 [[Atributos]] · [[Progressão do personagem]] · [[Equipamentos]] · [[Movimento]] · [[Ataques]] · [[Defesa]] · [[Progressão e economia de melhorias]]

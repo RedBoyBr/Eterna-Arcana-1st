@@ -4,9 +4,10 @@
 
 ## Equipamentos
 
-- [[Espada longa]]
-- [[Espada grande]]
+- [[Cimitarra]]
 - [[Espada curta]]
+- [[Espada grande]]
+- [[Espada longa]]
 - [[Rapieira]]
 
 ## Caminho de maestria

@@ -25,7 +25,7 @@ Modelo de trabalho: reiniciar os contadores com a recuperação completa no iní
 Cada deslocamento é uma ação: repetir qualquer uma das duas opções acrescenta 1 PM ao custo, inclusive quando realizados continuamente. Não se pode agrupar vários deslocamentos completos em uma única ação. Exemplo com deslocamento base de 4,5 m: dois deslocamentos completos percorrem 9 m por 5 PM (2 + 3). Um completo seguido de um curto percorre 6 m por 4 PM (2 + 2). Uma criatura com deslocamento base diferente usa seu próprio valor. O modelo substitui a hipótese anterior de 1 PM por 3 m.
 
 - Uma Esquiva bem-sucedida permite deslocar até 1,5 m lateralmente sem custo adicional de PM ou reação de oportunidade. Ver [[Defesa#Esquivar]].
-- O alcance corpo a corpo padrão é de 1,5 m, exceto para lanças e chicotes, cujas fichas definem alcances próprios. Distâncias de disparos e arremessos dependem da arma.
+- O alcance corpo a corpo padrão é de 1,5 m; alcance específico indicado na ficha prevalece (por exemplo, lanças, chicotes e Bastão longo). Distâncias de disparos e arremessos dependem da arma.
 - Deslocar-se ou esquivar não interrompe o preparo por si só; ver [[Preparação de ataques]].
 
 ## Ataque de oportunidade

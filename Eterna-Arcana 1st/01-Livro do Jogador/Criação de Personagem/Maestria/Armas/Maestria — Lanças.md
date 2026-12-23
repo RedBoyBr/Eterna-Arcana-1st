@@ -4,8 +4,11 @@
 
 ## Equipamentos
 
-- [[Lança de uma mão]]
 - [[Alabarda]]
+- [[Azagaia]]
+- [[Lança de uma mão]]
+- [[Pique]]
+- [[Tridente]]
 
 ## Caminho de maestria
 
