@@ -4,3 +4,5 @@ Quando a mana é manipulada para produzir um efeito específico, ela passa a ser
 
 [[Círculos Mágicos]]
 [[Magias Nativas]]
+
+[[Conjuração em combate]]

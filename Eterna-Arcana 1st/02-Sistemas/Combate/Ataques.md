@@ -12,9 +12,9 @@ Cada arma define quais métodos permite, o dano (dados e tipo), alcance, custo d
 
 ## Resolução
 
-1. Escolher a arma, o método de ataque e eventuais técnicas compatíveis; verificar alcance, requisitos, preparação e pagar o custo correspondente em PM.
-2. Rolar 3d6 e aplicar os modificadores pertinentes (por exemplo, maestria). Comparar o resultado à [[Defesa#Defesa Absoluta|Defesa Absoluta (DA)]] do alvo. Se não alcançar a DA, o golpe erra e não causa dano.
-3. Quando houver acerto, o alvo pode realizar uma defesa ativa consumindo seus PM restantes, se tiver condições e desejar. Realiza-se a disputa de rolagens. Só é permitida uma defesa ativa por ataque. O momento preciso da declaração ainda deve ser definido.
+1. Declarar arma, método de ataque, alvo e região (se [[Ataques direcionados|direcionado]]), verificando alcance, requisitos, preparação e PM.
+2. Antes de qualquer rolagem de ataque, o alvo declara se utilizará uma defesa ativa (e qual) ou se confiará na proteção passiva. A reação consome PM. Só uma defesa ativa é permitida por ataque.
+3. Conhecendo a defesa declarada, o atacante pode manter o ataque ou mudar para uma contra-defesa compatível (por exemplo, Fintar contra Aparar), mas não pode cancelar o ataque. Pagar os custos aplicáveis. Rolar 3d6 e aplicar modificadores. Se não atingir a DA, o golpe erra; caso contrário, resolver a defesa ativa declarada em disputa. Interpretação de trabalho: a defesa já declarada gasta PM mesmo se o ataque errar a DA; não presumir falha da defesa em um golpe que errou.
 4. Esquivar ou Aparar com sucesso anula o dano. Defender com escudo com sucesso garante a redução fixa pela Resistência do escudo. Se a reação falhar, o alvo sofre [[Guarda Aberta]], que afeta inclusive a DP naquele ataque.
 5. Se o golpe não foi anulado, comparar o resultado final do ataque à DP efetiva (considerando modificadores, inclusive Guarda Aberta); uma margem ofensiva de 5 ou mais configura crítico. Calcular o dano bruto. Um ataque crítico causa **o dobro do dano do ataque** (interpretação de trabalho: dobrar o valor do dano rolado e seus modificadores pertinentes antes das reduções, não rolar dados adicionais). Um Defender bem-sucedido subtrai sua Resistência fixa desse valor, até o mínimo de 0.
 6. Caso reste dano, aplicar a redução percentual da [[Defesa#Defesa passiva|Defesa Passiva (DP)]] quando aplicável, arredondando o dano final para cima. Armaduras médias/pesadas com proteção alta podem anular o dano quando a margem defensiva for de 5 ou mais, desde que o golpe tenha atingido a DA.
@@ -27,7 +27,7 @@ Certos ataques podem ser preparados num turno e executados no seguinte, conforme
 
 As [[Manobras de combate|manobras e habilidades]] vinculadas a métodos de ataque específicos usam o custo daquele ataque. Por exemplo: Fintar requer Ataque Rápido e custa o mesmo que ele. Mirar acrescenta 1 PM ao custo de um tiro para conceder +1 de acerto àquele tiro; os detalhes de duração e aplicação em caso de preparo permanecem em estudo. A descrição da arma determina quais manobras são compatíveis.
 
-É possível atacar como reação à saída de um inimigo do alcance da arma, se houver PM, exceto no deslocamento concedido pela Esquiva. Ver [[Movimento#Deslocamento e alcance]].
+É possível atacar como reação à saída de um inimigo do alcance da arma, se houver PM, exceto no deslocamento concedido pela Esquiva. Apenas Normal e Rápido são permitidos, com custo base convencional e contador de repetição separado dos ataques comuns. Ver [[Movimento#Ataque de oportunidade]].
 
 Ataques têm [[Tipos e origens de dano|tipo e origem de dano]].
 

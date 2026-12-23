@@ -22,21 +22,21 @@ Uma lança curta e uma lança pesada seguem o mesmo caminho de maestria de Lanç
 
 ## Catálogo inicial
 
-Lista escolhida pelo autor; danos, custos de PM, propriedades, requisitos, alcance específico e manobras de cada arma serão definidos posteriormente. A divisão por famílias abaixo é uma organização de trabalho, não uma ficha numérica.
+Lista escolhida pelo autor. Cada arma tem uma ficha individual editável, organizada em pastas por família. Danos, custos de PM, propriedades, requisitos, alcance específico e manobras serão preenchidos pelo autor; campos com — estão em aberto. A divisão por famílias abaixo é uma organização de trabalho, não uma ficha numérica.
 
 | Família | Armas |
 | --- | --- |
-| Maças | Maça de uma mão; Maça de duas mãos |
-| Espadas | Espada curta; Espada longa; Espada grande; Rapieira |
-| Lanças | Lança de uma mão; Alabarda |
-| Martelos | Martelo de guerra; Martelos de batalha |
-| Manoplas | Manopla |
-| Arcos | Arco longo; Arco curto |
-| Adagas | Adaga |
-| Bestas | Besta leve; Besta pesada |
-| Armas de fogo rúnicas | Pistola; Rifle (armas de fantasia que não usam pólvora) |
-| Chicotes | Chicote |
-| Bastões | Bastão pequeno; Bastão longo; Bordão |
+| Maças | [[Maça de uma mão]]; [[Maça de duas mãos]] |
+| Espadas | [[Espada curta]]; [[Espada longa]]; [[Espada grande]]; [[Rapieira]] |
+| Lanças | [[Lança de uma mão]]; [[Alabarda]] |
+| Martelos | [[Martelo de guerra]]; [[Martelos de batalha]] |
+| Manoplas | [[Manopla]] |
+| Arcos | [[Arco longo]]; [[Arco curto]] |
+| Adagas | [[Adaga]] |
+| Bestas | [[Besta leve]]; [[Besta pesada]] |
+| Armas de fogo rúnicas | [[Pistola]]; [[Rifle]] (armas de fantasia que não usam pólvora) |
+| Chicotes | [[Chicote]] |
+| Bastões | [[Bastão pequeno]]; [[Bastão longo]]; [[Bordão]] |
 
 Total: 22 armas em 11 famílias. A inclusão da Alabarda em Lanças e da Rapieira em Espadas é uma classificação de trabalho; especializações podem distingui-las futuramente. Não atribuir automaticamente propriedades ou métodos apenas a partir da família.
 
@@ -45,7 +45,7 @@ Total: 22 armas em 11 famílias. A inclusão da Alabarda em Lanças e da Rapieir
 - Nome e família.
 - [[Propriedades das armas|Propriedades]], requisitos mínimos/ideais, empunhadura e alcance.
 - Métodos de ataque permitidos (Normal, Rápido, Pesado), custo em PM, dados de dano, tipo e origem do dano de cada um.
-- Preparação e execução: se houver, custos em PM de cada etapa e regras para manter o ataque preparado.
+- Preparação e execução: se houver, custos em PM de cada etapa e regras para manter o ataque preparado. A ficha possui campos de custo total, preparo e execução por método. Modelo de trabalho: o preparo compõe o custo total, não é um custo adicional (execução = custo total − preparo).
 - [[Manobras de combate|Manobras]] compatíveis e métodos exigidos.
 - Consequências particulares (ex.: reerguer a arma após um ataque pesado, abrir a guarda etc.).
 

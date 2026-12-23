@@ -1,15 +1,14 @@
 # Iniciativa
 
-A iniciativa determina a sequência dos turnos durante o combate. No início, cada participante realiza um teste de iniciativa; os turnos ocorrem em ordem decrescente dos resultados, repetindo a mesma ordem nas rodadas posteriores, salvo regras específicas.
-
-A estrutura segue a ideia de D&D, mas a fórmula de trabalho utiliza **3d6 + bônus de Destreza** para preservar a rolagem padrão de Eterna-Arcana. O dado e o modificador exatos precisam de confirmação do autor (a alternativa literal de D&D seria d20 + bônus de Destreza).
+A iniciativa determina a ordem dos turnos durante o combate. No início, cada participante realiza **2d6 + Destreza**; os turnos ocorrem em ordem decrescente dos resultados, repetindo a mesma ordem nas rodadas posteriores, salvo regras específicas. A notação segue a escolha do autor; confirmar se "Destreza" indica o valor integral do atributo ou o bônus natural. A iniciativa constitui uma exceção à rolagem padrão de 3d6.
 
 ## Ajuste voluntário
 
-Cada jogador pode reduzir sua própria iniciativa em **2 pontos** se desejar, a fim de coordenar estratégias com os demais jogadores. Não pode aumentar a iniciativa usando essa regra. A interpretação de trabalho é que a redução seja opcional, aplicada uma única vez após as rolagens iniciais e antes de fixar a ordem do combate; ela não concede um turno adicional e não permite agir mais cedo do que a iniciativa rolada.
+Cada jogador pode reduzir sua própria iniciativa em 2 pontos para coordenar estratégias com os demais jogadores. Não pode aumentá-la. Interpretação de trabalho: redução única após as rolagens iniciais e antes de fixar a ordem; não permite um turno adicional nem antecipar a própria iniciativa. A intenção é coordenar aliados, não ganhar vantagem contra inimigos. Ainda precisa ser confirmado se o ajuste pode atravessar a posição de um inimigo.
 
-Exemplo: dois aliados com iniciativas 13 e 12 podem inverter a ordem entre si se o primeiro decidir reduzi-la para 11.
+## Empates
 
-A intenção é permitir estratégias de ordem entre os personagens, não melhorar a iniciativa contra inimigos. A definir: desempates, se a redução pode atravessar a posição de um inimigo ou deve ficar limitada à reorganização entre aliados, e como lidar com mudanças durante o combate.
+- Entre jogadores: os próprios jogadores decidem a ordem.
+- Quando houver inimigo no empate: os participantes empatados rolam outros 2d6 e quem obtiver o maior resultado age primeiro. Se o desempate continuar igual, repetir a rolagem entre os que permanecerem empatados (interpretação de trabalho). Esse desempate não soma Destreza nem altera os resultados iniciais da iniciativa.
 
 [[Combate]] · [[Destreza]] · [[Testes e dificuldades]] · [[Movimento]]

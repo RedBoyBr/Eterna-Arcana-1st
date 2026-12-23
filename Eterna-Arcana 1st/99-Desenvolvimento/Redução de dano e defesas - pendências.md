@@ -33,25 +33,32 @@ A recuperação automática da guarda no início do turno foi sugerida anteriorm
 - [x] Diferenciar escudos por redução fixa de Resistência.
 - [x] Estabelecer referências de custos defensivos e recursos de Vida/Mana por classe.
 - [x] Guarda fecha automaticamente na próxima ação, sem pagar uma ação separada de Fechar a Guarda; penalidades aplicáveis e reaplicação na resolução (detalhes de timing e não acúmulo em teste).
-- [ ] Definir declaração da defesa ativa (antes da rolagem, depois de conhecer o resultado do ataque e antes do dano, ou depois do dano); resolver empates em disputas.
+- [x] Declaração da defesa ativa após anunciar ataque e antes da rolagem; atacante pode mudar para contra-defesa, sem cancelar ataque. Empate em teste disputado: nova verificação com 3d6.
+- [ ] Confirmar gasto de PM/efeitos da defesa declarada se o ataque erra a DA; modificadores do desempate e efeitos dos naturais.
 - [x] Definir DA como requisito de acerto, distinta de DP e Defesa Ativa; dobrar dano crítico.
 - [x] DA de referência 5–6, modificável por armaduras, e DP efetiva +5 como crítico ofensivo.
 - [ ] Ajustar DA/DP, definir modificadores concretos e demais efeitos dos graus críticos e naturais em disputas e anulação passiva.
 - [x] Definir famílias, métodos de ataque, propriedades, manobras básicas e preparação por arma.
-- [ ] Criar fichas concretas de armas, com dados de dano, custos em PM, alcance, requisitos, manobras e especializações. Ver [[Armas e ataques - balanceamento]].
+- [x] Criar 22 fichas individuais de armas, incluindo campo de preparo e execução para cada método.
+- [ ] Preencher as fichas com dados de dano, custos em PM, alcance, requisitos, manobras e especializações. Ver [[Armas e ataques - balanceamento]].
 - [ ] Completar fichas de armaduras, escudos e peças modulares; propriedades por tipo/origem de dano, requisitos, pesos, custos, resistência e durabilidade.
 - [ ] Definir quais ataques cada defesa consegue evitar, testar custos e efeitos da Guarda Aberta e a resistência dos escudos.
 - [x] Registrar iniciativa em ordem decrescente, com redução voluntária em 2 para organizar aliados. Ver [[Iniciativa]].
-- [ ] Consolidar PM padrão, PM antes do primeiro turno, reinício dos contadores de repetição, identidade da mesma ação, fórmula de iniciativa e desempates.
+- [x] PM base 15, todos começam com máximo efetivo após penalidades e recuperam tudo no início do turno. Iniciativa 2d6 + Destreza; empate entre jogadores por acordo, com inimigos por nova rolagem 2d6.
+- [ ] Confirmar valor integral ou bônus de Destreza na iniciativa, identidade da mesma ação para métodos diferentes e reinício dos contadores no início do turno (modelo de trabalho).
 - [x] Esquiva desloca lateralmente até 1,5 m sem ataque de oportunidade; alcance corpo a corpo comum de 1,5 m (exceto lanças/chicotes). Dano integralmente absorvido não interrompe preparo; dano positivo ou outra ação com equipamento interrompe.
-- [x] Deslocamento comum custa 1 PM por 3 m; cada nova ação de deslocamento acrescenta 1 PM cumulativo.
-- [ ] Fechar alcances específicos, frações e agrupamento de deslocamento, saída de alcance e ataque de reação (incluindo deslocamento forçado).
+- [x] Deslocamento curto 1 PM por até 1,5 m, completo 2 PM por até o deslocamento base da criatura (4,5 m na maioria); ambos compartilham o acréscimo por repetição.
+- [x] Ataques de oportunidade só Normal/Rápido, custo convencional e contador independente.
+- [x] Ataques direcionados e referências de resistência das manobras registrados.
+- [ ] Fechar alcances específicos, efeitos de terreno, momento exato do ataque de oportunidade e deslocamentos forçados; fórmulas e dificuldades dos testes de resistência.
+- [x] Aos 0 de Vida, cai e realiza testes contra a morte; ao recuperar consciência, recebe metade dos PM máximos efetivos, arredondando para baixo. Confirmar proposta 3d6 contra 11, três sucessos/falhas, efeitos adicionais.
+- [x] Conjuração: custo de PM por magia, pode atravessar turnos; não pode interromper voluntariamente, pode deslocar e esquivar, teste de resistência ao ser atingido. Ver [[Conjuração em combate]].
 - [ ] Na etapa de classes e suas habilidades, definir valores de [[Vida]], [[Mana]] e Recuperação de mana por classe; multiclasse, recuperação, duração de turnos e recuperação fora de combate.
 - [x] Fixar arredondamento do dano final para cima (0 quando anulado; não arredondar o valor removido). Manter a tabela percentual atual para teste.
 - [ ] Simular combate em diferentes situações: ataques pequenos repetidos, golpes pesados, magia, múltiplos inimigos e personagens especializados. Balancear defesa, dano, PM, Vida e Mana em conjunto.
 
 ## Próximo foco recomendado
 
-Construir um conjunto de fichas de armas e testar a frequência dos críticos (referência DP efetiva +5), o arredondamento para cima e os percentuais adotados. Antes de fixar os valores de dano e Vida, fechar as regras de declaração de defesas, empate, ataques direcionados, testes de resistência e reação ao sair do alcance. Vida e Mana serão definidas na etapa das classes. Depois, criar protótipos de personagens e testar o combate antes de fechar a progressão das maestrias e classes.
+Construir um conjunto de fichas de armas e testar a frequência dos críticos (referência DP efetiva +5), o arredondamento para cima e os percentuais adotados. Antes dos testes, fechar dificuldades de resistência, modificadores do desempate, efeitos de deslocamento forçado, e a economia de repetição por método de ataque. Desenvolver as maestrias antes das habilidades das classes marciais. Vida e Mana serão definidas na etapa das classes. Depois, criar protótipos de personagens e testar o combate antes de fechar a progressão das maestrias e classes.
 
 [[Desenvolvimento]] · [[Requisitos de equipamentos e Pontos de Movimento]] · [[Combate]] · [[Armaduras]] · [[Escudos]] · [[Vida]] · [[Mana]]
