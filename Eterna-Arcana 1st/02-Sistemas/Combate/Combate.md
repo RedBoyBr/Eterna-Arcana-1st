@@ -17,3 +17,6 @@
 [[Manobras de combate]]
 [[Armas]]
 [[Armas e ataques - balanceamento]]
+
+[[Ataques direcionados]]
+[[Conjuração em combate]]

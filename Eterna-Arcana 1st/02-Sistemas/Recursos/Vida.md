@@ -10,6 +10,12 @@ A Vida representa a quantidade de dano que uma criatura consegue suportar. A Vid
 
 O dado diário é a recuperação natural mínima na ausência de descanso; o ritmo de recuperação em descanso será tratado separadamente. Não foi estabelecido que a recuperação sem descanso se soma ao benefício de um descanso no mesmo dia.
 
-> A definir: valores iniciais e progressão por classe, relação com Constituição, dado de recuperação diária, descanso e condições de recuperação, consequências ao atingir 0 de Vida (inconsciência, morte, estabilização e eventuais ferimentos).
+## Inconsciência e testes contra a morte
+
+Quando chega a 0 de Vida, o personagem cai e fica inconsciente, passando a realizar testes contra a morte no modelo inspirado em D&D. Ao recuperar a consciência, seus PM disponíveis passam a ser metade do total máximo efetivo (após penalidades), arredondada para baixo: com máximo de 15 PM, recebe 7 PM; com máximo de 12, recebe 6 PM.
+
+Proposta de adaptação para teste (não confirmada como regra final): rolar 3d6 contra dificuldade 11 em cada teste; três sucessos estabilizam e três falhas resultam em morte. Sem modificadores, a dificuldade 11 tem 50% de sucesso. A definir: frequência, recuperação do estado inconsciente, efeito de extremos naturais, dano recebido enquanto inconsciente, bônus de Constituição, estabilização e momento da recuperação total dos PM após acordar.
+
+> A definir: valores iniciais e progressão por classe, relação com Constituição, dado de recuperação diária, descanso e condições de recuperação, eventuais ferimentos.
 
 [[Classes]] · [[Constituição]] · [[Mana]] · [[Defesa]] · [[Combate]]

@@ -10,7 +10,7 @@ A resolução defensiva distingue três conceitos:
 
 ## Defesa Absoluta
 
-O ataque precisa igualar ou superar a DA para atingir o alvo. Se não alcançar esse valor, erra; não se calcula dano de armadura nem se exige defesa ativa contra um golpe que não atingiria o alvo.
+O ataque precisa igualar ou superar a DA para atingir o alvo. Se não alcançar esse valor, erra; não se calcula dano de armadura. Uma defesa ativa pode já ter sido declarada antes de se conhecer esse resultado; um ataque que erra a DA não causa dano.
 
 A DA é distinta da DP: a DA é somente o limiar mínimo de acerto; a DP é a principal referência da defesa, da redução de dano e dos graus ofensivos. Uma armadura pode também aumentar a DA, conforme suas características. A expressão anterior “Classe de Acerto (CA)” é substituída por **Defesa Absoluta (DA)**.
 
@@ -22,12 +22,12 @@ Ver [[Ataques]] para a ordem de resolução.
 
 Esquivar, defender e aparar são ações que podem ser realizadas fora do próprio turno, mediante o gasto de PM disponíveis. O defensor realiza um teste disputado com o atacante. A defesa ativa não substitui a DA nem é somada à DP.
 
-- Só é permitido realizar **uma tentativa de defesa ativa por ataque**.
+- Só é permitido realizar **uma tentativa de defesa ativa por ataque**. A escolha da defesa (ou de não reagir) acontece assim que o ataque é declarado, antes da rolagem. Depois de conhecer a defesa, o atacante pode mudar para uma contra-defesa compatível, mas não cancelar seu ataque. Modelo de trabalho: os PM da reação já comprometida são gastos mesmo se o ataque errar a DA.
 - Esquivar e aparar com sucesso anulam o dano ao personagem. Defender com sucesso reduz o dano em um valor fixo determinado pelo escudo, podendo anulá-lo.
 - Uma defesa ativa malsucedida causa [[Guarda Aberta]], inclusive para o ataque que causou a falha. A proteção passiva continua atuando, com a penalidade da condição.
 - Repetir a mesma defesa eleva seu custo cumulativamente em 1 PM.
 - Custos de referência para os primeiros testes: Defender 2 PM, Aparar 2 PM, Esquivar 3 PM. Os intervalos sugeridos são 2–3 PM para Defender/Aparar e 3–4 PM para Esquivar; equipamentos, atributos e maestrias podem influenciar os custos finais.
-- Empates em testes disputados, momento de declarar reações e ataques que cada defesa é capaz de evitar ainda precisam ser definidos.
+- Empates nos testes disputados exigem nova verificação com 3d6 (ver [[Testes disputados]]). Ainda é necessário decidir quais ataques cada defesa consegue evitar e os efeitos de uma defesa declarada quando o golpe não alcança a DA.
 
 ### Esquivar
 

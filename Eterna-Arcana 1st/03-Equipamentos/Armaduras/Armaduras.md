@@ -17,7 +17,7 @@ O personagem utiliza uma armadura principal (ou vestimenta) responsável pela ma
 
 Peças complementares permitem propriedades condicionais e especializadas sem exigir o cálculo defensivo de cada região do corpo em toda jogada. Não precisam aumentar a defesa passiva geral, embora suas propriedades possam influenciar situações específicas.
 
-Peças complementares podem afetar [[Manobras de combate]], especialmente Desarmar. Exemplos de propriedades possíveis, ainda não regras universais: capacete protege contra atordoamento ou determinados críticos; manoplas reforçadas dificultam desarmamento; grevas protegem contra determinadas tentativas de derrubar; botas especiais resistem a empurrões; manto concede proteção ambiental ou mágica.
+Peças complementares podem afetar [[Ataques direcionados]] e [[Manobras de combate]], especialmente Desarmar. Podem oferecer proteção específica a uma região ou bônus no teste de resistência, conforme a ficha, sem precisar calcular a DP de cada região em todo golpe. Braçadeiras são um exemplo de proteção localizada nos braços. Exemplos de propriedades possíveis, ainda não regras universais: capacete protege contra atordoamento ou determinados críticos; manoplas reforçadas dificultam desarmamento; grevas protegem contra determinadas tentativas de derrubar; botas especiais resistem a empurrões; manto concede proteção ambiental ou mágica.
 
 ## Características de cada armadura
 

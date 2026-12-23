@@ -44,3 +44,5 @@ A reserva máxima e a velocidade de recuperação são características distinta
 [[Habilidades]]
 [[Vida]]
 [[Classes]]
+
+[[Conjuração em combate]]

@@ -20,7 +20,7 @@ Exemplos: Força para manejar uma arma pesada ou sustentar uma armadura; Destrez
 
 O peso de uma armadura reduz os PM disponíveis independentemente da Força da criatura. Uma criatura com Força insuficiente pode sofrer uma redução adicional. Armas e escudos também podem afetar a economia de PM conforme suas características.
 
-Exemplo ilustrativo, com uma base provisória de 15 PM:
+Exemplo ilustrativo, com uma base inicial de 15 PM (para teste):
 
 | Armadura | Força mínima | Força ideal | Redução inerente de PM |
 | --- | ---: | ---: | ---: |
@@ -31,7 +31,7 @@ Exemplo ilustrativo, com uma base provisória de 15 PM:
 
 Para fins de teste, pode-se considerar uma perda adicional de 1 PM quando a Força alcança o mínimo, mas não o ideal. Assim, uma criatura com Força 11 e armadura média teria 11 PM (15 − 3 − 1); com Força 12, teria 12 PM (15 − 3). Armaduras mais pesadas não perdem sua penalidade inerente ao atingir o requisito ideal.
 
-A quantidade padrão de PM, os limiares e as penalidades específicas permanecem sujeitos a balanceamento. A consequência exata de estar abaixo do requisito mínimo também deve ser definida.
+A base inicial de 15 PM foi definida para os primeiros testes; os limiares e as penalidades específicas permanecem sujeitos a balanceamento. A consequência exata de estar abaixo do requisito mínimo também deve ser definida.
 
 ## Maestrias
 
