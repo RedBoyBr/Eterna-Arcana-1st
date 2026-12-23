@@ -29,6 +29,9 @@ Em Eterna-Arcana, são utilizados seis tipos de dados: d4, d6, d8, d10, d12 e d2
 - Igualar ou superar a dificuldade é sucesso. Superá-la por 5 ou mais é sucesso crítico; ficar 5 ou mais abaixo é falha crítica.
 - Resultado natural 18 melhora o grau em uma categoria; resultado natural 3 piora em uma categoria. Os demais resultados seguem a margem.
 - O Mestre pode conceder sucesso parcial com uma complicação, conforme a situação, sem margem obrigatória.
-- Quando há oposição ativa, ambas as criaturas realizam testes. No combate, uma criatura pode optar por não gastar PM em uma defesa ativa, restando sua proteção passiva.
+- Quando há oposição ativa, ambas as criaturas realizam testes. No combate, o ataque precisa atingir a Defesa Absoluta (DA). Uma criatura pode gastar PM em uma defesa ativa ou depender apenas da Defesa Passiva (DP), que reduz o dano caso aplicável.
 
-[[Testes e dificuldades]] · [[Graus de sucesso]] · [[Testes disputados]] · [[Combate]]
+- Um ataque que acerte e supere a DP efetiva em 5 ou mais é crítico e causa o dobro do dano do ataque, se não for anulado. Esquivar ou Aparar com sucesso anula o dano; Defender com escudo reduz o dano em sua Resistência fixa. A DP pode reduzir percentualmente o dano restante, sempre arredondando o dano final para cima. Uma esquiva bem-sucedida permite deslocar-se lateralmente até 1,5 m sem custo adicional nem ataques de oportunidade. Quando o dano é integralmente absorvido, o ataque preparado não é perdido por esse golpe.
+- Em combate, a iniciativa determina a ordem dos turnos; um jogador pode optar por reduzir sua iniciativa em 2. Deslocar-se custa 1 PM por 3 metros, com custo crescente para novas ações de deslocamento. A guarda normalmente está alta; a próxima ação de uma criatura com Guarda Aberta restabelece sua guarda, após as penalidades pertinentes.
+
+[[Testes e dificuldades]] · [[Graus de sucesso]] · [[Testes disputados]] · [[Combate]] · [[Ataques]] · [[Defesa]] · [[Armas]] · [[Iniciativa]] · [[Movimento]] · [[Guarda Aberta]]

@@ -32,5 +32,15 @@ Criaturas com domínio da mana podem reduzir parcialmente sua emissão natural, 
 
 Além desse processo natural, existem outros métodos de obtenção de mana, como técnicas que forçam sua absorção e o uso de poções de mana.
 
+### Mana como recurso de personagem
+
+Os valores e a progressão da **Mana máxima** e da **Recuperação de mana** serão definidos ao desenvolver cada classe e suas habilidades, conforme sua descrição. Mana máxima é a capacidade de armazenamento. Recuperação de mana é o valor de pontos recuperados naturalmente no início de cada turno, até a mana máxima, observadas as condições especiais da criatura e do ambiente.
+
+A reserva máxima e a velocidade de recuperação são características distintas: uma classe pode ter grande reserva e recuperar lentamente, enquanto outra pode ter uma reserva menor e recuperar mais rapidamente.
+
+> Em desenvolvimento: estabelecer valores por classe e nível, interação com multiclasse, recuperação fora de combate (intervalo de tempo e ritmo), e detalhes da recuperação em situações de supressão, falta de mana ambiental ou mana negativa. A regra de risco de morte por extração/absorção descontrolada permanece em vigor.
+
 [[Elemental]]
 [[Habilidades]]
+[[Vida]]
+[[Classes]]

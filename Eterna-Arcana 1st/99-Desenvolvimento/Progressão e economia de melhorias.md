@@ -42,7 +42,7 @@ Importante: na dificuldade 12, 3d6 puro tem 37,5% de sucesso nominal; com +1, 50
 
 ## Maestrias
 
-Direção: especialização técnica principalmente qualitativa, com efeitos de acerto pequenos, requisitos, desbloqueio ou eficiência de uso, redução de PM ou de consequências específicas. Grupos realmente semelhantes e delimitados.
+Direção: especialização técnica, com aumento de dano como alternativa a elevar bônus de acerto, além de requisitos, desbloqueio ou eficiência de uso, redução de PM ou de consequências específicas. Preservar bônus de acerto pequenos/condicionais. A combinação de vários ataques e técnicas pode aproximar o potencial do especialista do de magias poderosas; balancear aumentos de dano, PM e habilidades temporárias movidas a mana, sem exigir que um único ataque rivalize com uma magia de nível alto. Famílias de armas delimitadas com caminho compartilhado, especializações possíveis por equipamento/propriedade; outros grupos de maestria ainda a definir. Ver [[Armas]].
 
 Exemplo de graus em estudo: sem maestria, familiaridade, treinamento, especialização, maestria avançada. Os nomes, quantidade de graus e benefícios não foram aprovados como tabela final. O objetivo não é criar uma segunda árvore de classe. Cada grupo pode ter progressão própria; grimórios não precisam funcionar como espadas.
 

@@ -28,3 +28,7 @@ Por exemplo, o **Guerreiro Arcano** é uma classe exclusiva derivada da combina�
 A progressão das habilidades e caminhos de classe é separada da [[Progressão do personagem|progressão pessoal]] (atributos, perícias e maestrias). A proposta de marcos para habilidades e ramificações das classes principais continua nos níveis 3, 5, 8, 12, 15 e 18. As habilidades e caminhos de cada classe serão escritos em suas respectivas notas; os marcos das classes exclusivas precisam de adaptação à progressão de até 15 níveis.
 
 A progressão pessoal utiliza o nível total do personagem, evitando concessões duplicadas pela multiclasse. A distribuição e os marcos exatos de pontos de evolução serão definidos no balanceamento.
+
+### Recursos da classe
+
+Na etapa de escrita das classes e suas habilidades, cada classe definirá em sua descrição a **Vida máxima**, a **Mana máxima** e a **Recuperação de mana** (quantidade recuperada no início do próprio turno). Os valores e sua progressão ao longo dos níveis são específicos das classes; ainda é necessário definir como combinar os recursos na multiclasse comum e exclusiva. Ver [[Vida]] e [[Mana]].
