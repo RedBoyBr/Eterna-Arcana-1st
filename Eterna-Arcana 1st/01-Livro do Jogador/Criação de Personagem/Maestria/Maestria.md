@@ -8,9 +8,26 @@ Maestria é a afinidade ou o domínio técnico de uma criatura com um grupo deli
 - Atributos representam aptidão natural; maestrias representam domínio técnico. O ataque soma o bônus natural reduzido do atributo pertinente, mesmo sem maestria, e não o valor bruto. Benefícios de maestria podem oferecer modificadores adicionais expressos, sem contar novamente o mesmo bônus natural. Acuidade permite escolher Força ou Destreza para o acerto e, se uma regra autorizar somar atributo ao dano, para esse dano também; não cria um bônus de dano por si só.
 - O primeiro grau, Iniciante, desbloqueia [[Defesa#Aparar|Aparar]] e [[Fintar]] nas armas compatíveis. Outros graus de desbloqueio serão especificados por família. Aparar continua indisponível contra Ataques Pesados com [[Propriedades das armas#Imparável|Imparável]].
 - Exemplos de possíveis benefícios: aumentar o dano de um método de ataque; reduzir o custo em PM de um ataque pesado; dispensar o PM adicional para reerguer a arma ou evitar uma consequência prevista para o ataque; permitir técnicas específicas.
-- A progressão das maestrias será separada da evolução das perícias, dos atributos e das habilidades de classe. Investir em competências narrativas não deve impedir o personagem de desenvolver suas maestrias.
+- A progressão de maestrias, atributos e perícias utiliza a mesma reserva de Pontos de Evolução (PE). Habilidades e competências concedidas naturalmente por classe, raça e antecedente são independentes dessa reserva, para reduzir o conflito entre combate e interpretação. Ver [[Progressão do personagem]].
 
-> Em desenvolvimento: caminhos e especializações das vinte famílias, graus de domínio, custos, limites, aumentos de dano, eventual bônus de acerto reduzido e a interação com requisitos de equipamento ainda serão definidos. Benefícios qualitativos e condicionais têm prioridade sobre grandes bônus cumulativos.
+> Em desenvolvimento: graus e custos gerais definidos como modelo de teste; benefícios específicos das famílias, aumentos de dano, limites e interação com requisitos ainda serão balanceados. Benefícios qualitativos e condicionais têm prioridade sobre grandes bônus cumulativos.
+
+## Graus de maestria
+
+Existem cinco graus: Iniciante, Intermediário, Avançado, Mestre e Rei. Sem maestria é o estado inicial, não um grau adquirido.
+
+| Grau | Custo para avançar (PE) | Total (PE) | Acerto | Primeiro nível possível pelo custo |
+| --- | ---: | ---: | ---: | ---: |
+| Sem maestria | 0 | 0 | +0 | — |
+| Iniciante | 2 | 2 | +1 | 1 |
+| Intermediário | 5 | 7 | +1 | 4 |
+| Avançado | 7 | 14 | +2 | 8 |
+| Mestre | 9 | 23 | +2 | 12 |
+| Rei | 12 | 35 | +3 | 17 |
+
+Os bônus são o valor total de acerto da maestria em armas (não cumulativos entre graus), somado ao atributo e aos demais modificadores. Outros equipamentos terão benefícios pertinentes à sua função; não se aplica acerto a uma maestria que não faça ataques. Não se aplica esse bônus automaticamente ao dano ou à Defesa Ativa.
+
+Compra-se cada grau em sequência pelo custo integral indicado, utilizando [[Progressão do personagem#Pontos de Evolução (PE)|PE]] de até dois níveis consecutivos. Não há requisito rígido de nível de personagem além da economia normal de pontos: os primeiros níveis possíveis na tabela são consequência do custo, não uma restrição independente. Os benefícios anteriores continuam valendo, salvo quando uma melhoria os substitui. Os bônus e técnicas específicos da arma estão na nota da família, como em [[Maestria — Adagas]].
 
 ## Benefícios gerais e específicos
 
@@ -22,7 +39,7 @@ Dominar uma família não significa receber os mesmos bônus em todos os equipam
 
 Por exemplo, [[Adaga]] e [[Punhal de aparo]] compartilham [[Maestria — Adagas|a maestria de Adagas]]. Um benefício geral pode favorecer ambos, enquanto uma técnica de ataque rápido pode se aplicar somente à Adaga e um aprimoramento de Aparar somente ao Punhal de aparo. Um benefício específico não é automaticamente transferido aos demais equipamentos nem implica obrigatoriamente criar uma nova família ou uma progressão independente por arma.
 
-Os graus exatos, as formas de desbloquear benefícios e a possibilidade de escolher especializações ainda serão definidos. Esses benefícios devem ser registrados na nota de maestria da família; as fichas mostram as características básicas e as manobras compatíveis.
+Os cinco graus gerais, custos e bônus de acerto foram adotados para teste. Os benefícios específicos são desbloqueados simultaneamente para os equipamentos respectivos do mesmo caminho; suas condições e técnicas ainda serão desenvolvidas por família. Esses benefícios devem ser registrados na nota de maestria da família; as fichas mostram as características básicas e as manobras compatíveis.
 
 ## Maestrias de armas
 

@@ -17,3 +17,5 @@ As regras acordadas, ainda em redação bruta, foram distribuídas em suas respe
 
 - [[Peças complementares de armadura]] — catálogo de cabeça, mãos e pés; fichas iniciais e defesa localizada, proteção psíquica dos elmos. Modularidade integral fica para depois dos testes.
 - [[Atributos]] — escala vigente de 0–30, valor neutro 15; requisitos de armas e armaduras recalibrados. Custos de progressão ainda a testar em [[Progressão e economia de melhorias]].
+
+- [[Maestria — Adagas]] — primeiro protótipo completo, tabelas por arma e grau, custos e manobras. [[Progressão do personagem#Pontos de Evolução (PE)|Economia de PE]] e [[Maestria#Graus de maestria|custos dos graus]] registrados.

@@ -21,6 +21,6 @@
 
 ## Descrição
 
-Arma leve voltada a golpes rápidos e à economia de PM. O método Rápido custa 2 PM no modelo de teste; eventual redução para 1 PM depende de benefício específico de maestria e de seus requisitos, ainda a definir.
+Arma leve voltada a golpes rápidos e à economia de PM. O método Rápido custa 2 PM sem maestria; as tabelas de dano, preparo, execução e manobras para cada grau estão em [[Maestria — Adagas#Adaga|Maestria da Adaga]].
 
 [[Armas]] · [[Propriedades das armas]] · [[Ataques]] · [[Preparação de ataques]] · [[Manobras de combate]] · [[Tipos e origens de dano]]

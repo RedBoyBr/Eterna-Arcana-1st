@@ -8,8 +8,8 @@ Registro de continuidade das discussões de design até as decisões mais recent
 | --- | --- | --- |
 | Dados | 3d6 mantido pela acessibilidade; vantagem/desvantagem 5d6, mantendo os três extremos pertinentes. D20 raro, principalmente dano e sorteios. | [[Testes e dificuldades]] |
 | Atributos | 0–30, referência neutra 15, a cada 3 pontos completos acima/abaixo +1/−1 (intervalo −5 a +5). Bônus natural em ataques e resistências mesmo sem maestria; valor integral nos requisitos; sem bônus automático ao dano. Progressão até 30 deve ser difícil. | [[Atributos]] |
-| Progressão | Habilidades de classe separadas da progressão pessoal; desenvolvimento individual de perícias e maestrias e oportunidades independentes para não opor RP e combate. Direção provisória; custos em aberto. | [[Progressão do personagem]] |
-| Maestria | Domínio técnico: vinte famílias de armas com caminho compartilhado; benefícios gerais, condicionais ou específicos por propriedade/arma; a mesma família não implica mesmos bônus em todas as armas. Sem bônus técnico quando não se possui maestria. Direção: elevar dano e eficiência em vez de acumular bônus de acerto. | [[Maestria]] · [[Armas]] |
+| Progressão | Uma reserva comum de PE para atributos, perícias e maestrias; 2 PE por nível inicialmente, +1 a cada marco 4/8/12/16/20, 85 concedidos no total. Validade no nível de recebimento e no seguinte; pagar melhorias integralmente, consumir PE mais antigos primeiro. Benefícios de classe, raça e antecedentes independentes; equilíbrio narrativo a testar. | [[Progressão do personagem]] |
+| Maestria | Domínio técnico: vinte famílias de armas com caminho compartilhado; benefícios gerais, condicionais ou específicos por propriedade/arma; a mesma família não implica mesmos bônus em todas as armas. Sem bônus técnico quando não se possui maestria. Cinco graus Iniciante, Intermediário, Avançado, Mestre, Rei; custos 2/5/7/9/12 PE (35 no total), acerto +1/+1/+2/+2/+3 total nas armas. Dano, técnicas e eficiência por família; o custo e a expiração limitam o acesso precoce. | [[Maestria]] · [[Armas]] |
 | Escala de dificuldade | 3–6 muito fácil; 7–10 fácil; 11–13 normal; 14–16 difícil; 17–18 muito difícil (escala de trabalho revisada). | [[Testes e dificuldades]] |
 | Graus | Margem de ±5 para críticos; 18/3 natural melhora/piora um grau; sucessos parciais a critério do Mestre. | [[Graus de sucesso]] |
 | Disputa | Rolagem contra rolagem; empate exige nova verificação de 3d6. Atingida a DA, sem defesa ativa aplica-se a DP. | [[Testes disputados]] |
@@ -54,3 +54,7 @@ Revisar as fichas de armas preenchidas/propostas, confirmar dúvidas remanescent
 
 - [[Propriedades das armas#Imparável|Imparável]]: no Ataque Pesado de arma com essa propriedade, Aparar é indisponível e Defender bem-sucedido reduz um ponto a menos de dano (Resistência efetiva mínima zero); Esquivar e DP não mudam. Aplicação inicial em quatro armas de impacto, sujeita a testes.
 - [[Fintar]] e Aparar são desbloqueados no grau Iniciante em armas compatíveis; a maestria de Adagas terá crescimento de dano por grau, com Punhal de aparo menos ofensivo que a Adaga. Dados e benefícios específicos ainda em desenvolvimento.
+
+## Primeiro protótipo completo de maestria
+
+[[Maestria — Adagas]] registra as tabelas de ataques por grau da Adaga e do Punhal de aparo, com dados, tipo, custo total, preparo, execução, manobras, custos e benefícios. Dados aprovados provisoriamente; não aumentar automaticamente dano em um grau cuja tabela não indica mudança. As demais famílias serão desenvolvidas posteriormente.

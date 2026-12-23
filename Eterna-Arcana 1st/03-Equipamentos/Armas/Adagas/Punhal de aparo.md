@@ -19,10 +19,10 @@
 ## Manobras compatíveis
 
 - [[Fintar]] — requer maestria Iniciante.
-- [[Desarmar]] — requer maestria (grau a definir).
+- [[Desarmar]] — requer maestria Intermediário.
 
 ## Descrição
 
-Punhal voltado à defesa e à técnica. Eventual benefício específico de aparo fica para a maestria; não concede bônus automático.
+Punhal voltado à defesa e à técnica. Os benefícios específicos de aparo e os valores por grau estão em [[Maestria — Adagas#Punhal de aparo|Maestria do Punhal de aparo]].
 
 [[Armas]] · [[Propriedades das armas]] · [[Ataques]] · [[Preparação de ataques]] · [[Manobras de combate]] · [[Tipos e origens de dano]]
