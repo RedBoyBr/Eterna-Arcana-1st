@@ -31,6 +31,6 @@ Em Eterna-Arcana, são utilizados seis tipos de dados: d4, d6, d8, d10, d12 e d2
 - O Mestre pode conceder sucesso parcial com uma complicação, conforme a situação, sem margem obrigatória.
 - Quando há oposição ativa, ambas as criaturas realizam testes. No combate, o ataque precisa atingir a Defesa Absoluta (DA). Uma criatura pode gastar PM em uma defesa ativa ou depender apenas da Defesa Passiva (DP), que reduz o dano caso aplicável.
 
-- Um ataque crítico causa o dobro do dano do ataque. Esquivar ou Aparar com sucesso anula o dano; Defender com escudo reduz o dano em sua Resistência fixa. A DP pode reduzir percentualmente o dano restante.
+- Um ataque que acerte e supere a DP efetiva em 5 ou mais é crítico e causa o dobro do dano do ataque, se não for anulado. Esquivar ou Aparar com sucesso anula o dano; Defender com escudo reduz o dano em sua Resistência fixa. A DP pode reduzir percentualmente o dano restante, sempre arredondando o dano final para cima. Uma esquiva bem-sucedida permite deslocar-se lateralmente até 1,5 m sem custo adicional.
 
 [[Testes e dificuldades]] · [[Graus de sucesso]] · [[Testes disputados]] · [[Combate]] · [[Ataques]] · [[Defesa]] · [[Armas]]

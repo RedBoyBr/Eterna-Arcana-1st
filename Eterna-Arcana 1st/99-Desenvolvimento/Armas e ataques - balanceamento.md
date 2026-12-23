@@ -1,8 +1,10 @@
 # Armas e ataques — balanceamento
 
-Registro de trabalho. Os onze caminhos de família, métodos Normal/Rápido/Pesado, propriedades independentes, seis manobras, preparação conforme arma, Defesa Absoluta e dobro do dano crítico são a direção atual. Ver [[Armas]], [[Propriedades das armas]], [[Manobras de combate]], [[Preparação de ataques]], [[Ataques]] e [[Defesa]].
+Registro de trabalho. Os onze caminhos de família, métodos Normal/Rápido/Pesado, propriedades independentes, seis manobras, preparação conforme arma, Defesa Absoluta como mínimo de acerto, DP como referência do crítico ofensivo e dobro do dano crítico são a direção atual. Ver [[Armas]], [[Propriedades das armas]], [[Manobras de combate]], [[Preparação de ataques]], [[Ataques]] e [[Defesa]].
 
 ## Protótipos de dano (não definitivos)
+
+Escala de dados de dano semelhante à de D&D como inspiração geral. A maestria poderá elevar diretamente o dano em vez de acumular grandes bônus de acerto; técnicas e ataques combinados devem representar uma ameaça comparável a magias fortes. Aumentos temporários por habilidades/mana ficam para desenvolvimento posterior. Valores iniciais de dano, custos e benefícios ainda precisam ser testados.
 
 | Arma | Ataque rápido | Ataque normal | Ataque pesado |
 | --- | --- | --- | --- |
@@ -26,18 +28,21 @@ As fichas reais precisam especificar a natureza do dano de cada método, o alcan
 
 ## DA e dano crítico: atenção ao balanceamento
 
-A sugestão de DA inicial 5 é experimental. Sem bônus, vantagem ou desvantagem, a chance de um resultado de 3d6 ficar abaixo de 5 é 4/216 (1,85%). Com uma DP 10, apenas um resultado final 5 que alcance DA 5 pode produzir margem defensiva ≥5; aumentar a DA para 6 elimina a possibilidade de anulação dessa armadura por margem, pois os ataques com resultado ≤5 já erraram. A DP 3 das vestimentas comuns também não reduz golpes que atinjam uma DA 5. Conferir essa relação ao balancear o catálogo.
+A DA base de 5–6 é a referência provisória; armaduras podem incrementá-la. Sem bônus, vantagem ou desvantagem, a chance de um resultado de 3d6 ficar abaixo de 5 é 4/216 (1,85%). Com uma DP 10, apenas um resultado final 5 que alcance DA 5 pode produzir margem defensiva ≥5; aumentar a DA para 6 elimina a possibilidade de anulação dessa armadura por margem, pois os ataques com resultado ≤5 já erraram. A DP 3 das vestimentas comuns também não reduz golpes que atinjam uma DA 5. Conferir essa relação ao balancear o catálogo.
 
-O dobro do dano crítico foi decidido, mas não qual referência fixa o grau crítico ofensivo: se for DA +5 com DA 5, um ataque de 3d6 sem bônus já teria margem ≥5 em 135/216 (62,5%) das rolagens. Não transformar essa frequência em regra por omissão; escolher a referência de crítico e sua interação com o resultado da defesa ativa, a DP e os naturais 3/18.
+O crítico ofensivo usa DP efetiva +5, desde que o ataque tenha atingido a DA; a rolagem de defesa ativa não substitui a DP como referência do crítico. O dano do crítico dobra se não for anulado. Em 3d6 sem bônus e antes das alterações de grau por naturais: contra DP 10, 20/216 (9,26%) das rolagens atingem 15 ou mais; contra DP 3, 181/216 (83,80%) atingem 8 ou mais. A DP baixa de vestimentas pode tornar críticos muito frequentes, mesmo que a DA seja 5–6. Testar em combate antes de mudar a escala da DP ou as regras de crítico. Os naturais 3/18 e demais efeitos de graus em disputas continuam a definir.
 
 ## Pendências
 
-- [ ] Definir DA padrão, modificadores de tamanho, cobertura, distância e visibilidade, empate e efeitos de resultados naturais.
-- [ ] Definir a referência que classifica o ataque como crítico, impacto da defesa ativa e aplicação dos naturais. Dano crítico é dobrado.
+- [x] DA base de 5–6 para teste, podendo aumentar com armaduras; DP efetiva é referência do crítico ofensivo (margem ≥5), dano dobrado.
+- [ ] Ajustar DA/DP em teste, definir modificadores por armadura e situações, empate e efeitos de resultados naturais; avaliar a frequência de críticos contra DP baixas.
 - [ ] Definir catálogo concreto, custos/dados de dano, efeitos de propriedades, alcance, requisitos de cada arma.
-- [ ] Definir quando a preparação é interrompida, quando pode ser concluída, sua duração e repetição.
-- [ ] Definir as seis manobras, testes, efeitos, custos, duração, compatibilidade por arma e requisitos de maestria/método.
-- [ ] Definir movimento por PM, esquiva lateral, alcance e a reação de ataque ao sair do alcance (custo, momento, métodos permitidos e exceções).
+- [x] Perde preparação ao ser atingido ou usar equipamento em outra ação; deslocar e esquivar preservam o preparo.
+- [ ] Definir duração, conclusão, repetição, acertos totalmente absorvidos e exceções da preparação por arma.
+- [x] Manobras vinculadas a ataques usam os PM do método; Mirar é independente, 1 PM e +1 no acerto à distância.
+- [ ] Definir testes, efeitos, duração (incluindo Mirar e acúmulo), compatibilidade por arma e requisitos de maestria/método.
+- [x] Alcance corpo a corpo comum de 1,5 m; exceções lanças/chicotes. Esquiva bem-sucedida permite deslocar lateralmente até 1,5 m.
+- [ ] Definir deslocamento comum por PM, alcances individuais de exceções e à distância; reação ao sair do alcance (custo, momento, métodos permitidos e eventual exceção de esquiva).
 - [ ] Testar manobras com peças complementares, escudos e condições.
 - [ ] Testar os valores de Vida, Mana, PM, dano, proteção, frequência de críticos e progressão juntos.
 

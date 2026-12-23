@@ -27,9 +27,9 @@ A condição [[Guarda Aberta]] aumenta o custo das ações que utilizam equipame
 
 ## Deslocamento e alcance
 
-- A Esquiva permite deslocar-se lateralmente sem penalidade adicional por esse movimento. Ver [[Defesa#Esquivar]].
+- Uma Esquiva bem-sucedida permite deslocar-se lateralmente em até 1,5 m sem custo adicional de PM ou penalidade por esse movimento. Isso pode retirar a criatura do alcance corpo a corpo comum de um adversário, conforme o posicionamento. Ver [[Defesa#Esquivar]].
 - Quando uma criatura sai do alcance de ataque de um inimigo, esse inimigo pode utilizar uma reação para atacá-la. A reação utiliza os PM disponíveis; não é um ataque gratuito.
-- A distância de alcance depende da arma e do método de ataque, conforme sua ficha. A posição de cada criatura importa para a possibilidade de atacar e reagir.
-- A preparação de certos ataques pode ser conservada entre turnos, sem acumular PM; ver [[Preparação de ataques]].
+- O alcance corpo a corpo padrão é de 1,5 m, exceto para lanças e chicotes, cujas fichas estabelecem alcances próprios. Distâncias de disparos e arremessos também dependem da arma e do método. A posição de cada criatura importa para a possibilidade de atacar e reagir.
+- A preparação de certos ataques pode ser conservada entre turnos, inclusive ao se deslocar ou esquivar, desde que a criatura não seja atingida nem use equipamento para outra ação; ver [[Preparação de ataques]].
 
-> A definir: distância por PM, corrida, terreno e alcance; quando a reação ao sair do alcance é resolvida; método permitido, custo, limites, condições, e se o deslocamento lateral da Esquiva é uma exceção à reação. A interação entre esquivar, ataque de reação e preparação não foi decidida.
+> A definir: distância de deslocamento comum por PM, corrida e terreno; alcances específicos de lanças, chicotes, disparos e arremessos; quando a reação ao sair do alcance é resolvida; método permitido, custo, limites, condições, e se o deslocamento lateral da Esquiva é uma exceção à reação. Deslocar-se e esquivar preservam a preparação, se a criatura não for atingida; aparar, defender com escudo e outras ações com equipamento a interrompem.

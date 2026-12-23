@@ -10,13 +10,13 @@ O golpe precisa atingir a DA. Em um Defender bem-sucedido, aplica-se a redução
 
 **Dano restante = máximo entre 0 e (dano bruto − Resistência do escudo).**
 
-Exemplo: um escudo de Resistência 5 bloqueando um ataque de 10 de dano deixa 5 de dano restante; se o dano for 5 ou inferior, ele é anulado. O dano restante ainda pode sofrer redução percentual pela DP da armadura, caso o resultado do ataque não supere a DP e a proteção seja aplicável. Se o ataque superar a DP, a redução fixa do escudo bem-sucedido continua valendo. Caso a Resistência anule o dano, não há dano restante para a DP reduzir. A resistência fixa diferencia escudos da redução percentual das armaduras.
+Exemplo: um escudo de Resistência 5 bloqueando um ataque de 10 de dano deixa 5 de dano restante; se o dano for 5 ou inferior, ele é anulado. O dano restante ainda pode sofrer redução percentual pela DP da armadura (arredondando o dano final para cima), caso o resultado do ataque não supere a DP e a proteção seja aplicável. Se o ataque superar a DP, a redução fixa do escudo bem-sucedido continua valendo. Caso a Resistência anule o dano, não há dano restante para a DP reduzir. A resistência fixa diferencia escudos da redução percentual das armaduras.
 
 O custo base inicial de Defender é 2 PM (intervalo de 2–3 PM em estudo), favorecendo bloquear sucessivos ataques de menor dano. Aplicam-se o custo crescente de repetições e os efeitos da Guarda Aberta. Em uma falha, não se aplica a Resistência do escudo e o defensor sofre [[Guarda Aberta]] (−2 na DP naquele ataque). Só uma defesa ativa pode ser realizada contra cada ataque. A Resistência não é uma reserva de pontos de durabilidade.
 
 ## Durabilidade
 
-Durabilidade pode ser uma propriedade separada da Resistência. O modelo de redução fixa não exige registrar desgaste a cada bloqueio. Ainda não foi definido se todos os escudos terão durabilidade, quando sofrem desgaste e como são reparados; foi sugerido limitar o desgaste a impactos fortes ou críticos.
+Durabilidade pode ser uma propriedade separada da Resistência. O modelo de redução fixa não exige registrar desgaste a cada bloqueio. A existência de uma regra formal de durabilidade ainda não foi decidida. A preferência do autor é não exigir contagem de desgaste dos jogadores e deixar decisões de avaria, deterioração ou quebra a critério do Mestre. Resistência é um valor fixo de redução, não uma reserva que diminui a cada uso. Se houver durabilidade detalhada, será necessário definir quando o equipamento se desgasta e como é reparado; não se aplica desgaste acumulativo automático no modelo de teste.
 
 Escudos também podem influenciar os PM disponíveis, os custos de ações e possuir requisitos, propriedades e maestrias específicas.
 

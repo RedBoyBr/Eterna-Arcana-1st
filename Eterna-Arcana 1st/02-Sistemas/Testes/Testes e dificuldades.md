@@ -24,6 +24,6 @@ Os valores de referência são sugestões para quando não houver motivo para es
 
 Tarefas triviais podem dispensar rolagem a critério do Mestre. Dificuldades acima de 18 foram discutidas como possibilidade para ações extraordinárias que exigem modificadores ou condições especiais; a categoria 19+ ainda não é uma regra consolidada.
 
-Em oposição ativa, o valor de referência é o resultado da outra criatura, conforme [[Testes disputados]]. No combate, a Defesa Absoluta (DA) determina se um golpe acerta, a Defesa Ativa é uma disputa de rolagens e a Defesa Passiva (DP) determina a redução percentual do dano. Ver [[Defesa]] e [[Ataques]].
+Em oposição ativa, o valor de referência é o resultado da outra criatura, conforme [[Testes disputados]]. No combate, a Defesa Absoluta (DA) determina se um golpe acerta, a Defesa Ativa é uma disputa de rolagens e a Defesa Passiva (DP) determina a redução percentual do dano e serve de referência para a margem do crítico ofensivo (resultado do ataque ≥ DP efetiva + 5, desde que atinja a DA). Ver [[Defesa]] e [[Ataques]].
 
 [[Como Jogar]] · [[Graus de sucesso]] · [[Testes disputados]] · [[Perícias]] · [[Atributos]]

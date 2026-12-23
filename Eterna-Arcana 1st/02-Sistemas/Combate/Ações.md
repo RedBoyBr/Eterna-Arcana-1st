@@ -10,4 +10,4 @@ Ações específicas podem causar estados como [[Guarda Aberta]] ou comprometer 
 
 A ação **Fechar a Guarda** é uma proposta em teste com custo base inicial de 1 PM. A janela em que pode ser utilizada ainda precisa ser definida. Veja [[Guarda Aberta]].
 
-Os métodos de ataque e manobras compatíveis são especificados nas armas. Algumas técnicas usam o custo de um método específico (Fintar usa o custo de Ataque Rápido). A preparação e execução de ataques podem ser separadas entre turnos conforme a ficha. [[Manobras de combate]] · [[Preparação de ataques]] · [[Armas]]
+Os métodos de ataque e manobras compatíveis são especificados nas armas. As técnicas vinculadas a ataques usam os PM do método específico (Fintar usa o custo de Ataque Rápido). Mirar é independente, custa 1 PM e concede +1 de acerto em ataque à distância. A preparação e execução de ataques podem ser separadas entre turnos conforme a ficha. [[Manobras de combate]] · [[Preparação de ataques]] · [[Armas]]

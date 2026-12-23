@@ -10,7 +10,7 @@ Propriedades distinguem armas individuais independentemente da família de maest
 | Ágil | Favorece ataques rápidos; benefício e requisito exatos a definir. |
 | Duas mãos | Exige ambas as mãos para utilização na forma descrita. |
 | Versátil | Permite formas de empunhadura diferentes. |
-| Longa | Permite alcance corpo a corpo ampliado, conforme ficha. |
+| Longa | Permite alcance corpo a corpo ampliado conforme ficha, especialmente em lanças e chicotes; alcance comum de 1,5 m. |
 | Arremessável | Permite uso por arremesso. Alcance e custo na ficha. |
 | Perfurante | A perfuração é um tipo de dano. Como propriedade adicional, só deve existir se tiver efeito próprio distinto do tipo de dano; efeito ainda a definir. |
 | Desequilibrada | Pode exigir reposicionamento após determinados ataques; custo e condição na ficha. |

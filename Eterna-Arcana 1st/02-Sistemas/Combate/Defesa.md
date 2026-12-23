@@ -12,9 +12,9 @@ A resolução defensiva distingue três conceitos:
 
 O ataque precisa igualar ou superar a DA para atingir o alvo. Se não alcançar esse valor, erra; não se calcula dano de armadura nem se exige defesa ativa contra um golpe que não atingiria o alvo.
 
-A DA é independente da DP. Uma armadura não torna o alvo fisicamente mais difícil de acertar apenas por ter maior proteção. A expressão anterior “Classe de Acerto (CA)” é substituída por **Defesa Absoluta (DA)**.
+A DA é distinta da DP: a DA é somente o limiar mínimo de acerto; a DP é a principal referência da defesa, da redução de dano e dos graus ofensivos. Uma armadura pode também aumentar a DA, conforme suas características. A expressão anterior “Classe de Acerto (CA)” é substituída por **Defesa Absoluta (DA)**.
 
-> Valor de teste, não definitivo: DA 5 para um alvo comum, visível e em alcance adequado. Distância, cobertura, tamanho e visibilidade são possíveis fatores condicionais; ainda é necessário estabelecer a DA base, seus modificadores e interações com resultados naturais. Uma DA superior à DP pode impedir que a proteção passiva seja relevante naquele ataque.
+> Valor de teste, não definitivo: DA base de 5–6 para um alvo comum, visível e em alcance adequado. A armadura pode incrementá-la; os valores concretos serão ajustados em combate. Distância, cobertura, tamanho e visibilidade são possíveis fatores condicionais; ainda é necessário estabelecer a DA base, seus modificadores e interações com resultados naturais. Uma DA superior à DP pode impedir que a proteção passiva seja relevante naquele ataque.
 
 Ver [[Ataques]] para a ordem de resolução.
 
@@ -31,11 +31,11 @@ Esquivar, defender e aparar são ações que podem ser realizadas fora do própr
 
 ### Esquivar
 
-Defesa ativa pela mobilidade da criatura. Não depende de arma ou escudo. Destreza, limitações de mobilidade e armadura podem influenciar suas condições de uso. O sucesso anula o dano e a falha abre a guarda. A esquiva permite também deslocar-se lateralmente sem penalidade adicional pela movimentação lateral. Distância permitida, momento do deslocamento e interação com a reação por sair do alcance inimigo ainda precisam ser definidos. A cada repetição, o custo aumenta.
+Defesa ativa pela mobilidade da criatura. Não depende de arma ou escudo. Destreza, limitações de mobilidade e armadura podem influenciar suas condições de uso. O sucesso anula o dano e a falha abre a guarda. Uma esquiva bem-sucedida permite também deslocar-se lateralmente em até 1,5 m sem custo adicional de PM ou penalidade pela movimentação lateral. Esse deslocamento pode retirar a criatura do alcance corpo a corpo comum de quem ela esquivou, conforme o posicionamento; lanças e chicotes podem ter alcance superior. O momento preciso do deslocamento e se ele dispensa a reação por sair do alcance continuam a definir. A cada repetição, o custo aumenta.
 
 ### Defender
 
-Defesa ativa que exige um [[Escudos|escudo]] utilizável. Em caso de sucesso, subtrai-se do dano bruto (já dobrado, quando for um crítico) o valor de Resistência do escudo, até o mínimo de 0. O dano restante é submetido à proteção passiva se o ataque não a superar e ela for aplicável ao tipo de dano. Falhar abre a guarda e não concede a redução do escudo. A forma de aplicar desgaste/durabilidade continua em desenvolvimento.
+Defesa ativa que exige um [[Escudos|escudo]] utilizável. Em caso de sucesso, subtrai-se do dano bruto (já dobrado, quando for um crítico) o valor de Resistência do escudo, até o mínimo de 0. O dano restante é submetido à proteção passiva se o ataque não a superar e ela for aplicável ao tipo de dano. Falhar abre a guarda e não concede a redução do escudo. Não se exige controle de desgaste a cada bloqueio no modelo atual; a existência de durabilidade formal permanece em discussão, com preferência por decisões do Mestre.
 
 ### Aparar
 
@@ -46,6 +46,8 @@ Exemplo: aparar custa 2 PM. Se a primeira tentativa falhar, outra tentativa com 
 ## Defesa passiva
 
 Em um ataque que tenha alcançado a DA, quando não se utiliza uma defesa ativa (por escolha, por falta de PM ou impossibilidade), quando ela falha ou quando Defender deixa dano restante, aplica-se a proteção passiva. Essa proteção pode vir de armaduras, roupas, proteção natural e efeitos mágicos passivos. Não é necessário rolar a defesa nem gastar PM para aplicar essa proteção.
+
+A DP efetiva também é a referência para o crítico ofensivo: um ataque que alcance a DA e supere a DP em 5 ou mais é crítico e causa dano dobrado, caso não seja anulado. A defesa ativa continua sendo a disputa para decidir se o golpe é evitado ou bloqueado, sem substituir a DP como referência do crítico. Aplicam-se as penalidades à DP antes da comparação (por exemplo, Guarda Aberta). Os extremos naturais ainda exigem integração detalhada.
 
 Modelo adotado para os primeiros testes, sujeito a balanceamento:
 
@@ -64,7 +66,7 @@ Modelo adotado para os primeiros testes, sujeito a balanceamento:
 
 A última linha permite que um ataque que tenha alcançado a DA, mas fique 5 ou mais abaixo da DP, seja completamente anulado por uma armadura média ou pesada com proteção alta contra aquele dano. Trata-se da margem da falha crítica do **atacante** contra a proteção passiva, não de uma falha crítica do defensor. É uma exceção ao dano mínimo.
 
-Cálculo de trabalho: dano final = dano restante × (1 − porcentagem de redução). Para reduções parciais de dano positivo, arredondar o dano final para baixo, com mínimo de 1. Se a redução for de 100%, ou se o dano já for 0 por outra defesa, o resultado é 0. O arredondamento e dano mínimo são convenções provisórias dos primeiros testes.
+**Cálculo: dano final = dano restante × (1 − porcentagem de redução), arredondado sempre para cima ao inteiro seguinte quando houver fração.** Arredondar o dano final, não a quantidade de dano removida. Exemplo: 7 de dano com redução de 25% resulta em 5,25, portanto 6 de dano. Redução de 100% ou dano já igual a 0 resulta em 0; uma redução parcial de dano inteiro positivo deixa pelo menos 1. Os percentuais da tabela são os valores iniciais para teste em combate.
 
 Não se soma automaticamente a proteção passiva ao resultado de uma defesa ativa. Ainda falta decidir se um 3 natural que rebaixe o grau de ataque para falha crítica sem alcançar margem de 5 também permite a anulação passiva.
 
