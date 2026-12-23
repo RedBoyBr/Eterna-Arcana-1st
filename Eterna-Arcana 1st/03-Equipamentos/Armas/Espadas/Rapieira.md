@@ -18,7 +18,7 @@
 
 ## Manobras compatíveis
 
-- [[Fintar]]
+- [[Fintar]] — requer maestria Iniciante.
 - [[Desarmar]] — requer maestria (grau a definir).
 
 ## Descrição

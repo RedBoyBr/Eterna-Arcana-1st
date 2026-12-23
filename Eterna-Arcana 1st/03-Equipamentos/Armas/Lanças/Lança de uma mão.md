@@ -20,7 +20,7 @@
 
 ## Manobras compatíveis
 
-- [[Fintar]]
+- [[Fintar]] — requer maestria Iniciante.
 - [[Derrubar]] — requer maestria (grau a definir).
 - [[Empurrar]]
 

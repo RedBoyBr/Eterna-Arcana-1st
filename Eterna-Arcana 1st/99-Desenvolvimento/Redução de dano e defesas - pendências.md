@@ -65,3 +65,7 @@ A recuperação automática da guarda no início do turno foi sugerida anteriorm
 Testar as fichas de armas, armaduras e escudos, a frequência de críticos (referência DP efetiva +5), o arredondamento para cima e os percentuais adotados. Definir os valores dos complementos (estrutura e cobertura acordadas) e dificuldades específicas de resistência, modificadores do desempate, efeitos de deslocamento forçado, e a economia de preparo quando atravessa ciclos (contador de repetição dos ataques definido). Desenvolver as maestrias antes das habilidades das classes marciais. Vida e Mana serão definidas na etapa das classes. Depois, criar protótipos de personagens e testar o combate antes de fechar a progressão das maestrias e classes.
 
 [[Desenvolvimento]] · [[Requisitos de equipamentos e Pontos de Movimento]] · [[Combate]] · [[Armaduras]] · [[Escudos]] · [[Vida]] · [[Mana]]
+
+## Imparável
+
+A propriedade [[Propriedades das armas#Imparável|Imparável]] já foi definida: certos Ataques Pesados não admitem Aparar e reduzem a Resistência efetiva de um Defender bem-sucedido em 1 (mínimo 0). Testar a distribuição da propriedade entre as armas de maior impacto, sua interação com fortes golpes e os custos de Esquivar/Defender. Não é redução permanente de resistência nem perda de durabilidade.

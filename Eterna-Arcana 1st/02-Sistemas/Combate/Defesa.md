@@ -23,6 +23,7 @@ Em [[Ataques direcionados]], a DA é a da região escolhida: armadura principal 
 Esquivar, defender e aparar são ações que podem ser realizadas fora do próprio turno, mediante o gasto de PM disponíveis. O defensor realiza um teste disputado com o atacante. A defesa ativa não substitui a DA nem é somada à DP.
 
 - Só é permitido realizar **uma tentativa de defesa ativa por ataque**. A escolha da defesa (ou de não reagir) acontece assim que o ataque é declarado, antes da rolagem. Depois de conhecer a defesa, o atacante pode mudar para uma contra-defesa compatível, mas não cancelar seu ataque. Modelo de trabalho: os PM da reação já comprometida são gastos mesmo se o ataque errar a DA.
+- Ataques Pesados de armas com [[Propriedades das armas#Imparável|Imparável]] não admitem Aparar; a restrição é conhecida na declaração do ataque. Defender contra esses golpes reduz 1 ponto a menos de dano, e Esquivar funciona normalmente.
 - Esquivar e aparar com sucesso anulam o dano ao personagem. Defender com sucesso reduz o dano em um valor fixo determinado pelo escudo, podendo anulá-lo.
 - Uma defesa ativa malsucedida causa [[Guarda Aberta]], inclusive para o ataque que causou a falha. A proteção passiva continua atuando, com a penalidade da condição.
 - Repetir a mesma defesa eleva seu custo cumulativamente em 1 PM.
@@ -35,11 +36,11 @@ Defesa ativa pela mobilidade da criatura. Não depende de arma ou escudo. Destre
 
 ### Defender
 
-Defesa ativa que exige um [[Escudos|escudo]] utilizável. Em caso de sucesso, subtrai-se do dano bruto (já dobrado, quando for um crítico) o valor de Resistência do escudo, até o mínimo de 0. O dano restante é submetido à proteção passiva se o ataque não a superar e ela for aplicável ao tipo de dano. Falhar abre a guarda e não concede a redução do escudo. Não se exige controle de desgaste a cada bloqueio no modelo atual; a existência de durabilidade formal permanece em discussão, com preferência por decisões do Mestre.
+Defesa ativa que exige um [[Escudos|escudo]] utilizável. Em caso de sucesso, subtrai-se do dano bruto (já dobrado, quando for um crítico) o valor de Resistência efetiva do escudo, até o mínimo de 0. Contra Ataque Pesado [[Propriedades das armas#Imparável|Imparável]], a Resistência efetiva vale a Resistência da ficha − 1 (mínimo 0); isso não altera permanentemente o escudo. O dano restante é submetido à proteção passiva se o ataque não a superar e ela for aplicável ao tipo de dano. Falhar abre a guarda e não concede a redução do escudo. Não se exige controle de desgaste a cada bloqueio no modelo atual; a existência de durabilidade formal permanece em discussão, com preferência por decisões do Mestre.
 
 ### Aparar
 
-Defesa ativa feita com uma arma; exige [[Maestria]] correspondente. Contra o ataque de arma com [[Propriedades das armas#Flexível|Flexível]], o teste de Aparar sofre −1, sem alterar Esquivar ou Defender. O sucesso anula o dano. Uma falha abre a guarda, **sem penalidade adicional de reposicionamento da arma**. A hipótese anterior de acrescentar um PM por reposicionamento após falhar foi descartada, pois tornava aparar excessivamente arriscado. Isso não altera consequências próprias de outras ações, como reerguer a arma após um ataque pesado.
+Defesa ativa feita com uma arma; exige [[Maestria]] correspondente (grau Iniciante ou superior) e não pode ser utilizada contra Ataque Pesado [[Propriedades das armas#Imparável|Imparável]]. Contra o ataque de arma com [[Propriedades das armas#Flexível|Flexível]], o teste de Aparar sofre −1, sem alterar Esquivar ou Defender. O sucesso anula o dano. Uma falha abre a guarda, **sem penalidade adicional de reposicionamento da arma**. A hipótese anterior de acrescentar um PM por reposicionamento após falhar foi descartada, pois tornava aparar excessivamente arriscado. Isso não altera consequências próprias de outras ações, como reerguer a arma após um ataque pesado.
 
 Exemplo: aparar custa 2 PM. Se a primeira tentativa falhar, outra tentativa com a guarda aberta custa 4 PM (2 base + 1 repetição + 1 por utilizar equipamento com a Guarda Aberta), além da penalidade de −1 na rolagem defensiva. Ao resolver essa ação, a guarda se fecha se não for novamente aberta pela falha ou outro efeito.
 

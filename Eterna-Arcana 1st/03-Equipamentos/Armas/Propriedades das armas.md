@@ -11,6 +11,7 @@ Propriedades existem quando acrescentam uma regra ao equipamento. Alcance, empun
 | Leve | Permite formar pares de ataques convencionais alternados com duas armas Leves, reduzindo o crescimento da penalidade de repetição. Ver regra abaixo. |
 | Acuidade | Permite escolher Força ou Destreza para o bônus natural do ataque e para o dano quando uma regra expressamente conceder bônus de atributo ao dano. Não concede dano adicional por si só nem elimina requisitos de Força. |
 | Flexível | O adversário sofre −1 em seu teste de Aparar contra o ataque. Não altera Esquivar, Defender, DA ou DP. |
+| Imparável | O Ataque Pesado não admite Aparar. Se Defender com escudo for bem-sucedido, a Resistência efetiva do escudo é reduzida em 1 (mínimo 0). Não afeta Esquivar nem a defesa passiva. |
 | Desequilibrada | Após executar um Ataque Pesado com essa arma, o usuário adquire Guarda Aberta, ainda que acerte ou erre. A recuperação segue a condição geral. |
 | Arremessável | Permite uso por arremesso. Alcance, método e custo dependem da ficha. |
 | Munição | Exige munição apropriada ao disparar; consumir uma unidade por disparo é a referência de trabalho. |
@@ -43,6 +44,15 @@ A criatura escolhe Força ou Destreza para somar o bônus natural ao acerto daqu
 ## Flexível
 
 A penalidade de −1 aplica-se somente à rolagem de Aparar do defensor; não concede bônus ao ataque, não modifica a margem crítica ofensiva nem ignora resistência do escudo ou proteção passiva. A Esquiva e Defender permanecem sem essa penalidade. Manobras continuam dependendo da ficha e de seus requisitos. Benefícios adicionais por maestria (inclusive eventual interação com Defender) são possibilidades futuras. O valor −1 é o ponto de partida de teste.
+
+## Imparável
+
+Representa ataques pesados de determinadas armas cuja força ou impacto impede que sejam neutralizados por Aparar. **Aplica-se exclusivamente ao método Ataque Pesado de uma arma que possua Imparável**; outros métodos da mesma arma seguem as regras normais. Não constitui uma nova categoria de peso nem se aplica automaticamente a armas de duas mãos ou a todo Ataque Pesado. A propriedade é conhecida ao declarar o ataque, antes de o alvo escolher a defesa.
+
+- O alvo não pode escolher Aparar contra esse ataque, independentemente de sua maestria; ainda pode Esquivar, Defender com escudo ou confiar na proteção passiva.
+- Em Defender bem-sucedido, usar Resistência efetiva = máximo entre 0 e (Resistência do escudo − 1). O ajuste é somente para aquele bloqueio, não é uma perda permanente de Resistência ou durabilidade.
+- Exemplo: contra um ataque de dano bruto 10, um escudo de Resistência 5 bloqueia 4 em vez de 5; restam 6 antes da redução percentual da DP. Críticos, DA, DP e demais modificadores conservam suas regras normais.
+- Imparável não altera o custo do ataque, a rolagem de Defender ou de Esquivar. Pode coexistir com Desequilibrada ou Flexível. Se Aparar for proibido, a penalidade de Flexível não tem rolagem sobre a qual atuar; nos outros métodos, Flexível funciona normalmente.
 
 ## Desequilibrada
 

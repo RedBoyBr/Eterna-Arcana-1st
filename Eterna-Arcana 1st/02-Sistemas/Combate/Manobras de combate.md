@@ -6,7 +6,7 @@ As manobras vinculadas a ataques têm o mesmo custo em PM do método corresponde
 
 ## Manobras
 
-- [[Fintar]]
+- [[Fintar]] — requer maestria correspondente no grau Iniciante ou superior, em arma compatível.
 - [[Derrubar]]
 - [[Empurrar]]
 - [[Desarmar]]

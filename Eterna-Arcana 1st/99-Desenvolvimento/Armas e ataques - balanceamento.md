@@ -117,3 +117,9 @@ O crítico ofensivo usa DP efetiva +5, desde que o ataque tenha atingido a DA; a
 ## Revisão dos requisitos de Força
 
 Com a adoção de atributos 0–30 e valor neutro 15, todos os requisitos das 50 armas foram migrados por 1,5, arredondando para cima. Os exemplos anteriores com requisitos numéricos pertencem à escala histórica. Os valores de dano, preparo, execução e custos foram mantidos. Ver [[Requisitos de equipamentos e Pontos de Movimento]] e [[Atributos]].
+
+## Propriedade Imparável
+
+Decisão do autor: determinados Ataques Pesados não podem ser aparados; um Defender bem-sucedido reduz 1 ponto a menos de dano (Resistência efetiva mínima 0). Aplicação inicial para teste: [[Martelo de guerra]], [[Machado grande]], [[Maça de duas mãos]] e [[Mangual de duas mãos]], devido ao impacto dos golpes. Outros métodos dessas armas mantêm as defesas normais; Espada grande, Pique, Alabarda e demais armas não adquirem Imparável automaticamente. A escolha das fichas é experimental e pode ser revisada. Não modificar dano ou PM. Ver [[Propriedades das armas#Imparável]].
+
+Fintar requer maestria Iniciante na arma compatível, à semelhança de Aparar.

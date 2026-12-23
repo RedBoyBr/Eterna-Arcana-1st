@@ -8,7 +8,9 @@ Cada escudo possui um valor fixo de **Resistência**, que indica quanto dano con
 
 O golpe precisa atingir a DA. Em um Defender bem-sucedido, aplica-se a redução após o cálculo do dano bruto (dobrado se crítico):
 
-**Dano restante = máximo entre 0 e (dano bruto − Resistência do escudo).**
+**Dano restante = máximo entre 0 e (dano bruto − Resistência efetiva do escudo).**
+
+A Resistência efetiva normalmente é a Resistência da ficha. Contra um Ataque Pesado de arma com [[Propriedades das armas#Imparável|Imparável]], Defender bem-sucedido bloqueia 1 ponto a menos: Resistência efetiva = máximo entre 0 e (Resistência − 1). Um escudo de Resistência 5 bloqueia 4 nesse caso. Isso não muda a DP, não compromete a durabilidade nem altera a Resistência permanentemente.
 
 Exemplo: um escudo de Resistência 5 bloqueando um ataque de 10 de dano deixa 5 de dano restante; se o dano for 5 ou inferior, ele é anulado. O dano restante ainda pode sofrer redução percentual pela DP da armadura (arredondando o dano final para cima), caso o resultado do ataque não supere a DP e a proteção seja aplicável. Se o ataque superar a DP, a redução fixa do escudo bem-sucedido continua valendo. Caso a Resistência anule o dano, não há dano restante para a DP reduzir. A resistência fixa diferencia escudos da redução percentual das armaduras.
 

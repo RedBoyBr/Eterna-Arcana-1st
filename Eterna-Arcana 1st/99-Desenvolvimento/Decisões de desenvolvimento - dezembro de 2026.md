@@ -49,3 +49,8 @@ Registro de continuidade das discussões de design até as decisões mais recent
 Revisar as fichas de armas preenchidas/propostas, confirmar dúvidas remanescentes de propriedades, alcance e maestrias; testar as fichas de Martelos de batalha e Martelo de guerra e as propostas de novas armas. Desenvolver a progressão e os efeitos das maestrias, completar equipamentos, testar DA 5–6 e críticos baseados na DP; fechar dificuldades de resistência, modificadores do desempate, interações de reações e detalhes das manobras/preparação. Vida e Mana serão definidas ao desenvolver classes e suas habilidades. Começar por protótipos de Guerreiro e Mago; depois desenvolver ramificações e magia. Balancear PM, equipamentos, maestrias e economia de progressão em conjunto.
 
 [[Desenvolvimento]] · [[Livro do Jogador]] · [[Combate]] · [[Equipamentos]]
+
+## Atualização de propriedades e maestrias
+
+- [[Propriedades das armas#Imparável|Imparável]]: no Ataque Pesado de arma com essa propriedade, Aparar é indisponível e Defender bem-sucedido reduz um ponto a menos de dano (Resistência efetiva mínima zero); Esquivar e DP não mudam. Aplicação inicial em quatro armas de impacto, sujeita a testes.
+- [[Fintar]] e Aparar são desbloqueados no grau Iniciante em armas compatíveis; a maestria de Adagas terá crescimento de dano por grau, com Punhal de aparo menos ofensivo que a Adaga. Dados e benefícios específicos ainda em desenvolvimento.
