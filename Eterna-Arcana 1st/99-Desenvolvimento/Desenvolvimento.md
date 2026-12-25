@@ -29,3 +29,5 @@ As regras acordadas, ainda em redação bruta, foram distribuídas em suas respe
 - [[Maestria — Maças]] — duas armas documentadas para a beta, controle de posicionamento, Sentinela, impacto sobre PM e Derrubar.
 
 - [[Maestria — Martelos]] — quatro armas documentadas; Rápidos/Normais, cadência, arremesso, suporte por marca e Impacto Colossal por preparo entre turnos. Testar eficiência e pico de dano na beta.
+
+- [[Maestria — Lanças]] — sete armas documentadas, reações de entrada, arremessos, controle de posição, preparo defensivo, prender armas e investidas; montarias e alguns arremessos ainda pendentes.
