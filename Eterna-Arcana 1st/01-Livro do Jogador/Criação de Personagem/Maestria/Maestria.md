@@ -72,3 +72,7 @@ Cada família tem uma nota própria para registrar seu caminho, graus e especial
 ## Maestrias combinadas
 
 As [[Maestrias combinadas]] são adquiridas naturalmente quando se possui maestria em todos os equipamentos da combinação, sem PE adicional. O grau efetivo é o menor entre as maestrias exigidas (ou o grau da família compartilhada), com habilidades novas apenas em Intermediário e Mestre. Os benefícios individuais permanecem válidos, segundo suas próprias condições, e os combinados só funcionam na configuração exigida. A primeira trilha, [[Maestria combinada — Punho e Garra]], combina uma Manopla comum e uma com garras, uma em cada mão. Habilidades específicas em teste; não são novas famílias nem duplicam bônus gerais de acerto ou dano.
+
+## Padrão de apresentação das armas
+
+As fichas individuais e as notas de família seguem o [[Modelo de ficha de arma]]: mesmos campos, ordem dos graus, bônus totais de acerto (+0/+1/+1/+2/+2/+3), custos, dados, preparo, execução e manobras disponíveis. A progressão e os efeitos específicos devem estar sincronizados entre os dois locais.

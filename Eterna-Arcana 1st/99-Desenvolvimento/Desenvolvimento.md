@@ -36,3 +36,5 @@ As regras acordadas, ainda em redação bruta, foram distribuídas em suas respe
 - [[Maestrias combinadas]] · [[Maestria combinada — Punho e Garra]] — aquisição automática sem PE extra, duas habilidades em Intermediário e Mestre; efeitos específicos de Punho e Garra em teste.
 - [[Anatomia e tamanho no combate]] — diretriz para feras e criaturas não humanoides, viabilidade de manobras e testes da beta.
 - [[Maestria — Bastões]] — três armas documentadas para a beta; interrupção ofensiva, controle de alcance e proteção de aliados. Contra-ritmo revisado; Leve confirmado sem alterações.
+- [[Maestria — Chicotes]] — uma arma documentada para a beta; controle à distância, Enlaçar e Desarmar.
+- [[Modelo de ficha de arma]] — padrão universal de apresentação das fichas e das progressões de maestria.

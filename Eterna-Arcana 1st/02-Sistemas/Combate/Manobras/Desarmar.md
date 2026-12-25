@@ -9,6 +9,10 @@ Armas com [[Propriedades das armas#Firme|Firme]] não podem ser desarmadas por n
 
 A definir: dificuldade do teste de resistência, perda/liberação do equipamento, custo do confronto sem método de ataque e interação com peças complementares de armadura.
 
+## Especialização do Chicote
+
+A partir de Avançado, [[Chicote]] pode enlaçar uma arma empunhada antes de tentar Desarmar. O confronto de Força posterior custa 3 PM de base; o agarre não desarma por si só. Firme impede Desarmar. Ver a ficha para custos e condições; não é regra geral de custo para outras armas.
+
 ## Referências
 
 [[Manobras de combate]] · [[Ataques]] · [[Defesa]] · [[Testes disputados]] · [[Ataques direcionados]] · [[Armaduras]] · [[Agarrar]]

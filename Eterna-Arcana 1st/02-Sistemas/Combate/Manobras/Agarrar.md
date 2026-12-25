@@ -14,6 +14,10 @@ O alvo pode resistir usando Força ou Destreza, conforme a situação. A definir
 
 [[Anatomia e tamanho no combate]] — observar a viabilidade do agarre e o efeito funcional em criaturas não humanoides; regras gerais de tamanho e escape a definir.
 
+## Especialização do Chicote
+
+[[Chicote]] desbloqueia Enlaçar em Intermediário (Normal 3 PM, em Rei também Rápido 2 PM); substitui o dano por confronto e restringe a distância a até 3 m, sem imobilização total. Em Avançado pode enlaçar uma arma empunhada e tentar Desarmar separadamente. Em Mestre, Laço Ofensivo permite tentar enlaçar criatura por 1 PM após Normal com dano positivo, uma vez por ciclo. O chicote permanece ocupado durante o agarre. Testes, requisitos e custos específicos na ficha; anatomia e tamanho continuam a limitar a técnica.
+
 ## Referências
 
 [[Manobras de combate]] · [[Ataques]] · [[Defesa]] · [[Testes disputados]] · [[Ataques direcionados]] · [[Armaduras]] · [[Desarmar]]
