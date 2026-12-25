@@ -63,3 +63,9 @@ Revisar as fichas de armas preenchidas/propostas, confirmar dúvidas remanescent
 
 - [[Maestria — Espadas]]: progressões por grau de Espada curta e Rapieira nas suas fichas e na família. Rapieira com Rápido 1d6 e Normal 1d10 sem maestria; Normal chega a 3d8 em Rei, com foco técnico. [[Riposta]] é manobra de Intermediário, e Estocada precisa é benefício de Mestre. Espada curta especializa-se em pares Leve e Rush Attack.
 - O desconto de Intermediário do primeiro Rápido da Adaga se aplica individualmente a cada Adaga. Fintar é ação separada e possui custo próprio adicional ao ataque; o custo base e contador próprio descritos são interpretações de teste. Não interpretar a antiga regra de custo único como vigente.
+
+## Espada longa e Espada grande
+
+- [[Espada longa]]: Domínio de Empunhadura (Intermediário: +1 de acerto no Normal com uma mão ou Pesado com duas; Rei estende ao Rápido/Normal com uma mão e Normal/Pesado com duas), Desarmar em Avançado e Controle de Postura em Mestre. Transição Fluida descartada. A possibilidade de favorecer dano com duas mãos, ainda não adotada, está em [[Espada longa - alternativas de empunhadura]].
+- [[Espada grande]]: sem Rápido, Fintar ou Aparar, mesmo em Rei; Empurrar é compatível de início. Golpe Consistente em Intermediário, Derrubar em Avançado, Golpe de Continuidade em Mestre e Golpe Devastador em Rei. Não possui Imparável: outras armas compatíveis ainda podem aparar seus golpes.
+- Tabelas completas por grau, com dados, custos, preparo, execução e manobras, estão nas fichas e em [[Maestria — Espadas]]. Valores provisórios para testes; não modificar as outras espadas até desenvolver suas especializações.

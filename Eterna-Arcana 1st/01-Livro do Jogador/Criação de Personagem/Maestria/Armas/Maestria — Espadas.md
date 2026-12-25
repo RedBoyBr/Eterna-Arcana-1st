@@ -14,7 +14,7 @@
 ## Caminho de maestria
 
 > [!note] Protótipo de balanceamento
-> Espada curta e Rapieira têm progressão aprovada para os primeiros testes. As demais armas da família ainda serão desenvolvidas. Uma única evolução de família desbloqueia os benefícios específicos das armas aplicáveis; não comprar cada arma separadamente.
+> Espada curta, Rapieira, Espada longa e Espada grande têm progressão aprovada para os primeiros testes. Cimitarra e Estoque ainda serão desenvolvidas. Uma única evolução de família desbloqueia os benefícios específicos das armas aplicáveis; não comprar cada arma separadamente.
 
 | Grau | Custo para avançar (PE) | Custo acumulado (PE) | Bônus de acerto |
 | --- | ---: | ---: | ---: |
@@ -27,15 +27,17 @@
 
 O bônus de acerto é total, não cumulativo; soma-se ao bônus natural do atributo aplicável e demais modificadores. Não é bônus automático de dano ou de defesa ativa. Os benefícios anteriores permanecem, salvo quando substituídos. Custos da tabela são anteriores à repetição, Leve, Guarda Aberta e outros modificadores. Ver [[Maestria]] e [[Progressão do personagem]]. A ficha da arma reproduz os valores por grau para consulta direta; manter as duas versões sincronizadas.
 
-Fintar é ação separada do ataque, com custo próprio, e Aparar continua indisponível contra Imparável. Os benefícios por ciclo reiniciam com a recuperação de PM; salvo exceção expressa, não se duplicam por empunhar duas cópias da mesma arma.
+Fintar é ação separada do ataque, com custo próprio. Aparar exige arma compatível e continua indisponível contra Pesado Imparável. A Espada grande não permite Aparar em nenhum grau, mas seus próprios ataques podem ser aparados por armas compatíveis. Os benefícios por ciclo reiniciam com a recuperação de PM; salvo exceção expressa, não se duplicam por empunhar duas cópias da mesma arma.
 
 ## Especializações
 
-*Direções ainda em teste para as demais armas; a Rapieira e a Espada curta estão detalhadas abaixo.*
+*As quatro armas com progressão de teste estão detalhadas abaixo; Cimitarra e Estoque ainda aguardam desenvolvimento.*
 
 - [[Rapieira]]: precisão, Fintar, Estocada precisa e Riposta, com progressão detalhada abaixo.
 - [[Estoque]]: eficiência e potencial do ataque pesado de perfuração, exclusivo da arma, sem extensão automática à Rapieira.
-- Benefícios de Espada longa, Espada grande, Cimitarra e Estoque ainda a definir; não presumir os benefícios da Espada curta ou da Rapieira.
+- [[Espada longa]]: versatilidade ofensiva, Domínio de Empunhadura e Controle de Postura.
+- [[Espada grande]]: golpes consistentes, continuidade ofensiva e dano elevado com risco; não permite Aparar.
+- Benefícios de Cimitarra e Estoque ainda a definir; não presumir os benefícios das demais espadas.
 
 [[Maestria]] · [[Armas]]
 
@@ -261,6 +263,230 @@ Especialidade: precisão, duelo e contra-ataques. Sem maestria, Rápido 1d6 e No
 - [[Desarmar]] — custo do ataque direcionado compatível: Rápido 2 PM, Normal 3 PM, antes das reduções e penalidades; somente se o método for compatível. Se houver dano positivo no braço/mão, seguir o teste de resistência de Destreza da manobra. Dificuldade e compatibilidade definitiva por método a definir.
 - Estocada precisa — benefício sem ação ou custo adicional: reduzir em 1 a penalidade de ataques direcionados do Normal, inclusive quando usado para Desarmar, sem passar de 0.
 
+## Espada longa
+
+Especialidade: versatilidade e controle. O primeiro dado de cada par corresponde ao uso com uma mão; o segundo, com duas. Domínio de Empunhadura concede apenas o bônus condicional de acerto indicado, além do bônus geral de maestria. Fintar é ação separada com custo próprio adicional ao ataque. A alternativa de privilegiar dano com duas mãos está registrada em [[Espada longa - alternativas de empunhadura]], sem efeito nas regras vigentes.
+
+### Espada longa — Sem maestria
+
+**Bônus de acerto:** +0
+
+**Habilidade adquirida neste grau:** Nenhuma habilidade de maestria; apenas ataques básicos.
+
+| Método | Dano | Tipo/origem | Custo total (PM) | Preparo (PM) | Execução (PM) |
+| --- | --- | --- | ---: | ---: | ---: |
+| Rápido | 1d6/1d8 | Cortante/Perfurante | 2 | 0 | 2 |
+| Normal | 1d8/1d10 | Cortante/Perfurante | 3 | 1 | 2 |
+| Pesado | 1d10/1d12 | Cortante | 5 | 3 | 2 |
+
+**Manobras e defesas disponíveis**
+
+- Nenhuma manobra compatível desbloqueada; Aparar indisponível. Os demais ataques e defesas gerais seguem suas próprias regras.
+
+### Espada longa — Iniciante
+
+**Bônus de acerto:** +1 · **Custo para alcançar o grau:** 2 PE (2 acumulados)
+
+**Habilidade adquirida neste grau:** +1 de acerto; desbloqueia Fintar e Aparar.
+
+| Método | Dano | Tipo/origem | Custo total (PM) | Preparo (PM) | Execução (PM) |
+| --- | --- | --- | ---: | ---: | ---: |
+| Rápido | 1d6/1d8 | Cortante/Perfurante | 2 | 0 | 2 |
+| Normal | 1d8/1d10 | Cortante/Perfurante | 3 | 1 | 2 |
+| Pesado | 1d10/1d12 | Cortante | 5 | 3 | 2 |
+
+**Manobras e defesas disponíveis**
+
+- [[Fintar]] — 2 PM de custo próprio, adicional ao Ataque Rápido; aplicar repetição de Fintar conforme modelo em teste.
+- [[Defesa#Aparar|Aparar]] — 2 PM de referência, antes da repetição.
+
+### Espada longa — Intermediário
+
+**Bônus de acerto:** +1 · **Custo para alcançar o grau:** 5 PE (7 acumulados)
+
+**Habilidade adquirida neste grau:** Domínio de Empunhadura: +1 de acerto condicional no Normal com uma mão ou no Pesado com duas mãos. Melhora os dados de dano.
+
+| Método | Dano | Tipo/origem | Custo total (PM) | Preparo (PM) | Execução (PM) |
+| --- | --- | --- | ---: | ---: | ---: |
+| Rápido | 1d8/1d10 | Cortante/Perfurante | 2 | 0 | 2 |
+| Normal | 1d10/2d6 | Cortante/Perfurante | 3 | 1 | 2 |
+| Pesado | 1d12/2d8 | Cortante | 5 | 3 | 2 |
+
+**Manobras e defesas disponíveis**
+
+- [[Fintar]] — 2 PM de custo próprio, adicional ao Ataque Rápido; aplicar repetição de Fintar conforme modelo em teste.
+- [[Defesa#Aparar|Aparar]] — 2 PM de referência, antes da repetição.
+- Domínio de Empunhadura — benefício sem custo adicional: +1 no acerto dos seguintes ataques: Normal com uma mão; Pesado com duas mãos. Soma-se ao bônus total de maestria (não acumular a versão anterior com a aprimorada); não altera dano, custo ou teste de defesa ativa.
+
+### Espada longa — Avançado
+
+**Bônus de acerto:** +2 · **Custo para alcançar o grau:** 7 PE (14 acumulados)
+
+**Habilidade adquirida neste grau:** +2 de acerto; aumenta o dano e desbloqueia Desarmar.
+
+| Método | Dano | Tipo/origem | Custo total (PM) | Preparo (PM) | Execução (PM) |
+| --- | --- | --- | ---: | ---: | ---: |
+| Rápido | 2d4/2d6 | Cortante/Perfurante | 2 | 0 | 2 |
+| Normal | 2d6/2d8 | Cortante/Perfurante | 3 | 1 | 2 |
+| Pesado | 2d8/3d6 | Cortante | 5 | 3 | 2 |
+
+**Manobras e defesas disponíveis**
+
+- [[Fintar]] — 2 PM de custo próprio, adicional ao Ataque Rápido; aplicar repetição de Fintar conforme modelo em teste.
+- [[Defesa#Aparar|Aparar]] — 2 PM de referência, antes da repetição.
+- Domínio de Empunhadura — benefício sem custo adicional: +1 no acerto dos seguintes ataques: Normal com uma mão; Pesado com duas mãos. Soma-se ao bônus total de maestria (não acumular a versão anterior com a aprimorada); não altera dano, custo ou teste de defesa ativa.
+- [[Desarmar]] — custo do ataque direcionado compatível: Rápido 2 PM, Normal 3 PM, Pesado 5 PM, antes das penalidades. Se causar dano positivo ao braço/mão, seguir o teste de resistência da manobra. Compatibilidade definitiva por método e dificuldade a definir.
+
+### Espada longa — Mestre
+
+**Bônus de acerto:** +2 · **Custo para alcançar o grau:** 9 PE (23 acumulados)
+
+**Habilidade adquirida neste grau:** Controle de Postura: uma vez por ciclo, ao causar dano positivo com um Normal, impõe −1 na próxima rolagem de ataque do alvo, até o início do próximo turno do usuário. Aumenta o dano.
+
+| Método | Dano | Tipo/origem | Custo total (PM) | Preparo (PM) | Execução (PM) |
+| --- | --- | --- | ---: | ---: | ---: |
+| Rápido | 2d6/2d8 | Cortante/Perfurante | 2 | 0 | 2 |
+| Normal | 2d8/3d6 | Cortante/Perfurante | 3 | 1 | 2 |
+| Pesado | 3d6/3d8 | Cortante | 5 | 3 | 2 |
+
+**Manobras e defesas disponíveis**
+
+- [[Fintar]] — 2 PM de custo próprio, adicional ao Ataque Rápido; aplicar repetição de Fintar conforme modelo em teste.
+- [[Defesa#Aparar|Aparar]] — 2 PM de referência, antes da repetição.
+- Domínio de Empunhadura — benefício sem custo adicional: +1 no acerto dos seguintes ataques: Normal com uma mão; Pesado com duas mãos. Soma-se ao bônus total de maestria (não acumular a versão anterior com a aprimorada); não altera dano, custo ou teste de defesa ativa.
+- [[Desarmar]] — custo do ataque direcionado compatível: Rápido 2 PM, Normal 3 PM, Pesado 5 PM, antes das penalidades. Se causar dano positivo ao braço/mão, seguir o teste de resistência da manobra. Compatibilidade definitiva por método e dificuldade a definir.
+- Controle de Postura — benefício sem custo adicional, uma vez por ciclo de PM: ao causar dano positivo com um Normal, aplicar −1 ao próximo teste de ataque do alvo (não à sua defesa), até o início do próximo turno do usuário. Não acumular penalidades repetidas deste mesmo benefício.
+
+### Espada longa — Rei
+
+**Bônus de acerto:** +3 · **Custo para alcançar o grau:** 12 PE (35 acumulados)
+
+**Habilidade adquirida neste grau:** +3 de acerto; melhora os dados de dano; Domínio de Empunhadura Aprimorado estende o +1 condicional ao Rápido e Normal com uma mão e ao Normal e Pesado com duas mãos.
+
+| Método | Dano | Tipo/origem | Custo total (PM) | Preparo (PM) | Execução (PM) |
+| --- | --- | --- | ---: | ---: | ---: |
+| Rápido | 2d6/2d8 | Cortante/Perfurante | 2 | 0 | 2 |
+| Normal | 3d6/3d8 | Cortante/Perfurante | 3 | 1 | 2 |
+| Pesado | 3d8/3d10 | Cortante | 5 | 3 | 2 |
+
+**Manobras e defesas disponíveis**
+
+- [[Fintar]] — 2 PM de custo próprio, adicional ao Ataque Rápido; aplicar repetição de Fintar conforme modelo em teste.
+- [[Defesa#Aparar|Aparar]] — 2 PM de referência, antes da repetição.
+- Domínio de Empunhadura Aprimorado — benefício sem custo adicional: +1 no acerto dos seguintes ataques: Rápido e Normal com uma mão; Normal e Pesado com duas mãos. Soma-se ao bônus total de maestria (não acumular a versão anterior com a aprimorada); não altera dano, custo ou teste de defesa ativa.
+- [[Desarmar]] — custo do ataque direcionado compatível: Rápido 2 PM, Normal 3 PM, Pesado 5 PM, antes das penalidades. Se causar dano positivo ao braço/mão, seguir o teste de resistência da manobra. Compatibilidade definitiva por método e dificuldade a definir.
+- Controle de Postura — benefício sem custo adicional, uma vez por ciclo de PM: ao causar dano positivo com um Normal, aplicar −1 ao próximo teste de ataque do alvo (não à sua defesa), até o início do próximo turno do usuário. Não acumular penalidades repetidas deste mesmo benefício.
+
+## Espada grande
+
+Especialidade: potência e continuidade ofensiva. Não possui método Rápido. Não permite Aparar com esta arma em nenhum grau de maestria. Isso não torna seus ataques impossíveis de aparar com outra arma compatível: a Espada grande não possui Imparável. Empurrar já é compatível sem maestria.
+
+### Espada grande — Sem maestria
+
+**Bônus de acerto:** +0
+
+**Habilidade adquirida neste grau:** Nenhuma habilidade de maestria; ataques básicos e Empurrar compatível.
+
+| Método | Dano | Tipo/origem | Custo total (PM) | Preparo (PM) | Execução (PM) |
+| --- | --- | --- | ---: | ---: | ---: |
+| Normal | 2d6 | Cortante | 4 | 2 | 2 |
+| Pesado | 2d8 | Cortante | 5 | 3 | 2 |
+
+**Manobras e defesas disponíveis**
+
+- [[Empurrar]] — compatível desde sem maestria; quando associado a um ataque, usa o custo do método compatível (Normal 4 PM ou Pesado 5 PM de base). Custo de confronto independente e compatibilidade definitiva por método ainda a definir.
+- Aparar e Fintar indisponíveis: a Espada grande não é adequada para Aparar e não possui Ataque Rápido. Esquivar e demais defesas elegíveis seguem as regras gerais.
+
+### Espada grande — Iniciante
+
+**Bônus de acerto:** +1 · **Custo para alcançar o grau:** 2 PE (2 acumulados)
+
+**Habilidade adquirida neste grau:** +1 de acerto. A arma continua incompatível com Aparar.
+
+| Método | Dano | Tipo/origem | Custo total (PM) | Preparo (PM) | Execução (PM) |
+| --- | --- | --- | ---: | ---: | ---: |
+| Normal | 2d6 | Cortante | 4 | 2 | 2 |
+| Pesado | 2d8 | Cortante | 5 | 3 | 2 |
+
+**Manobras e defesas disponíveis**
+
+- [[Empurrar]] — compatível desde sem maestria; quando associado a um ataque, usa o custo do método compatível (Normal 4 PM ou Pesado 5 PM de base). Custo de confronto independente e compatibilidade definitiva por método ainda a definir.
+- Aparar e Fintar indisponíveis: a Espada grande não é adequada para Aparar e não possui Ataque Rápido. Esquivar e demais defesas elegíveis seguem as regras gerais.
+
+### Espada grande — Intermediário
+
+**Bônus de acerto:** +1 · **Custo para alcançar o grau:** 5 PE (7 acumulados)
+
+**Habilidade adquirida neste grau:** Golpe Consistente: uma vez por ciclo, em um Pesado, pode rolar novamente um dado de dano que tenha resultado em 1 ou 2; manter o novo resultado. Melhora os dados de dano.
+
+| Método | Dano | Tipo/origem | Custo total (PM) | Preparo (PM) | Execução (PM) |
+| --- | --- | --- | ---: | ---: | ---: |
+| Normal | 2d8 | Cortante | 4 | 2 | 2 |
+| Pesado | 3d6 | Cortante | 5 | 3 | 2 |
+
+**Manobras e defesas disponíveis**
+
+- [[Empurrar]] — compatível desde sem maestria; quando associado a um ataque, usa o custo do método compatível (Normal 4 PM ou Pesado 5 PM de base). Custo de confronto independente e compatibilidade definitiva por método ainda a definir.
+- Aparar e Fintar indisponíveis: a Espada grande não é adequada para Aparar e não possui Ataque Rápido. Esquivar e demais defesas elegíveis seguem as regras gerais.
+- Golpe Consistente — sem custo adicional, 1 vez por ciclo: em um Pesado, rolar novamente um único dado de dano cujo resultado seja 1 ou 2 e manter o novo resultado; aplicar antes da duplicação por crítico e das reduções.
+
+### Espada grande — Avançado
+
+**Bônus de acerto:** +2 · **Custo para alcançar o grau:** 7 PE (14 acumulados)
+
+**Habilidade adquirida neste grau:** +2 de acerto; aumenta o dano e desbloqueia Derrubar.
+
+| Método | Dano | Tipo/origem | Custo total (PM) | Preparo (PM) | Execução (PM) |
+| --- | --- | --- | ---: | ---: | ---: |
+| Normal | 3d6 | Cortante | 4 | 2 | 2 |
+| Pesado | 3d8 | Cortante | 5 | 3 | 2 |
+
+**Manobras e defesas disponíveis**
+
+- [[Empurrar]] — compatível desde sem maestria; quando associado a um ataque, usa o custo do método compatível (Normal 4 PM ou Pesado 5 PM de base). Custo de confronto independente e compatibilidade definitiva por método ainda a definir.
+- Aparar e Fintar indisponíveis: a Espada grande não é adequada para Aparar e não possui Ataque Rápido. Esquivar e demais defesas elegíveis seguem as regras gerais.
+- Golpe Consistente — sem custo adicional, 1 vez por ciclo: em um Pesado, rolar novamente um único dado de dano cujo resultado seja 1 ou 2 e manter o novo resultado; aplicar antes da duplicação por crítico e das reduções.
+- [[Derrubar]] — desbloqueada a partir de Avançado; quando vinculada a ataque direcionado às pernas, usa o custo do método compatível (Normal 4 PM ou Pesado 5 PM de base), antes dos modificadores; exige dano positivo e teste de resistência. Custo do confronto independente, dificuldade e compatibilidade definitiva por método a definir.
+
+### Espada grande — Mestre
+
+**Bônus de acerto:** +2 · **Custo para alcançar o grau:** 9 PE (23 acumulados)
+
+**Habilidade adquirida neste grau:** Golpe de Continuidade: após um Pesado crítico que cause dano positivo ou um Pesado que reduza o alvo a 0 Vida, pode realizar um Normal sem pagar seus 2 PM de preparo, uma vez por ciclo. Aumenta o dano.
+
+| Método | Dano | Tipo/origem | Custo total (PM) | Preparo (PM) | Execução (PM) |
+| --- | --- | --- | ---: | ---: | ---: |
+| Normal | 3d8 | Cortante | 4 (2 em Continuidade, 1×/ciclo) | 2 (0 em Continuidade, 1×/ciclo) | 2 |
+| Pesado | 3d10 | Cortante | 5 | 3 | 2 |
+
+**Manobras e defesas disponíveis**
+
+- [[Empurrar]] — compatível desde sem maestria; quando associado a um ataque, usa o custo do método compatível (Normal 4 PM ou Pesado 5 PM de base). Custo de confronto independente e compatibilidade definitiva por método ainda a definir.
+- Aparar e Fintar indisponíveis: a Espada grande não é adequada para Aparar e não possui Ataque Rápido. Esquivar e demais defesas elegíveis seguem as regras gerais.
+- Golpe Consistente — sem custo adicional, 1 vez por ciclo: em um Pesado, rolar novamente um único dado de dano cujo resultado seja 1 ou 2 e manter o novo resultado; aplicar antes da duplicação por crítico e das reduções.
+- [[Derrubar]] — desbloqueada a partir de Avançado; quando vinculada a ataque direcionado às pernas, usa o custo do método compatível (Normal 4 PM ou Pesado 5 PM de base), antes dos modificadores; exige dano positivo e teste de resistência. Custo do confronto independente, dificuldade e compatibilidade definitiva por método a definir.
+- Golpe de Continuidade — 1 vez por ciclo de PM: depois de um Pesado crítico que cause dano positivo ou de um Pesado que reduza o alvo a 0 Vida, o próximo Normal com esta arma dentro do mesmo ciclo pode ser executado sem preparo (2 PM de execução, mais a repetição e demais modificadores). Pode visar o mesmo alvo, se ainda for um alvo válido, ou outro ao alcance; é um ataque separado, não automático nem gratuito, e não dispara outra Continuidade.
+
+### Espada grande — Rei
+
+**Bônus de acerto:** +3 · **Custo para alcançar o grau:** 12 PE (35 acumulados)
+
+**Habilidade adquirida neste grau:** +3 de acerto; aumenta o dano; Golpe Devastador permite optar por +1 PM de preparo, −2 no acerto e +2d6 de dano bruto no Pesado.
+
+| Método | Dano | Tipo/origem | Custo total (PM) | Preparo (PM) | Execução (PM) |
+| --- | --- | --- | ---: | ---: | ---: |
+| Normal | 3d10 | Cortante | 4 (2 em Continuidade, 1×/ciclo) | 2 (0 em Continuidade, 1×/ciclo) | 2 |
+| Pesado | 4d10 (+2d6 com Devastador) | Cortante | 5 (6 com Devastador) | 3 (4 com Devastador) | 2 |
+
+**Manobras e defesas disponíveis**
+
+- [[Empurrar]] — compatível desde sem maestria; quando associado a um ataque, usa o custo do método compatível (Normal 4 PM ou Pesado 5 PM de base). Custo de confronto independente e compatibilidade definitiva por método ainda a definir.
+- Aparar e Fintar indisponíveis: a Espada grande não é adequada para Aparar e não possui Ataque Rápido. Esquivar e demais defesas elegíveis seguem as regras gerais.
+- Golpe Consistente — sem custo adicional, 1 vez por ciclo: em um Pesado, rolar novamente um único dado de dano cujo resultado seja 1 ou 2 e manter o novo resultado; aplicar antes da duplicação por crítico e das reduções.
+- [[Derrubar]] — desbloqueada a partir de Avançado; quando vinculada a ataque direcionado às pernas, usa o custo do método compatível (Normal 4 PM ou Pesado 5 PM de base), antes dos modificadores; exige dano positivo e teste de resistência. Custo do confronto independente, dificuldade e compatibilidade definitiva por método a definir.
+- Golpe de Continuidade — 1 vez por ciclo de PM: depois de um Pesado crítico que cause dano positivo ou de um Pesado que reduza o alvo a 0 Vida, o próximo Normal com esta arma dentro do mesmo ciclo pode ser executado sem preparo (2 PM de execução, mais a repetição e demais modificadores). Pode visar o mesmo alvo, se ainda for um alvo válido, ou outro ao alcance; é um ataque separado, não automático nem gratuito, e não dispara outra Continuidade.
+- Golpe Devastador — opção declarada na preparação de um Pesado, antes de o alvo declarar sua defesa e antes da rolagem: +1 PM de preparo (4 de preparo, 2 de execução; total base 6), −2 no acerto e +2d6 de dano bruto. O dano adicional integra o dano do ataque antes de crítico e reduções. Se não escolher a opção, o Pesado custa 5 PM e causa 4d10. Não concede Imparável nem altera defesas.
+
 ## Pendências de balanceamento
 
-Testar Rush Attack, os pares Leve, a progressão de dano da Rapieira (especialmente Normal) e a frequência de Riposta. Os refinamentos de timing e repetição desta técnica são modelos de trabalho. As quatro outras espadas serão preenchidas posteriormente.
+Testar Rush Attack, os pares Leve, a progressão de dano da Rapieira (especialmente Normal) e a frequência de Riposta. Os refinamentos de timing e repetição desta técnica são modelos de trabalho. Testar os bônus condicionais e Controle de Postura da Espada longa e a consistência, continuidade e risco do Golpe Devastador da Espada grande em conjunto com a economia de PM e futuras habilidades de mana. Ver [[Espada longa - alternativas de empunhadura]] para uma possível revisão ofensiva de duas mãos. Cimitarra e Estoque serão preenchidos posteriormente.
