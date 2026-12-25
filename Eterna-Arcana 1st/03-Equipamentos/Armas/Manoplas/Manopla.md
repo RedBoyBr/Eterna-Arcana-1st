@@ -12,9 +12,9 @@
 ## Métodos de ataque por grau de maestria
 
 > [!note] Valores de teste para a beta
-> Progressão por família [[Maestria — Manoplas]], não compra de arma individual. Bônus de acerto totais, não cumulativos; somam-se ao bônus natural do atributo e modificadores aplicáveis. Custos anteriores a repetição, Leve, Guarda Aberta e outros modificadores. Benefícios por ciclo reiniciam com a recuperação de PM. Detalhes da trilha combinada são um protótipo separado, não efeitos automáticos da ficha individual.
+> Progressão por família [[Maestria — Manoplas]], não compra de arma individual. Bônus de acerto totais, não cumulativos; somam-se ao bônus natural do atributo e modificadores aplicáveis. Custos anteriores a repetição, Leve, Guarda Aberta e outros modificadores. Benefícios por ciclo reiniciam com a recuperação de PM. A trilha [[Maestria combinada — Punho e Garra]] acompanha naturalmente o grau da família, sem PE adicional; habilidades exclusivas em Intermediário e Mestre, condicionadas à combinação e em teste.
 
-Especialidade: controle corporal e combate defensivo. Leve e Firme. Agarrar criatura com Normal de 3 PM desde sem maestria; Rápido de 2 PM a partir de Rei. A mão que mantém uma criatura ou arma agarrada está ocupada; não pode atacar nem completar par Leve com essa mão enquanto a mantém agarrada. Anatomia, tamanho, fuga e outros limites ainda em desenvolvimento. Pode combinar com [[Manopla com garras]] na trilha experimental [[Maestria combinada — Punho e Garra]].
+Especialidade: controle corporal e combate defensivo. Leve e Firme. Agarrar criatura com Normal de 3 PM desde sem maestria; Rápido de 2 PM a partir de Rei. A mão que mantém uma criatura ou arma agarrada está ocupada; não pode atacar nem completar par Leve com essa mão enquanto a mantém agarrada. Anatomia, tamanho, fuga e outros limites ainda em desenvolvimento. Pode combinar com [[Manopla com garras]] na trilha [[Maestria combinada — Punho e Garra]] (habilidades em teste).
 
 ### Sem maestria
 
@@ -141,6 +141,6 @@ Especialidade: controle corporal e combate defensivo. Leve e Firme. Agarrar cria
 
 ## Descrição
 
-Especialidade: controle corporal e combate defensivo. Leve e Firme. Agarrar criatura com Normal de 3 PM desde sem maestria; Rápido de 2 PM a partir de Rei. A mão que mantém uma criatura ou arma agarrada está ocupada; não pode atacar nem completar par Leve com essa mão enquanto a mantém agarrada. Anatomia, tamanho, fuga e outros limites ainda em desenvolvimento. Pode combinar com [[Manopla com garras]] na trilha experimental [[Maestria combinada — Punho e Garra]].
+Especialidade: controle corporal e combate defensivo. Leve e Firme. Agarrar criatura com Normal de 3 PM desde sem maestria; Rápido de 2 PM a partir de Rei. A mão que mantém uma criatura ou arma agarrada está ocupada; não pode atacar nem completar par Leve com essa mão enquanto a mantém agarrada. Anatomia, tamanho, fuga e outros limites ainda em desenvolvimento. Pode combinar com [[Manopla com garras]] na trilha [[Maestria combinada — Punho e Garra]] (habilidades em teste).
 
 [[Armas]] · [[Propriedades das armas]] · [[Ataques]] · [[Preparação de ataques]] · [[Manobras de combate]] · [[Tipos e origens de dano]]

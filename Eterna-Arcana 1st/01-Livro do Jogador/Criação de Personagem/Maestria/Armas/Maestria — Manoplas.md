@@ -10,7 +10,7 @@
 ## Caminho de maestria
 
 > [!note] Protótipo de balanceamento
-> As duas armas têm progressões aprovadas para a beta; uma evolução de família desbloqueia benefícios específicos das duas. A trilha combinada está separada, com forma de progressão pendente.
+> As duas armas têm progressões aprovadas para a beta; uma evolução de família desbloqueia benefícios específicos das duas. A trilha combinada acompanha naturalmente o grau da família e não consome PE adicionais; suas habilidades específicas em Intermediário e Mestre ainda são propostas para a beta.
 
 | Grau | Custo para avançar (PE) | Custo acumulado (PE) | Bônus de acerto |
 | --- | ---: | ---: | ---: |
@@ -28,13 +28,13 @@ Bônus de acerto totais, não cumulativos; somam-se ao bônus natural do atribut
 - [[Manopla]] — Agarre Técnico, Golpe de Contenção, Agarrar rápido.
 - [[Manopla com garras]] — Rasgo Alternado e Dilacerar.
 
-Ambas possuem Leve e [[Propriedades das armas#Firme|Firme]]. O par misto possui a proposta separada [[Maestria combinada — Punho e Garra]]; outras combinações não recebem tais benefícios automaticamente.
+Ambas possuem Leve e [[Propriedades das armas#Firme|Firme]]. O par misto desbloqueia naturalmente a trilha [[Maestria combinada — Punho e Garra]]; outras combinações não recebem tais benefícios automaticamente.
 
 [[Maestria]] · [[Armas]]
 
 ## Manopla
 
-Especialidade: controle corporal e combate defensivo. Leve e Firme. Agarrar criatura com Normal de 3 PM desde sem maestria; Rápido de 2 PM a partir de Rei. A mão que mantém uma criatura ou arma agarrada está ocupada; não pode atacar nem completar par Leve com essa mão enquanto a mantém agarrada. Anatomia, tamanho, fuga e outros limites ainda em desenvolvimento. Pode combinar com [[Manopla com garras]] na trilha experimental [[Maestria combinada — Punho e Garra]].
+Especialidade: controle corporal e combate defensivo. Leve e Firme. Agarrar criatura com Normal de 3 PM desde sem maestria; Rápido de 2 PM a partir de Rei. A mão que mantém uma criatura ou arma agarrada está ocupada; não pode atacar nem completar par Leve com essa mão enquanto a mantém agarrada. Anatomia, tamanho, fuga e outros limites ainda em desenvolvimento. Pode combinar com [[Manopla com garras]] na trilha [[Maestria combinada — Punho e Garra]] (habilidades em teste).
 
 ### Manopla — Sem maestria
 
@@ -162,7 +162,7 @@ Especialidade: controle corporal e combate defensivo. Leve e Firme. Agarrar cria
 
 ## Manopla com garras
 
-Especialidade: agressividade e alternância entre dano cortante e perfurante. Leve e Firme. Não permite Agarrar, nem contra criatura nem arma, preservando a especialização da Manopla comum. Pode combinar com [[Manopla]] na trilha experimental [[Maestria combinada — Punho e Garra]].
+Especialidade: agressividade e alternância entre dano cortante e perfurante. Leve e Firme. Não permite Agarrar, nem contra criatura nem arma, preservando a especialização da Manopla comum. Pode combinar com [[Manopla]] na trilha [[Maestria combinada — Punho e Garra]] (habilidades em teste).
 
 ### Manopla com garras — Sem maestria
 

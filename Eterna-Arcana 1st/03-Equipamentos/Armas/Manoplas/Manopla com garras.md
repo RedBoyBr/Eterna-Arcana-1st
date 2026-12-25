@@ -12,9 +12,9 @@
 ## Métodos de ataque por grau de maestria
 
 > [!note] Valores de teste para a beta
-> Progressão por família [[Maestria — Manoplas]], não compra de arma individual. Bônus de acerto totais, não cumulativos; somam-se ao bônus natural do atributo e modificadores aplicáveis. Custos anteriores a repetição, Leve, Guarda Aberta e outros modificadores. Benefícios por ciclo reiniciam com a recuperação de PM. Detalhes da trilha combinada são um protótipo separado, não efeitos automáticos da ficha individual.
+> Progressão por família [[Maestria — Manoplas]], não compra de arma individual. Bônus de acerto totais, não cumulativos; somam-se ao bônus natural do atributo e modificadores aplicáveis. Custos anteriores a repetição, Leve, Guarda Aberta e outros modificadores. Benefícios por ciclo reiniciam com a recuperação de PM. A trilha [[Maestria combinada — Punho e Garra]] acompanha naturalmente o grau da família, sem PE adicional; habilidades exclusivas em Intermediário e Mestre, condicionadas à combinação e em teste.
 
-Especialidade: agressividade e alternância entre dano cortante e perfurante. Leve e Firme. Não permite Agarrar, nem contra criatura nem arma, preservando a especialização da Manopla comum. Pode combinar com [[Manopla]] na trilha experimental [[Maestria combinada — Punho e Garra]].
+Especialidade: agressividade e alternância entre dano cortante e perfurante. Leve e Firme. Não permite Agarrar, nem contra criatura nem arma, preservando a especialização da Manopla comum. Pode combinar com [[Manopla]] na trilha [[Maestria combinada — Punho e Garra]] (habilidades em teste).
 
 ### Sem maestria
 
@@ -135,6 +135,6 @@ Especialidade: agressividade e alternância entre dano cortante e perfurante. Le
 
 ## Descrição
 
-Especialidade: agressividade e alternância entre dano cortante e perfurante. Leve e Firme. Não permite Agarrar, nem contra criatura nem arma, preservando a especialização da Manopla comum. Pode combinar com [[Manopla]] na trilha experimental [[Maestria combinada — Punho e Garra]].
+Especialidade: agressividade e alternância entre dano cortante e perfurante. Leve e Firme. Não permite Agarrar, nem contra criatura nem arma, preservando a especialização da Manopla comum. Pode combinar com [[Manopla]] na trilha [[Maestria combinada — Punho e Garra]] (habilidades em teste).
 
 [[Armas]] · [[Propriedades das armas]] · [[Ataques]] · [[Preparação de ataques]] · [[Manobras de combate]] · [[Tipos e origens de dano]]
