@@ -20,6 +20,6 @@ As regras acordadas, ainda em redação bruta, foram distribuídas em suas respe
 
 - [[Maestria — Adagas]] — primeiro protótipo completo, tabelas por arma e grau, custos e manobras. [[Progressão do personagem#Pontos de Evolução (PE)|Economia de PE]] e [[Maestria#Graus de maestria|custos dos graus]] registrados.
 
-- [[Maestria — Espadas]] — progressões de Espada curta, Rapieira, Espada longa e Espada grande; [[Riposta]] e demais técnicas; testar custos e dados e desenvolver Cimitarra e Estoque.
+- [[Maestria — Espadas]] — progressões das seis espadas (Espada curta, Rapieira, Espada longa, Espada grande, Cimitarra e Estoque); [[Riposta]] e demais técnicas; família preenchida provisoriamente para a beta, testar custos, dados e especializações.
 
 - [[Espada longa - alternativas de empunhadura]] — hipótese não adotada de privilegiar dano com duas mãos; comparar com o bônus condicional de acerto vigente.

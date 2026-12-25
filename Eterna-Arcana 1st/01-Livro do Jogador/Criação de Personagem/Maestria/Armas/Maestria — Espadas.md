@@ -14,7 +14,7 @@
 ## Caminho de maestria
 
 > [!note] Protótipo de balanceamento
-> Espada curta, Rapieira, Espada longa e Espada grande têm progressão aprovada para os primeiros testes. Cimitarra e Estoque ainda serão desenvolvidas. Uma única evolução de família desbloqueia os benefícios específicos das armas aplicáveis; não comprar cada arma separadamente.
+> As seis armas da família têm progressões aprovadas provisoriamente para os primeiros testes da beta. Uma única evolução de família desbloqueia os benefícios específicos das armas aplicáveis; não comprar cada arma separadamente.
 
 | Grau | Custo para avançar (PE) | Custo acumulado (PE) | Bônus de acerto |
 | --- | ---: | ---: | ---: |
@@ -31,13 +31,14 @@ Fintar é ação separada do ataque, com custo próprio. Aparar exige arma compa
 
 ## Especializações
 
-*As quatro armas com progressão de teste estão detalhadas abaixo; Cimitarra e Estoque ainda aguardam desenvolvimento.*
+*As seis armas com progressão de teste estão detalhadas abaixo.*
 
 - [[Rapieira]]: precisão, Fintar, Estocada precisa e Riposta, com progressão detalhada abaixo.
-- [[Estoque]]: eficiência e potencial do ataque pesado de perfuração, exclusivo da arma, sem extensão automática à Rapieira.
+- [[Estoque]]: eficiência do ataque pesado de perfuração, Estocada Profunda e Explorar Brecha, sem extensão automática à Rapieira.
 - [[Espada longa]]: versatilidade ofensiva, Domínio de Empunhadura e Controle de Postura.
 - [[Espada grande]]: golpes consistentes, continuidade ofensiva e dano elevado com risco; não permite Aparar.
-- Benefícios de Cimitarra e Estoque ainda a definir; não presumir os benefícios das demais espadas.
+- [[Cimitarra]]: mobilidade ofensiva, Corte de Avanço e Corte de Passagem.
+- [[Espada curta]]: ataques alternados com duas armas Leves e Rush Attack.
 
 [[Maestria]] · [[Armas]]
 
@@ -487,6 +488,235 @@ Especialidade: potência e continuidade ofensiva. Não possui método Rápido. N
 - Golpe de Continuidade — 1 vez por ciclo de PM: depois de um Pesado crítico que cause dano positivo ou de um Pesado que reduza o alvo a 0 Vida, o próximo Normal com esta arma dentro do mesmo ciclo pode ser executado sem preparo (2 PM de execução, mais a repetição e demais modificadores). Pode visar o mesmo alvo, se ainda for um alvo válido, ou outro ao alcance; é um ataque separado, não automático nem gratuito, e não dispara outra Continuidade.
 - Golpe Devastador — opção declarada na preparação de um Pesado, antes de o alvo declarar sua defesa e antes da rolagem: +1 PM de preparo (4 de preparo, 2 de execução; total base 6), −2 no acerto e +2d6 de dano bruto. O dano adicional integra o dano do ataque antes de crítico e reduções. Se não escolher a opção, o Pesado custa 5 PM e causa 4d10. Não concede Imparável nem altera defesas.
 
+## Cimitarra
+
+Especialidade: mobilidade ofensiva e dano cortante. Conserva Leve e Acuidade; os benefícios não exigem empunhar duas armas e não se duplicam por empunhar duas Cimitarras. Corte de Avanço e Corte de Passagem possuem limites independentes de uma utilização por ciclo de PM.
+
+### Cimitarra — Sem maestria
+
+**Bônus de acerto:** +0
+
+**Habilidade adquirida neste grau:** Nenhuma habilidade de maestria; apenas ataques básicos.
+
+| Método | Dano | Tipo/origem | Custo total (PM) | Preparo (PM) | Execução (PM) |
+| --- | --- | --- | ---: | ---: | ---: |
+| Rápido | 1d6 | Cortante | 2 | 0 | 2 |
+| Normal | 1d8 | Cortante | 3 | 1 | 2 |
+| Pesado | 1d12 | Cortante | 5 | 3 | 2 |
+
+**Manobras e defesas disponíveis**
+
+- Nenhuma manobra compatível desbloqueada; Aparar indisponível. Os demais ataques e defesas gerais seguem suas próprias regras.
+
+### Cimitarra — Iniciante
+
+**Bônus de acerto:** +1 · **Custo para alcançar o grau:** 2 PE (2 acumulados)
+
+**Habilidade adquirida neste grau:** +1 de acerto; desbloqueia Fintar e Aparar.
+
+| Método | Dano | Tipo/origem | Custo total (PM) | Preparo (PM) | Execução (PM) |
+| --- | --- | --- | ---: | ---: | ---: |
+| Rápido | 1d6 | Cortante | 2 | 0 | 2 |
+| Normal | 1d8 | Cortante | 3 | 1 | 2 |
+| Pesado | 1d12 | Cortante | 5 | 3 | 2 |
+
+**Manobras e defesas disponíveis**
+
+- [[Fintar]] — 2 PM de custo próprio, adicional ao Ataque Rápido; aplicar repetição de Fintar conforme modelo em teste.
+- [[Defesa#Aparar|Aparar]] — 2 PM de referência, antes da repetição.
+
+### Cimitarra — Intermediário
+
+**Bônus de acerto:** +1 · **Custo para alcançar o grau:** 5 PE (7 acumulados)
+
+**Habilidade adquirida neste grau:** Corte de Avanço: após entrar no alcance de um inimigo por deslocamento, o Normal contra ele causa +1d4 de dano bruto, uma vez por ciclo de PM. Melhora os dados de dano.
+
+| Método | Dano | Tipo/origem | Custo total (PM) | Preparo (PM) | Execução (PM) |
+| --- | --- | --- | ---: | ---: | ---: |
+| Rápido | 1d8 | Cortante | 2 | 0 | 2 |
+| Normal | 1d10 | Cortante | 3 | 1 | 2 |
+| Pesado | 2d8 | Cortante | 5 | 3 | 2 |
+
+**Manobras e defesas disponíveis**
+
+- [[Fintar]] — 2 PM de custo próprio, adicional ao Ataque Rápido; aplicar repetição de Fintar conforme modelo em teste.
+- [[Defesa#Aparar|Aparar]] — 2 PM de referência, antes da repetição.
+- Corte de Avanço — benefício sem custo adicional, uma vez por ciclo de PM: após entrar no alcance corpo a corpo de um inimigo por uma ação de deslocamento (partindo de fora desse alcance), o Normal imediatamente seguinte contra o mesmo alvo, dentro do ciclo, recebe +1d4 de dano bruto. O deslocamento e o ataque são ações separadas, com seus custos e repetição usuais. O bônus integra o dano bruto antes de crítico e reduções.
+
+### Cimitarra — Avançado
+
+**Bônus de acerto:** +2 · **Custo para alcançar o grau:** 7 PE (14 acumulados)
+
+**Habilidade adquirida neste grau:** +2 de acerto; aumenta o dano e desbloqueia Desarmar.
+
+| Método | Dano | Tipo/origem | Custo total (PM) | Preparo (PM) | Execução (PM) |
+| --- | --- | --- | ---: | ---: | ---: |
+| Rápido | 2d4 | Cortante | 2 | 0 | 2 |
+| Normal | 2d6 | Cortante | 3 | 1 | 2 |
+| Pesado | 3d6 | Cortante | 5 | 3 | 2 |
+
+**Manobras e defesas disponíveis**
+
+- [[Fintar]] — 2 PM de custo próprio, adicional ao Ataque Rápido; aplicar repetição de Fintar conforme modelo em teste.
+- [[Defesa#Aparar|Aparar]] — 2 PM de referência, antes da repetição.
+- Corte de Avanço — benefício sem custo adicional, uma vez por ciclo de PM: após entrar no alcance corpo a corpo de um inimigo por uma ação de deslocamento (partindo de fora desse alcance), o Normal imediatamente seguinte contra o mesmo alvo, dentro do ciclo, recebe +1d4 de dano bruto. O deslocamento e o ataque são ações separadas, com seus custos e repetição usuais. O bônus integra o dano bruto antes de crítico e reduções.
+- [[Desarmar]] — custo do ataque direcionado compatível: Rápido 2 PM, Normal 3 PM, Pesado 5 PM, antes das penalidades; se causar dano positivo ao braço/mão, seguir o teste de resistência da manobra. Compatibilidade definitiva por método e dificuldade a definir.
+
+### Cimitarra — Mestre
+
+**Bônus de acerto:** +2 · **Custo para alcançar o grau:** 9 PE (23 acumulados)
+
+**Habilidade adquirida neste grau:** Corte de Passagem: após causar dano positivo com um Normal, pode realizar deslocamento curto de até 1,5 m sem provocar ataque de oportunidade daquele inimigo, uma vez por ciclo; o deslocamento mantém custo e repetição. Aumenta o dano.
+
+| Método | Dano | Tipo/origem | Custo total (PM) | Preparo (PM) | Execução (PM) |
+| --- | --- | --- | ---: | ---: | ---: |
+| Rápido | 2d4 | Cortante | 2 | 0 | 2 |
+| Normal | 2d8 | Cortante | 3 | 1 | 2 |
+| Pesado | 3d8 | Cortante | 5 | 3 | 2 |
+
+**Manobras e defesas disponíveis**
+
+- [[Fintar]] — 2 PM de custo próprio, adicional ao Ataque Rápido; aplicar repetição de Fintar conforme modelo em teste.
+- [[Defesa#Aparar|Aparar]] — 2 PM de referência, antes da repetição.
+- Corte de Avanço — benefício sem custo adicional, uma vez por ciclo de PM: após entrar no alcance corpo a corpo de um inimigo por uma ação de deslocamento (partindo de fora desse alcance), o Normal imediatamente seguinte contra o mesmo alvo, dentro do ciclo, recebe +1d4 de dano bruto. O deslocamento e o ataque são ações separadas, com seus custos e repetição usuais. O bônus integra o dano bruto antes de crítico e reduções.
+- [[Desarmar]] — custo do ataque direcionado compatível: Rápido 2 PM, Normal 3 PM, Pesado 5 PM, antes das penalidades; se causar dano positivo ao braço/mão, seguir o teste de resistência da manobra. Compatibilidade definitiva por método e dificuldade a definir.
+- Corte de Passagem — uma vez por ciclo de PM, após causar dano positivo com um Normal, pode realizar imediatamente um deslocamento curto de até 1,5 m sem provocar ataque de oportunidade daquele alvo. Paga 1 PM de base, somado à repetição de deslocamento e demais modificadores; conta como nova ação de deslocamento. Não evita ataques de oportunidade de outros inimigos.
+
+### Cimitarra — Rei
+
+**Bônus de acerto:** +3 · **Custo para alcançar o grau:** 12 PE (35 acumulados)
+
+**Habilidade adquirida neste grau:** +3 de acerto; melhora os dados de dano; o adicional de Corte de Avanço passa de +1d4 para +1d8.
+
+| Método | Dano | Tipo/origem | Custo total (PM) | Preparo (PM) | Execução (PM) |
+| --- | --- | --- | ---: | ---: | ---: |
+| Rápido | 2d6 | Cortante | 2 | 0 | 2 |
+| Normal | 3d6 | Cortante | 3 | 1 | 2 |
+| Pesado | 3d10 | Cortante | 5 | 3 | 2 |
+
+**Manobras e defesas disponíveis**
+
+- [[Fintar]] — 2 PM de custo próprio, adicional ao Ataque Rápido; aplicar repetição de Fintar conforme modelo em teste.
+- [[Defesa#Aparar|Aparar]] — 2 PM de referência, antes da repetição.
+- Corte de Avanço — benefício sem custo adicional, uma vez por ciclo de PM: após entrar no alcance corpo a corpo de um inimigo por uma ação de deslocamento (partindo de fora desse alcance), o Normal imediatamente seguinte contra o mesmo alvo, dentro do ciclo, recebe +1d8 de dano bruto. O deslocamento e o ataque são ações separadas, com seus custos e repetição usuais. O bônus integra o dano bruto antes de crítico e reduções.
+- [[Desarmar]] — custo do ataque direcionado compatível: Rápido 2 PM, Normal 3 PM, Pesado 5 PM, antes das penalidades; se causar dano positivo ao braço/mão, seguir o teste de resistência da manobra. Compatibilidade definitiva por método e dificuldade a definir.
+- Corte de Passagem — uma vez por ciclo de PM, após causar dano positivo com um Normal, pode realizar imediatamente um deslocamento curto de até 1,5 m sem provocar ataque de oportunidade daquele alvo. Paga 1 PM de base, somado à repetição de deslocamento e demais modificadores; conta como nova ação de deslocamento. Não evita ataques de oportunidade de outros inimigos.
+
+
+## Estoque
+
+Especialidade: eficiência do Ataque Pesado, perfuração e exploração de vulnerabilidades. Estocada Profunda apresenta dois resultados mutuamente exclusivos, não é uma segunda ação e não altera DA, DP, margem de crítico ou defesas ativas. O mesmo Pesado pode receber Explorar Brecha e Estocada Profunda quando cumprir condições diferentes; cada benefício mantém seu próprio limite por ciclo (interpretação de trabalho para a beta).
+
+### Estoque — Sem maestria
+
+**Bônus de acerto:** +0
+
+**Habilidade adquirida neste grau:** Nenhuma habilidade de maestria; apenas ataques básicos.
+
+| Método | Dano | Tipo/origem | Custo total (PM) | Preparo (PM) | Execução (PM) |
+| --- | --- | --- | ---: | ---: | ---: |
+| Rápido | 1d4 | Perfurante | 2 | 0 | 2 |
+| Normal | 1d10 | Perfurante | 3 | 1 | 2 |
+| Pesado | 2d6 | Perfurante | 4 | 2 | 2 |
+
+**Manobras e defesas disponíveis**
+
+- Nenhuma manobra compatível desbloqueada; Aparar indisponível. Os demais ataques e defesas gerais seguem suas próprias regras.
+
+### Estoque — Iniciante
+
+**Bônus de acerto:** +1 · **Custo para alcançar o grau:** 2 PE (2 acumulados)
+
+**Habilidade adquirida neste grau:** +1 de acerto; desbloqueia Fintar e Aparar.
+
+| Método | Dano | Tipo/origem | Custo total (PM) | Preparo (PM) | Execução (PM) |
+| --- | --- | --- | ---: | ---: | ---: |
+| Rápido | 1d4 | Perfurante | 2 | 0 | 2 |
+| Normal | 1d10 | Perfurante | 3 | 1 | 2 |
+| Pesado | 2d6 | Perfurante | 4 | 2 | 2 |
+
+**Manobras e defesas disponíveis**
+
+- [[Fintar]] — 2 PM de custo próprio, adicional ao Ataque Rápido; aplicar repetição de Fintar conforme modelo em teste.
+- [[Defesa#Aparar|Aparar]] — 2 PM de referência, antes da repetição.
+
+### Estoque — Intermediário
+
+**Bônus de acerto:** +1 · **Custo para alcançar o grau:** 5 PE (7 acumulados)
+
+**Habilidade adquirida neste grau:** Estocada Profunda: uma vez por ciclo, um Pesado que efetivamente cause dano recebe +1d4 de dano bruto se superar a DP, ou ignora 10 pontos percentuais de redução passiva se não a superar. Melhora os dados de dano.
+
+| Método | Dano | Tipo/origem | Custo total (PM) | Preparo (PM) | Execução (PM) |
+| --- | --- | --- | ---: | ---: | ---: |
+| Rápido | 1d6 | Perfurante | 2 | 0 | 2 |
+| Normal | 2d6 | Perfurante | 3 | 1 | 2 |
+| Pesado | 2d8 | Perfurante | 4 | 2 | 2 |
+
+**Manobras e defesas disponíveis**
+
+- [[Fintar]] — 2 PM de custo próprio, adicional ao Ataque Rápido; aplicar repetição de Fintar conforme modelo em teste.
+- [[Defesa#Aparar|Aparar]] — 2 PM de referência, antes da repetição.
+- Estocada Profunda — benefício sem custo adicional, uma vez por ciclo de PM, no Pesado: se o ataque superar a DP efetiva e causar dano positivo, acrescentar +1d4 ao dano bruto antes de crítico e reduções; se alcançar a DA, não superar a DP efetiva e causar dano positivo após a proteção, ignorar 10 pontos percentuais da redução passiva aplicável, até o mínimo de 0%. Os efeitos são mutuamente exclusivos. Se o dano sem Estocada Profunda for inteiramente anulado (abaixo da DA, defesa ativa bem-sucedida que anule o dano, escudo que absorva tudo ou proteção passiva de 100%), não concede benefício nem contorna a anulação. Não reduz DA, DP, Resistência do escudo ou rolagens defensivas; não altera a margem de crítico. Usar as regras gerais de arredondamento do dano final.
+
+### Estoque — Avançado
+
+**Bônus de acerto:** +2 · **Custo para alcançar o grau:** 7 PE (14 acumulados)
+
+**Habilidade adquirida neste grau:** +2 de acerto; aumenta o dano e desbloqueia Desarmar.
+
+| Método | Dano | Tipo/origem | Custo total (PM) | Preparo (PM) | Execução (PM) |
+| --- | --- | --- | ---: | ---: | ---: |
+| Rápido | 1d8 | Perfurante | 2 | 0 | 2 |
+| Normal | 2d6 | Perfurante | 3 | 1 | 2 |
+| Pesado | 3d6 | Perfurante | 4 | 2 | 2 |
+
+**Manobras e defesas disponíveis**
+
+- [[Fintar]] — 2 PM de custo próprio, adicional ao Ataque Rápido; aplicar repetição de Fintar conforme modelo em teste.
+- [[Defesa#Aparar|Aparar]] — 2 PM de referência, antes da repetição.
+- Estocada Profunda — benefício sem custo adicional, uma vez por ciclo de PM, no Pesado: se o ataque superar a DP efetiva e causar dano positivo, acrescentar +1d4 ao dano bruto antes de crítico e reduções; se alcançar a DA, não superar a DP efetiva e causar dano positivo após a proteção, ignorar 10 pontos percentuais da redução passiva aplicável, até o mínimo de 0%. Os efeitos são mutuamente exclusivos. Se o dano sem Estocada Profunda for inteiramente anulado (abaixo da DA, defesa ativa bem-sucedida que anule o dano, escudo que absorva tudo ou proteção passiva de 100%), não concede benefício nem contorna a anulação. Não reduz DA, DP, Resistência do escudo ou rolagens defensivas; não altera a margem de crítico. Usar as regras gerais de arredondamento do dano final.
+- [[Desarmar]] — custo do ataque direcionado compatível: Rápido 2 PM, Normal 3 PM, Pesado 4 PM, antes das penalidades; se causar dano positivo ao braço/mão, seguir o teste de resistência da manobra. Compatibilidade definitiva por método e dificuldade a definir.
+
+### Estoque — Mestre
+
+**Bônus de acerto:** +2 · **Custo para alcançar o grau:** 9 PE (23 acumulados)
+
+**Habilidade adquirida neste grau:** Explorar Brecha: uma vez por ciclo, acrescenta +1d6 de dano bruto ao Pesado contra alvo que já esteja com Guarda Aberta. Melhora os dados de dano.
+
+| Método | Dano | Tipo/origem | Custo total (PM) | Preparo (PM) | Execução (PM) |
+| --- | --- | --- | ---: | ---: | ---: |
+| Rápido | 2d4 | Perfurante | 2 | 0 | 2 |
+| Normal | 2d8 | Perfurante | 3 | 1 | 2 |
+| Pesado | 3d8 | Perfurante | 4 | 2 | 2 |
+
+**Manobras e defesas disponíveis**
+
+- [[Fintar]] — 2 PM de custo próprio, adicional ao Ataque Rápido; aplicar repetição de Fintar conforme modelo em teste.
+- [[Defesa#Aparar|Aparar]] — 2 PM de referência, antes da repetição.
+- Estocada Profunda — benefício sem custo adicional, uma vez por ciclo de PM, no Pesado: se o ataque superar a DP efetiva e causar dano positivo, acrescentar +1d4 ao dano bruto antes de crítico e reduções; se alcançar a DA, não superar a DP efetiva e causar dano positivo após a proteção, ignorar 10 pontos percentuais da redução passiva aplicável, até o mínimo de 0%. Os efeitos são mutuamente exclusivos. Se o dano sem Estocada Profunda for inteiramente anulado (abaixo da DA, defesa ativa bem-sucedida que anule o dano, escudo que absorva tudo ou proteção passiva de 100%), não concede benefício nem contorna a anulação. Não reduz DA, DP, Resistência do escudo ou rolagens defensivas; não altera a margem de crítico. Usar as regras gerais de arredondamento do dano final.
+- [[Desarmar]] — custo do ataque direcionado compatível: Rápido 2 PM, Normal 3 PM, Pesado 4 PM, antes das penalidades; se causar dano positivo ao braço/mão, seguir o teste de resistência da manobra. Compatibilidade definitiva por método e dificuldade a definir.
+- Explorar Brecha — benefício sem custo adicional, uma vez por ciclo de PM: no Pesado contra alvo que já esteja com [[Guarda Aberta]] na declaração do ataque, acrescentar +1d6 ao dano bruto antes de crítico e reduções. Pode ser combinado com Estocada Profunda se ambos os benefícios estiverem disponíveis e cumprirem suas condições; cada um tem seu limite próprio (modelo de teste).
+
+### Estoque — Rei
+
+**Bônus de acerto:** +3 · **Custo para alcançar o grau:** 12 PE (35 acumulados)
+
+**Habilidade adquirida neste grau:** +3 de acerto; melhora os dados de dano; Estocada Profunda aprimorada concede +1d8 no caso de superar a DP ou ignora 25 pontos percentuais da redução passiva se não a superar. O limite de uma utilização por ciclo permanece.
+
+| Método | Dano | Tipo/origem | Custo total (PM) | Preparo (PM) | Execução (PM) |
+| --- | --- | --- | ---: | ---: | ---: |
+| Rápido | 2d4 | Perfurante | 2 | 0 | 2 |
+| Normal | 3d6 | Perfurante | 3 | 1 | 2 |
+| Pesado | 3d10 | Perfurante | 4 | 2 | 2 |
+
+**Manobras e defesas disponíveis**
+
+- [[Fintar]] — 2 PM de custo próprio, adicional ao Ataque Rápido; aplicar repetição de Fintar conforme modelo em teste.
+- [[Defesa#Aparar|Aparar]] — 2 PM de referência, antes da repetição.
+- Estocada Profunda aprimorada — benefício sem custo adicional, uma vez por ciclo de PM, no Pesado: se o ataque superar a DP efetiva e causar dano positivo, acrescentar +1d8 ao dano bruto antes de crítico e reduções; se alcançar a DA, não superar a DP efetiva e causar dano positivo após a proteção, ignorar 25 pontos percentuais da redução passiva aplicável, até o mínimo de 0%. Os efeitos são mutuamente exclusivos. Se o dano sem Estocada Profunda for inteiramente anulado (abaixo da DA, defesa ativa bem-sucedida que anule o dano, escudo que absorva tudo ou proteção passiva de 100%), não concede benefício nem contorna a anulação. Não reduz DA, DP, Resistência do escudo ou rolagens defensivas; não altera a margem de crítico. Usar as regras gerais de arredondamento do dano final.
+- [[Desarmar]] — custo do ataque direcionado compatível: Rápido 2 PM, Normal 3 PM, Pesado 4 PM, antes das penalidades; se causar dano positivo ao braço/mão, seguir o teste de resistência da manobra. Compatibilidade definitiva por método e dificuldade a definir.
+- Explorar Brecha — benefício sem custo adicional, uma vez por ciclo de PM: no Pesado contra alvo que já esteja com [[Guarda Aberta]] na declaração do ataque, acrescentar +1d6 ao dano bruto antes de crítico e reduções. Pode ser combinado com Estocada Profunda se ambos os benefícios estiverem disponíveis e cumprirem suas condições; cada um tem seu limite próprio (modelo de teste).
+
 ## Pendências de balanceamento
 
-Testar Rush Attack, os pares Leve, a progressão de dano da Rapieira (especialmente Normal) e a frequência de Riposta. Os refinamentos de timing e repetição desta técnica são modelos de trabalho. Testar os bônus condicionais e Controle de Postura da Espada longa e a consistência, continuidade e risco do Golpe Devastador da Espada grande em conjunto com a economia de PM e futuras habilidades de mana. Ver [[Espada longa - alternativas de empunhadura]] para uma possível revisão ofensiva de duas mãos. Cimitarra e Estoque serão preenchidos posteriormente.
+Testar Rush Attack, os pares Leve, a progressão de dano da Rapieira (especialmente Normal) e a frequência de Riposta. Os refinamentos de timing e repetição desta técnica são modelos de trabalho. Testar os bônus condicionais e Controle de Postura da Espada longa e a consistência, continuidade e risco do Golpe Devastador da Espada grande em conjunto com a economia de PM e futuras habilidades de mana. Ver [[Espada longa - alternativas de empunhadura]] para uma possível revisão ofensiva de duas mãos. Testar Corte de Avanço e Corte de Passagem diante da economia de deslocamento e das reações; testar a frequência, dano e redução passiva de Estocada Profunda e a interação com Explorar Brecha. Comparar as seis especializações na beta, incluindo inimigos com níveis variados de proteção e uso de defesas ativas. As progressões estão preenchidas, mas os números e condições são provisórios.

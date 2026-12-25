@@ -126,7 +126,7 @@ Fintar requer maestria Iniciante na arma compatível, à semelhança de Aparar.
 
 ## Desenvolvimento de Espadas
 
-Modelo de teste aprovado para [[Espada curta]] e [[Rapieira]]: progressão individual reproduzida em [[Maestria — Espadas]] e nas fichas. Rapieira sem maestria: Rápido 1d6 (2 PM) e Normal 1d10 (3 PM); o Normal evolui até 3d8 em Rei. A revisão substitui a configuração anterior de Rápido 1d4 e Normal 1d8. Rapieira técnica, com Riposta a partir de Intermediário e Estocada precisa em Mestre. Espada curta: combos Leve, Rush Attack em Mestre. Vamos testar os valores; Espada longa e Espada grande foram desenvolvidas na atualização abaixo, restando Cimitarra e Estoque.
+Modelo de teste aprovado para [[Espada curta]] e [[Rapieira]]: progressão individual reproduzida em [[Maestria — Espadas]] e nas fichas. Rapieira sem maestria: Rápido 1d6 (2 PM) e Normal 1d10 (3 PM); o Normal evolui até 3d8 em Rei. A revisão substitui a configuração anterior de Rápido 1d4 e Normal 1d8. Rapieira técnica, com Riposta a partir de Intermediário e Estocada precisa em Mestre. Espada curta: combos Leve, Rush Attack em Mestre. Vamos testar os valores; Espada longa e Espada grande foram desenvolvidas na atualização abaixo, e Cimitarra e Estoque foram desenvolvidas na atualização posterior.
 
 Fintar é ação separada do ataque (custo próprio adicional), e o primeiro Rápido com desconto de Adaga é individual por arma; ver [[Fintar]] e [[Maestria — Adagas]].
 
@@ -134,4 +134,10 @@ Fintar é ação separada do ataque (custo próprio adicional), e o primeiro Rá
 
 - [[Espada longa]]: Domínio de Empunhadura (Intermediário: +1 de acerto no Normal com uma mão ou Pesado com duas; Rei estende ao Rápido/Normal com uma mão e Normal/Pesado com duas), Desarmar em Avançado e Controle de Postura em Mestre. Transição Fluida descartada. A possibilidade de favorecer dano com duas mãos, ainda não adotada, está em [[Espada longa - alternativas de empunhadura]].
 - [[Espada grande]]: sem Rápido, Fintar ou Aparar, mesmo em Rei; Empurrar é compatível de início. Golpe Consistente em Intermediário, Derrubar em Avançado, Golpe de Continuidade em Mestre e Golpe Devastador em Rei. Não possui Imparável: outras armas compatíveis ainda podem aparar seus golpes.
-- Tabelas completas por grau, com dados, custos, preparo, execução e manobras, estão nas fichas e em [[Maestria — Espadas]]. Valores provisórios para testes; não modificar as outras espadas até desenvolver suas especializações.
+- Tabelas completas por grau, com dados, custos, preparo, execução e manobras, estão nas fichas e em [[Maestria — Espadas]]. Valores provisórios para testes.
+
+## Cimitarra e Estoque — progressões para a beta
+
+- [[Cimitarra]]: mobilidade ofensiva. Iniciante desbloqueia Fintar e Aparar; Corte de Avanço em Intermediário adiciona +1d4 de dano ao Normal após entrar no alcance do alvo por deslocamento (uma vez por ciclo), passa a +1d8 em Rei; Desarmar em Avançado; Corte de Passagem em Mestre permite deslocamento curto pago após Normal com dano, sem ataque de oportunidade daquele alvo, uma vez por ciclo. Leve e Acuidade mantidas.
+- [[Estoque]]: eficiência do Pesado de perfuração. Iniciante desbloqueia Fintar e Aparar; Estocada Profunda em Intermediário acrescenta +1d4 de dano bruto ao Pesado que supera a DP ou ignora 10 pontos percentuais da redução passiva quando não a supera, se o golpe causar dano, uma vez por ciclo. Rei eleva os valores a +1d8 ou 25 pontos percentuais sem remover o limite. Não altera DA, DP ou margens de crítico, não contorna anulação completa. Desarmar em Avançado; Explorar Brecha em Mestre (Pesado contra alvo já com Guarda Aberta, +1d6 de dano bruto, uma vez por ciclo). Substitui a proposta de Penetração exclusivamente percentual.
+- As seis armas da família [[Maestria — Espadas]] possuem tabelas por grau sincronizadas com suas fichas. Danos, PM e efeitos aprovados provisoriamente para a beta; reavaliar com armaduras, escudos, reações e futuras habilidades de mana. Interpretações de timing e acúmulo descritas nas fichas são modelos de teste, não novas definições globais.
