@@ -25,3 +25,5 @@ As regras acordadas, ainda em redação bruta, foram distribuídas em suas respe
 - [[Espada longa - alternativas de empunhadura]] — hipótese não adotada de privilegiar dano com duas mãos; comparar com o bônus condicional de acerto vigente.
 
 - [[Maestria — Machados]] — três machados documentados para a beta, incluindo arremessos, [[Enganchar]], Varredura e Fúria Controlada.
+
+- [[Maestria — Maças]] — duas armas documentadas para a beta, controle de posicionamento, Sentinela, impacto sobre PM e Derrubar.

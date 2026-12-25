@@ -38,6 +38,8 @@ Sair do alcance de ataque de um inimigo permite que ele utilize uma reação de 
 - O custo base é o mesmo do método convencional. Ataques anteriores no próprio turno não aumentam o custo de um ataque de oportunidade: apenas outros ataques de oportunidade no ciclo aplicam a penalidade cumulativa de +1 PM.
 - Continuam aplicáveis quaisquer penalidades próprias da condição/equipamento, como Guarda Aberta.
 
+- Sentinela da [[Maça de uma mão]] (Mestre): um Normal de oportunidade que cause dano positivo interrompe aquele deslocamento, antes de o alvo sair do alcance. Ver ficha para o modelo de timing, custos e repetição. Não cria reação contra deslocamentos que não a provocam.
+
 Exemplo: um método de custo base 3 PM utilizado como ataque de oportunidade custa 3 PM na primeira reação, 4 PM na segunda, ainda que a criatura já tenha atacado durante seu turno.
 
 > A definir: terreno, corrida, momento preciso da reação, alcance específico das armas, deslocamentos forçados e limites adicionais das reações. Os valores de PM e custos serão testados em combate.
