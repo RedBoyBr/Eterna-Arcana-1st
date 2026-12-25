@@ -1,8 +1,8 @@
 # Manobras de combate
 
-As seis manobras básicas são Fintar, Derrubar, Empurrar, Desarmar, Agarrar e Mirar. A preparação de ataques continua sendo uma regra separada. As compatibilidades são definidas na ficha de cada arma, que pode exigir métodos de ataque, propriedades ou maestrias específicos. A família de maestria não garante acesso a todas as manobras nem transfere automaticamente benefícios exclusivos de uma arma a outra. As manobras vinculadas a ataques compartilham o contador de repetição dos ataques convencionais, ou o de oportunidade caso a manobra seja permitida nessa reação. Uma manobra marcada na ficha como “requer maestria (grau a definir)” é uma técnica avançada, cuja disponibilidade depende do grau correspondente naquela família. Outras manobras podem ser básicas; a ausência da marca não dispensa os requisitos da própria manobra. Os graus exatos serão definidos nos caminhos de [[Maestria]]. Uma espada normalmente não permite Agarrar, enquanto chicotes e manoplas podem permitir.
+As seis manobras básicas são Fintar, Derrubar, Empurrar, Desarmar, Agarrar e Mirar. A preparação de ataques continua sendo uma regra separada. As compatibilidades são definidas na ficha de cada arma, que pode exigir métodos de ataque, propriedades ou maestrias específicos. A família de maestria não garante acesso a todas as manobras nem transfere automaticamente benefícios exclusivos de uma arma a outra. As manobras vinculadas a ataques compartilham o contador de repetição dos ataques convencionais, ou o de oportunidade caso a manobra seja permitida nessa reação. Fintar contabiliza-se separadamente (contador próprio em teste), e Riposta é um novo ataque convencional mesmo fora do turno. Uma manobra marcada na ficha como “requer maestria (grau a definir)” é uma técnica avançada, cuja disponibilidade depende do grau correspondente naquela família. Outras manobras podem ser básicas; a ausência da marca não dispensa os requisitos da própria manobra. Os graus exatos serão definidos nos caminhos de [[Maestria]]. Uma espada normalmente não permite Agarrar, enquanto chicotes e manoplas podem permitir.
 
-As manobras vinculadas a ataques têm o mesmo custo em PM do método correspondente, sem cobrar uma segunda ação separada de manobra além do ataque. Aplicam-se as regras de repetição e penalidades. Mirar modifica o custo do disparo em +1 PM; situações que usam uma defesa ativa ou um confronto sem ataque precisam ter seus custos especificados, sem criar valores não definidos.
+As manobras vinculadas a ataques normalmente têm o mesmo custo em PM do método correspondente, sem cobrar uma ação separada além do ataque, salvo as exceções expressas. [[Fintar]] é uma ação separada com custo próprio adicional ao Rápido, e [[Riposta]] é um novo ataque após Aparar bem-sucedido. Aplicam-se as regras de repetição e penalidades. Mirar modifica o custo do disparo em +1 PM; situações que usam uma defesa ativa ou um confronto sem ataque precisam ter seus custos especificados, sem criar valores não definidos.
 
 ## Manobras
 
@@ -12,6 +12,10 @@ As manobras vinculadas a ataques têm o mesmo custo em PM do método corresponde
 - [[Desarmar]]
 - [[Agarrar]]
 - [[Mirar]]
+
+## Manobras específicas de maestria
+
+- [[Riposta]] — exclusiva da Rapieira, desbloqueada no Intermediário. Permite Ataque Rápido após Aparar bem-sucedido; custo e limites em sua nota.
 
 ## Proteções específicas
 

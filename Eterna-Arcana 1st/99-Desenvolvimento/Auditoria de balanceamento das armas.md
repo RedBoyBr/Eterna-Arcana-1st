@@ -156,3 +156,7 @@ A semelhança de dano não é suficiente para agrupar. A regra de trabalho é fa
 ## Migração de atributos
 
 As comparações e os requisitos numéricos documentados nas tabelas de auditoria anteriores são históricos (escala 0–20). Os 50 requisitos vigentes estão nas fichas de armas, agora na escala 0–30, convertidos proporcionalmente e arredondados para cima. A migração não altera danos, custos ou propriedades auditadas.
+
+## Ajuste posterior — Rapieira
+
+A configuração usada nesta auditoria é histórica. Rapieira sem maestria volta a ter Normal 1d10 e recebe Rápido 1d6, com os mesmos custos 3/2 PM, respectivamente. A maestria técnica foi desenvolvida com Riposta e Estocada precisa; avaliar novamente a comparação com Espada curta e Estoque, inclusive o benefício de Leve e a ausência de Pesado na Rapieira. Ver [[Maestria — Espadas]].

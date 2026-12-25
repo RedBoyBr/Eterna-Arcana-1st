@@ -22,7 +22,7 @@ Em [[Ataques direcionados]], a DA é a da região escolhida: armadura principal 
 
 Esquivar, defender e aparar são ações que podem ser realizadas fora do próprio turno, mediante o gasto de PM disponíveis. O defensor realiza um teste disputado com o atacante. A defesa ativa não substitui a DA nem é somada à DP.
 
-- Só é permitido realizar **uma tentativa de defesa ativa por ataque**. A escolha da defesa (ou de não reagir) acontece assim que o ataque é declarado, antes da rolagem. Depois de conhecer a defesa, o atacante pode mudar para uma contra-defesa compatível, mas não cancelar seu ataque. Modelo de trabalho: os PM da reação já comprometida são gastos mesmo se o ataque errar a DA.
+- Só é permitido realizar **uma tentativa de defesa ativa por ataque**. A escolha da defesa (ou de não reagir) acontece assim que o ataque é declarado, antes da rolagem. Depois de conhecer a defesa, o atacante pode executar uma contra-defesa compatível, mas não cancelar seu ataque. Fintar constitui ação adicional, com custo próprio. Modelo de trabalho: os PM da reação já comprometida são gastos mesmo se o ataque errar a DA.
 - Ataques Pesados de armas com [[Propriedades das armas#Imparável|Imparável]] não admitem Aparar; a restrição é conhecida na declaração do ataque. Defender contra esses golpes reduz 1 ponto a menos de dano, e Esquivar funciona normalmente.
 - Esquivar e aparar com sucesso anulam o dano ao personagem. Defender com sucesso reduz o dano em um valor fixo determinado pelo escudo, podendo anulá-lo.
 - Uma defesa ativa malsucedida causa [[Guarda Aberta]], inclusive para o ataque que causou a falha. A proteção passiva continua atuando, com a penalidade da condição.

@@ -6,7 +6,7 @@ Exemplos: Furtividade contra Percepção, Atletismo contra Atletismo, Enganaçã
 
 No combate:
 
-- O atacante declara o ataque; o defensor escolhe a defesa antes da rolagem. O atacante pode optar por contra-defesa compatível sem interromper o ataque. O ataque precisa atingir a DA do alvo para causar dano; a DA não é uma rolagem disputada.
+- O atacante declara o ataque; o defensor escolhe a defesa antes da rolagem. O atacante pode optar por contra-defesa compatível sem interromper o ataque; Fintar é uma ação separada e paga seu próprio custo além do ataque. O ataque precisa atingir a DA do alvo para causar dano; a DA não é uma rolagem disputada.
 - Para reagir, o defensor precisa possuir PM e decidir gastá-los na defesa ativa correspondente. Aparar não é elegível contra Ataque Pesado [[Propriedades das armas#Imparável|Imparável]]; Defender bem-sucedido usa Resistência efetiva do escudo reduzida em 1 (mínimo 0). Realiza uma rolagem disputada contra o ataque.
 - Se o golpe atingir a DA e o alvo não quiser reagir, não possuir PM suficientes ou não puder usar a defesa ativa, utiliza-se a Defesa Passiva (DP) da armadura, vestimenta ou proteção natural, sem rolagem de defesa nem gasto de PM.
 - Esquivar ou aparar com sucesso anula o dano; Defender com sucesso concede a redução fixa da resistência do escudo, podendo anular o dano. Em caso de falha, aplica-se a defesa passiva com as consequências da [[Guarda Aberta]]. A margem crítica ofensiva usa a DP efetiva como referência, mesmo quando houver defesa ativa.

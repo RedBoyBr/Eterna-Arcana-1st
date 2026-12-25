@@ -19,3 +19,5 @@ As regras acordadas, ainda em redação bruta, foram distribuídas em suas respe
 - [[Atributos]] — escala vigente de 0–30, valor neutro 15; requisitos de armas e armaduras recalibrados. Custos de progressão ainda a testar em [[Progressão e economia de melhorias]].
 
 - [[Maestria — Adagas]] — primeiro protótipo completo, tabelas por arma e grau, custos e manobras. [[Progressão do personagem#Pontos de Evolução (PE)|Economia de PE]] e [[Maestria#Graus de maestria|custos dos graus]] registrados.
+
+- [[Maestria — Espadas]] — progressões da Espada curta e Rapieira; [[Riposta]] e demais técnicas; testar custos e dados e desenvolver as outras quatro armas.

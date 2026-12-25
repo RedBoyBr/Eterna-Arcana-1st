@@ -27,8 +27,8 @@ O jogador investe uma vez no caminho compartilhado de Adagas; cada arma passa a 
 
 - As fichas de [[Adaga]] e [[Punhal de aparo]] também apresentam essas mesmas tabelas e habilidades separadas por grau para consulta direta. Manter as versões sincronizadas quando algum valor mudar; os custos de PE pertencem à família, não a cada arma individual.
 - As tabelas seguem o modelo das fichas de armas: Método, Dano, Tipo/origem, Custo total, Preparo e Execução em PM. Os valores são antes de repetição, Leve, Guarda Aberta ou outros modificadores.
-- Um ciclo de PM começa com a recuperação no início do turno e inclui reações até o próximo turno. Benefícios de primeiro uso ou de uma vez por ciclo não acumulam créditos entre turnos e não são duplicados por empunhar duas cópias da arma. Aplicar a redução de base antes das penalidades; nunca usar o desconto de Intermediário da Adaga sobre o novo custo base de Rei.
-- Fintar usa o custo do Rápido, inclusive sua redução aplicável, sem custo de ataque separado. Aparar é defesa ativa, não método de ataque: custo base de referência 2 PM. Não é permitido contra Imparável.
+- Um ciclo de PM começa com a recuperação no início do turno e inclui reações até o próximo turno. Benefícios de primeiro uso ou de uma vez por ciclo não acumulam créditos entre turnos. Cada Adaga individual possui seu próprio primeiro Rápido com desconto do Intermediário ao Mestre; demais benefícios de uma vez por ciclo não se duplicam por duas cópias. Aplicar a redução de base antes das penalidades; nunca usar o desconto de Intermediário da Adaga sobre o novo custo base de Rei.
+- Fintar é ação separada do ataque, paga custo próprio adicional; sua referência é o custo base do Rápido sem desconto do primeiro ataque, e possui repetição própria em teste. Aparar é defesa ativa, não método de ataque: custo base de referência 2 PM. Não é permitido contra Imparável.
 - Desarmar pelo Punhal exige o método de ataque compatível e o teste descrito em [[Desarmar]]. As tabelas indicam os custos dos métodos Rápido/Normal quando aplicáveis, não criam uma ação independente de desarmar nem definem a dificuldade da resistência. Confronto de Força só se a arma já estiver agarrada.
 - As melhorias de dano são fixadas pela tabela de cada grau. Em alguns graus o avanço está na técnica ou nos PM, em vez de aumentar os dados; a preferência por progressão de dano a cada grau pode motivar futuros ajustes.
 
@@ -40,7 +40,7 @@ Rapidez, economia de PM e progressão de dano ofensivo. Ficha básica: [[Adaga]]
 | --- | --- | --- | ---: | --- |
 | Sem maestria | 1d4 | 1d6 | +0 | — |
 | Iniciante | 1d4 | 1d6 | +1 | Aparar e Fintar |
-| Intermediário | 1d6 | 1d8 | +1 | Primeiro Rápido do ciclo −1 PM |
+| Intermediário | 1d6 | 1d8 | +1 | Primeiro Rápido de cada Adaga no ciclo −1 PM |
 | Avançado | 2d4 | 2d6 | +2 | Aumento de dano |
 | Mestre | 2d4 | 2d6 | +2 | Uma falha comum ao Fintar não abre a guarda, 1×/ciclo |
 | Rei | 2d6 | 3d6 | +3 | Rápido com custo base 1 PM |
@@ -73,23 +73,23 @@ Rapidez, economia de PM e progressão de dano ofensivo. Ficha básica: [[Adaga]]
 
 **Manobras e defesas disponíveis**
 
-- [[Fintar]] — 2 PM (custo do Rápido).
+- [[Fintar]] — 2 PM de custo próprio, adicional ao Rápido.
 - [[Defesa#Aparar|Aparar]] — 2 PM de referência antes de repetição.
 
 ### Adaga — Intermediário
 
 **Bônus de acerto:** +1 · **Custo para alcançar o grau:** 5 PE (7 acumulados)
 
-**Habilidade adquirida neste grau:** Rápido passa a 1d6, Normal a 1d8; o primeiro Rápido do ciclo custa 1 PM a menos.
+**Habilidade adquirida neste grau:** Rápido passa a 1d6, Normal a 1d8; o primeiro Rápido de cada Adaga individual no ciclo custa 1 PM a menos.
 
 | Método | Dano | Tipo/origem | Custo total (PM) | Preparo (PM) | Execução (PM) |
 | --- | --- | --- | ---: | ---: | ---: |
-| Rápido | 1d6 | Perfurante/Cortante | 2 (1 no primeiro Rápido do ciclo) | 0 | 2 (1 no primeiro Rápido do ciclo) |
+| Rápido | 1d6 | Perfurante/Cortante | 2 (1 no primeiro Rápido de cada Adaga no ciclo) | 0 | 2 (1 no primeiro Rápido de cada Adaga no ciclo) |
 | Normal | 1d8 | Perfurante/Cortante | 3 | 1 | 2 |
 
 **Manobras e defesas disponíveis**
 
-- [[Fintar]] — 2 (1 no primeiro Rápido do ciclo) PM (custo do Rápido).
+- [[Fintar]] — 2 PM de custo próprio, adicional ao Rápido; não recebe nem consome o desconto individual.
 - [[Defesa#Aparar|Aparar]] — 2 PM de referência antes de repetição.
 
 ### Adaga — Avançado
@@ -100,12 +100,12 @@ Rapidez, economia de PM e progressão de dano ofensivo. Ficha básica: [[Adaga]]
 
 | Método | Dano | Tipo/origem | Custo total (PM) | Preparo (PM) | Execução (PM) |
 | --- | --- | --- | ---: | ---: | ---: |
-| Rápido | 2d4 | Perfurante/Cortante | 2 (1 no primeiro Rápido do ciclo) | 0 | 2 (1 no primeiro Rápido do ciclo) |
+| Rápido | 2d4 | Perfurante/Cortante | 2 (1 no primeiro Rápido de cada Adaga no ciclo) | 0 | 2 (1 no primeiro Rápido de cada Adaga no ciclo) |
 | Normal | 2d6 | Perfurante/Cortante | 3 | 1 | 2 |
 
 **Manobras e defesas disponíveis**
 
-- [[Fintar]] — 2 (1 no primeiro Rápido do ciclo) PM (custo do Rápido).
+- [[Fintar]] — 2 PM de custo próprio, adicional ao Rápido; não recebe nem consome o desconto individual.
 - [[Defesa#Aparar|Aparar]] — 2 PM de referência antes de repetição.
 
 ### Adaga — Mestre
@@ -116,12 +116,12 @@ Rapidez, economia de PM e progressão de dano ofensivo. Ficha básica: [[Adaga]]
 
 | Método | Dano | Tipo/origem | Custo total (PM) | Preparo (PM) | Execução (PM) |
 | --- | --- | --- | ---: | ---: | ---: |
-| Rápido | 2d4 | Perfurante/Cortante | 2 (1 no primeiro Rápido do ciclo) | 0 | 2 (1 no primeiro Rápido do ciclo) |
+| Rápido | 2d4 | Perfurante/Cortante | 2 (1 no primeiro Rápido de cada Adaga no ciclo) | 0 | 2 (1 no primeiro Rápido de cada Adaga no ciclo) |
 | Normal | 2d6 | Perfurante/Cortante | 3 | 1 | 2 |
 
 **Manobras e defesas disponíveis**
 
-- [[Fintar]] — 2 (1 no primeiro Rápido do ciclo) PM (custo do Rápido). Uma vez por ciclo, uma falha comum ao Fintar não causa Guarda Aberta; a falha crítica segue as regras normais.
+- [[Fintar]] — 2 PM de custo próprio, adicional ao Rápido; não recebe nem consome o desconto individual. Uma vez por ciclo, uma falha comum ao Fintar não causa Guarda Aberta; a falha crítica segue as regras normais.
 - [[Defesa#Aparar|Aparar]] — 2 PM de referência antes de repetição.
 
 ### Adaga — Rei
@@ -137,7 +137,7 @@ Rapidez, economia de PM e progressão de dano ofensivo. Ficha básica: [[Adaga]]
 
 **Manobras e defesas disponíveis**
 
-- [[Fintar]] — 1 PM (custo do Rápido). Uma vez por ciclo, uma falha comum ao Fintar não causa Guarda Aberta; a falha crítica segue as regras normais.
+- [[Fintar]] — 1 PM de custo próprio, adicional ao Rápido (referência do grau Rei). Uma vez por ciclo, uma falha comum ao Fintar não causa Guarda Aberta; a falha crítica segue as regras normais.
 - [[Defesa#Aparar|Aparar]] — 2 PM de referência antes de repetição.
 
 O Rápido passa a ter custo base permanente 1 PM (Preparo 0, Execução 1); substitui o desconto do Intermediário, sem criar ataques gratuitos.
@@ -183,7 +183,7 @@ Defesa ativa, técnica e desarmamento; menor progressão ofensiva. Ficha básica
 
 **Manobras e defesas disponíveis**
 
-- [[Fintar]] — 2 PM (custo do Rápido).
+- [[Fintar]] — 2 PM de custo próprio, adicional ao Rápido.
 - [[Defesa#Aparar|Aparar]] — 2 PM de referência antes de repetição.
 
 ### Punhal de aparo — Intermediário
@@ -199,7 +199,7 @@ Defesa ativa, técnica e desarmamento; menor progressão ofensiva. Ficha básica
 
 **Manobras e defesas disponíveis**
 
-- [[Fintar]] — 2 PM (custo do Rápido).
+- [[Fintar]] — 2 PM de custo próprio, adicional ao Rápido.
 - [[Defesa#Aparar|Aparar]] — 2 PM (1 PM no primeiro Aparar com Punhal do ciclo) de referência antes de repetição.
 - [[Desarmar]] — custo do ataque direcionado compatível: 2 PM se Rápido ou 3 PM se Normal, antes dos modificadores de repetição. A mão sofre −3 na rolagem de ataque; o braço sofre −2. O alvo realiza a resistência de Destreza prevista na manobra quando houver dano positivo; a dificuldade permanece a definir. A compatibilidade exata por método ainda será confirmada.
 
@@ -216,7 +216,7 @@ Defesa ativa, técnica e desarmamento; menor progressão ofensiva. Ficha básica
 
 **Manobras e defesas disponíveis**
 
-- [[Fintar]] — 2 PM (custo do Rápido).
+- [[Fintar]] — 2 PM de custo próprio, adicional ao Rápido.
 - [[Defesa#Aparar|Aparar]] — 2 PM (1 PM no primeiro Aparar com Punhal do ciclo) de referência antes de repetição.
 - [[Desarmar]] — custo do ataque direcionado compatível: 2 PM se Rápido ou 3 PM se Normal, antes dos modificadores de repetição. A mão sofre −2 (benefício deste grau) na rolagem de ataque; o braço sofre −2. O alvo realiza a resistência de Destreza prevista na manobra quando houver dano positivo; a dificuldade permanece a definir. A compatibilidade exata por método ainda será confirmada.
 
@@ -233,7 +233,7 @@ Defesa ativa, técnica e desarmamento; menor progressão ofensiva. Ficha básica
 
 **Manobras e defesas disponíveis**
 
-- [[Fintar]] — 2 PM (custo do Rápido).
+- [[Fintar]] — 2 PM de custo próprio, adicional ao Rápido.
 - [[Defesa#Aparar|Aparar]] — 2 PM (1 PM no primeiro Aparar com Punhal do ciclo) de referência antes de repetição. +1 na primeira rolagem de Aparar com Punhal do ciclo.
 - [[Desarmar]] — custo do ataque direcionado compatível: 2 PM se Rápido ou 3 PM se Normal, antes dos modificadores de repetição. A mão sofre −2 (benefício deste grau) na rolagem de ataque; o braço sofre −2. O alvo realiza a resistência de Destreza prevista na manobra quando houver dano positivo; a dificuldade permanece a definir. A compatibilidade exata por método ainda será confirmada.
 
@@ -250,7 +250,7 @@ Defesa ativa, técnica e desarmamento; menor progressão ofensiva. Ficha básica
 
 **Manobras e defesas disponíveis**
 
-- [[Fintar]] — 2 PM (custo do Rápido).
+- [[Fintar]] — 2 PM de custo próprio, adicional ao Rápido.
 - [[Defesa#Aparar|Aparar]] — 2 PM (1 PM no primeiro Aparar com Punhal do ciclo) de referência antes de repetição. +1 na primeira rolagem de Aparar com Punhal do ciclo. Uma vez por ciclo, pode repetir uma rolagem malsucedida de Aparar. Como interpretação de teste, é a mesma tentativa comprometida, sem novo custo, aceitando o segundo resultado; aplicar Guarda Aberta se essa tentativa terminar em falha.
 - [[Desarmar]] — custo do ataque direcionado compatível: 2 PM se Rápido ou 3 PM se Normal, antes dos modificadores de repetição. A mão sofre −2 (benefício deste grau) na rolagem de ataque; o braço sofre −2. O alvo realiza a resistência de Destreza prevista na manobra quando houver dano positivo; a dificuldade permanece a definir. A compatibilidade exata por método ainda será confirmada.
 
@@ -259,3 +259,7 @@ Defesa ativa, técnica e desarmamento; menor progressão ofensiva. Ficha básica
 A possibilidade de técnicas de sequência de ataques (rush attack) fica para graus avançados quando pertinente, sem aumento automático de dano por turno. O Punhal conserva identidade defensiva. Testar os dados de dano, críticos, custos de Rápido com Leve, Aparar e Fintar e as habilidades futuras de classe; as técnicas de Mana de Guerreiro serão desenvolvidas pelo autor em etapa própria.
 
 [[Maestria]] · [[Armas]] · [[Ataques]] · [[Movimento]] · [[Propriedades das armas]] · [[Manobras de combate]]
+
+## Ajustes posteriores
+
+O desconto do primeiro Rápido é individual por Adaga, conforme decisão do autor; duas adagas distintas empunhadas podem obter seus respectivos descontos, sem zerar o contador compartilhado de repetição. Testar eventual troca/arremesso de múltiplas adagas no mesmo ciclo. Fintar passa a ser ação separada com custo adicional; o desconto que pertence ao método Rápido não se transfere automaticamente à manobra.

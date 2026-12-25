@@ -123,3 +123,9 @@ Com a adoção de atributos 0–30 e valor neutro 15, todos os requisitos das 50
 Decisão do autor: determinados Ataques Pesados não podem ser aparados; um Defender bem-sucedido reduz 1 ponto a menos de dano (Resistência efetiva mínima 0). Aplicação inicial para teste: [[Martelo de guerra]], [[Machado grande]], [[Maça de duas mãos]] e [[Mangual de duas mãos]], devido ao impacto dos golpes. Outros métodos dessas armas mantêm as defesas normais; Espada grande, Pique, Alabarda e demais armas não adquirem Imparável automaticamente. A escolha das fichas é experimental e pode ser revisada. Não modificar dano ou PM. Ver [[Propriedades das armas#Imparável]].
 
 Fintar requer maestria Iniciante na arma compatível, à semelhança de Aparar.
+
+## Desenvolvimento de Espadas
+
+Modelo de teste aprovado para [[Espada curta]] e [[Rapieira]]: progressão individual reproduzida em [[Maestria — Espadas]] e nas fichas. Rapieira sem maestria: Rápido 1d6 (2 PM) e Normal 1d10 (3 PM); o Normal evolui até 3d8 em Rei. A revisão substitui a configuração anterior de Rápido 1d4 e Normal 1d8. Rapieira técnica, com Riposta a partir de Intermediário e Estocada precisa em Mestre. Espada curta: combos Leve, Rush Attack em Mestre. Vamos testar os valores e preservar as outras quatro espadas até definir suas maestrias.
+
+Fintar é ação separada do ataque (custo próprio adicional), e o primeiro Rápido com desconto de Adaga é individual por arma; ver [[Fintar]] e [[Maestria — Adagas]].

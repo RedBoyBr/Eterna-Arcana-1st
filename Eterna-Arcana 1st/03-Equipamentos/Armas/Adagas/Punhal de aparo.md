@@ -12,7 +12,7 @@
 ## Métodos de ataque por grau de maestria
 
 > [!note] Valores de teste
-> A progressão é compartilhada pela família [[Maestria — Adagas]]; não há compra separada de grau para esta arma. Consulte o grau que possui: as tabelas abaixo já incluem o dano e os custos pertinentes, sem somar novamente os dados de graus anteriores. Os bônus de acerto são totais e não cumulativos entre graus. **Os custos de PM são antes de repetição, Leve, Guarda Aberta e demais modificadores.** Benefícios de primeiro uso ou de uma vez por ciclo não são duplicados por empunhar duas cópias da arma. Fintar paga o custo do Rápido e Aparar continua indisponível contra Ataques Pesados Imparáveis. O ciclo de PM reinicia na recuperação no começo do turno.
+> A progressão é compartilhada pela família [[Maestria — Adagas]]; não há compra separada de grau para esta arma. Consulte o grau que possui: as tabelas abaixo já incluem o dano e os custos pertinentes, sem somar novamente os dados de graus anteriores. Os bônus de acerto são totais e não cumulativos entre graus. **Os custos de PM são antes de repetição, Leve, Guarda Aberta e demais modificadores.** Benefícios de primeiro uso ou de uma vez por ciclo normalmente não se duplicam por duas cópias; exceção: cada Adaga individual possui seu próprio primeiro Rápido com desconto do Intermediário ao Mestre. Fintar é uma ação separada, paga custo próprio adicional ao Rápido, e Aparar continua indisponível contra Ataques Pesados Imparáveis. O ciclo de PM reinicia na recuperação no começo do turno.
 
 ### Sem maestria
 
@@ -42,7 +42,7 @@
 
 **Manobras e defesas disponíveis**
 
-- [[Fintar]] — 2 PM (custo do Rápido).
+- [[Fintar]] — 2 PM de custo próprio, adicional ao Rápido.
 - [[Defesa#Aparar|Aparar]] — 2 PM de referência antes de repetição.
 
 ### Intermediário
@@ -58,7 +58,7 @@
 
 **Manobras e defesas disponíveis**
 
-- [[Fintar]] — 2 PM (custo do Rápido).
+- [[Fintar]] — 2 PM de custo próprio, adicional ao Rápido.
 - [[Defesa#Aparar|Aparar]] — 2 PM (1 PM no primeiro Aparar com Punhal do ciclo) de referência antes de repetição.
 - [[Desarmar]] — custo do ataque direcionado compatível: 2 PM se Rápido ou 3 PM se Normal, antes dos modificadores de repetição. A mão sofre −3 na rolagem de ataque; o braço sofre −2. O alvo realiza a resistência de Destreza prevista na manobra quando houver dano positivo; a dificuldade permanece a definir. A compatibilidade exata por método ainda será confirmada.
 
@@ -75,7 +75,7 @@
 
 **Manobras e defesas disponíveis**
 
-- [[Fintar]] — 2 PM (custo do Rápido).
+- [[Fintar]] — 2 PM de custo próprio, adicional ao Rápido.
 - [[Defesa#Aparar|Aparar]] — 2 PM (1 PM no primeiro Aparar com Punhal do ciclo) de referência antes de repetição.
 - [[Desarmar]] — custo do ataque direcionado compatível: 2 PM se Rápido ou 3 PM se Normal, antes dos modificadores de repetição. A mão sofre −2 (benefício deste grau) na rolagem de ataque; o braço sofre −2. O alvo realiza a resistência de Destreza prevista na manobra quando houver dano positivo; a dificuldade permanece a definir. A compatibilidade exata por método ainda será confirmada.
 
@@ -92,7 +92,7 @@
 
 **Manobras e defesas disponíveis**
 
-- [[Fintar]] — 2 PM (custo do Rápido).
+- [[Fintar]] — 2 PM de custo próprio, adicional ao Rápido.
 - [[Defesa#Aparar|Aparar]] — 2 PM (1 PM no primeiro Aparar com Punhal do ciclo) de referência antes de repetição. +1 na primeira rolagem de Aparar com Punhal do ciclo.
 - [[Desarmar]] — custo do ataque direcionado compatível: 2 PM se Rápido ou 3 PM se Normal, antes dos modificadores de repetição. A mão sofre −2 (benefício deste grau) na rolagem de ataque; o braço sofre −2. O alvo realiza a resistência de Destreza prevista na manobra quando houver dano positivo; a dificuldade permanece a definir. A compatibilidade exata por método ainda será confirmada.
 
@@ -109,7 +109,7 @@
 
 **Manobras e defesas disponíveis**
 
-- [[Fintar]] — 2 PM (custo do Rápido).
+- [[Fintar]] — 2 PM de custo próprio, adicional ao Rápido.
 - [[Defesa#Aparar|Aparar]] — 2 PM (1 PM no primeiro Aparar com Punhal do ciclo) de referência antes de repetição. +1 na primeira rolagem de Aparar com Punhal do ciclo. Uma vez por ciclo, pode repetir uma rolagem malsucedida de Aparar. Como interpretação de teste, é a mesma tentativa comprometida, sem novo custo, aceitando o segundo resultado; aplicar Guarda Aberta se essa tentativa terminar em falha.
 - [[Desarmar]] — custo do ataque direcionado compatível: 2 PM se Rápido ou 3 PM se Normal, antes dos modificadores de repetição. A mão sofre −2 (benefício deste grau) na rolagem de ataque; o braço sofre −2. O alvo realiza a resistência de Destreza prevista na manobra quando houver dano positivo; a dificuldade permanece a definir. A compatibilidade exata por método ainda será confirmada.
 
