@@ -67,3 +67,8 @@ Cada família tem uma nota própria para registrar seu caminho, graus e especial
 - [[Maestria — Leques]]
 
 [[Atributos]] · [[Progressão do personagem]] · [[Equipamentos]] · [[Movimento]] · [[Ataques]] · [[Defesa]] · [[Progressão e economia de melhorias]]
+
+
+## Maestrias combinadas
+
+O autor propôs caminhos de maestria de combinações específicas de equipamentos, ativos quando a combinação exigida está efetivamente equipada e utilizável. A primeira trilha experimental é [[Maestria combinada — Punho e Garra]], uma Manopla comum e uma com garras, uma em cada mão. Ver [[Maestrias combinadas]] para o modelo proposto, requisitos de ativação e pendência de aquisição (PE, grau e interação entre famílias). Não são novas famílias de armas, não duplicam automaticamente bônus de acerto, e seus benefícios não são automaticamente transferidos a combinações diferentes.

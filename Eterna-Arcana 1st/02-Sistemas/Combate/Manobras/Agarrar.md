@@ -8,6 +8,12 @@ O alvo pode resistir usando Força ou Destreza, conforme a situação. A definir
 
 [[Tridente]] permite Prender Arma a partir de Intermediário: tentativa adicional após Aparar bem-sucedido com duas mãos. Custo, teste e Desarme Imediato estão na ficha. É uma implementação específica para teste; não define automaticamente escape, duração, limitações gerais da arma agarrada ou custos das outras armas.
 
+## Especialização da Manopla
+
+[[Manopla]] permite Agarrar criatura por confronto no lugar do ataque Normal (3 PM; Rápido 2 PM em Rei) sem dano, e a partir de Intermediário Agarre Técnico acrescenta +1 ao confronto e permite a tentativa de agarrar arma após Aparar por 1 PM extra. A mão que mantém o agarre está ocupada; não pode atacar nem alternar ataques com ela para obter Leve. [[Manopla com garras]] não permite Agarrar. A trilha experimental [[Maestria combinada — Punho e Garra]] explora essa combinação. O alvo pode resistir sem PM neste modelo específico; manter escape, tamanho e anatomia em aberto. Não presume Agarrar membros ou armas naturais como armas empunhadas.
+
+[[Anatomia e tamanho no combate]] — observar a viabilidade do agarre e o efeito funcional em criaturas não humanoides; regras gerais de tamanho e escape a definir.
+
 ## Referências
 
 [[Manobras de combate]] · [[Ataques]] · [[Defesa]] · [[Testes disputados]] · [[Ataques direcionados]] · [[Armaduras]] · [[Desarmar]]

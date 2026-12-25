@@ -31,3 +31,7 @@ As regras acordadas, ainda em redação bruta, foram distribuídas em suas respe
 - [[Maestria — Martelos]] — quatro armas documentadas; Rápidos/Normais, cadência, arremesso, suporte por marca e Impacto Colossal por preparo entre turnos. Testar eficiência e pico de dano na beta.
 
 - [[Maestria — Lanças]] — sete armas documentadas, reações de entrada, arremessos, controle de posição, preparo defensivo, prender armas e investidas; montarias e alguns arremessos ainda pendentes.
+
+- [[Maestria — Manoplas]] — duas armas documentadas; Firme, Agarrar, controle e cortes/perfuração.
+- [[Maestrias combinadas]] · [[Maestria combinada — Punho e Garra]] — trilhas por combinação de equipamentos (protótipo; aquisição e PE pendentes).
+- [[Anatomia e tamanho no combate]] — diretriz para feras e criaturas não humanoides, viabilidade de manobras e testes da beta.
