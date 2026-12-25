@@ -23,3 +23,5 @@ As regras acordadas, ainda em redação bruta, foram distribuídas em suas respe
 - [[Maestria — Espadas]] — progressões das seis espadas (Espada curta, Rapieira, Espada longa, Espada grande, Cimitarra e Estoque); [[Riposta]] e demais técnicas; família preenchida provisoriamente para a beta, testar custos, dados e especializações.
 
 - [[Espada longa - alternativas de empunhadura]] — hipótese não adotada de privilegiar dano com duas mãos; comparar com o bônus condicional de acerto vigente.
+
+- [[Maestria — Machados]] — três machados documentados para a beta, incluindo arremessos, [[Enganchar]], Varredura e Fúria Controlada.

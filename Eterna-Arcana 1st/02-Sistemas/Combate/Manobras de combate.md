@@ -17,6 +17,8 @@ As manobras vinculadas a ataques normalmente têm o mesmo custo em PM do método
 
 - [[Riposta]] — exclusiva da Rapieira, desbloqueada no Intermediário. Permite Ataque Rápido após Aparar bem-sucedido; custo e limites em sua nota.
 
+- [[Enganchar]] — exclusiva do Machado de batalha a partir de Intermediário; confronto de Força que substitui um Normal para abrir a guarda, sem dano; custo, repetição e resolução em sua nota.
+
 ## Proteções específicas
 
 As [[Peças complementares de armadura]] podem influenciar determinadas manobras. Exemplos de propriedades possíveis: manoplas reforçadas resistem a Desarmar; botas especiais resistem a Empurrar; a proteção contra Derrubar pode pertencer à armadura principal, que cobre as pernas. Grevas independentes ficam para uma etapa futura de modularidade integral. Esses efeitos dependem da ficha do equipamento, não são universais.
