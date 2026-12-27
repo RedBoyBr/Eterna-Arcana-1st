@@ -22,6 +22,8 @@ Valores adotados como referência inicial de teste, inspirados na granularidade 
 
 Exemplo: um cavaleiro com placas (DA 8, DP 13) sem elmo usa sua DA e DP naturais (DA de referência 5–6, DP 8) contra ataque direcionado à cabeça, que continua sujeito a −4 na rolagem. Não há crítico automático por localização.
 
+As regiões acima são referências para anatomias humanoides, não uma lista obrigatória para toda criatura. Não presumir que feras, criaturas quadrúpedes, aladas, amorfas ou outras possuam as mesmas regiões, armas ou condições de movimento. Usar a anatomia e equipamentos da criatura para determinar se a ação faz sentido; equivalências e modificadores específicos ficam em [[Anatomia e tamanho no combate]].
+
 A definir: modificadores por tamanho e anatomia, criaturas sem certas regiões, interações de peças específicas e dificuldades dos testes de resistência. A cabeça é apenas uma localização de trabalho; efeitos particulares serão definidos nas habilidades e equipamentos, sem multiplicador de dano universal.
 
 [[Ataques]] · [[Manobras de combate]] · [[Defesa]] · [[Armaduras]] · [[Testes disputados]]

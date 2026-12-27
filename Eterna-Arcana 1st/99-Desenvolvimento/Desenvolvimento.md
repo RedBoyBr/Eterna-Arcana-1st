@@ -17,3 +17,24 @@ As regras acordadas, ainda em redação bruta, foram distribuídas em suas respe
 
 - [[Peças complementares de armadura]] — catálogo de cabeça, mãos e pés; fichas iniciais e defesa localizada, proteção psíquica dos elmos. Modularidade integral fica para depois dos testes.
 - [[Atributos]] — escala vigente de 0–30, valor neutro 15; requisitos de armas e armaduras recalibrados. Custos de progressão ainda a testar em [[Progressão e economia de melhorias]].
+
+- [[Maestria — Adagas]] — primeiro protótipo completo, tabelas por arma e grau, custos e manobras. [[Progressão do personagem#Pontos de Evolução (PE)|Economia de PE]] e [[Maestria#Graus de maestria|custos dos graus]] registrados.
+
+- [[Maestria — Espadas]] — progressões das seis espadas (Espada curta, Rapieira, Espada longa, Espada grande, Cimitarra e Estoque); [[Riposta]] e demais técnicas; família preenchida provisoriamente para a beta, testar custos, dados e especializações.
+
+- [[Espada longa - alternativas de empunhadura]] — hipótese não adotada de privilegiar dano com duas mãos; comparar com o bônus condicional de acerto vigente.
+
+- [[Maestria — Machados]] — três machados documentados para a beta, incluindo arremessos, [[Enganchar]], Varredura e Fúria Controlada.
+
+- [[Maestria — Maças]] — duas armas documentadas para a beta, controle de posicionamento, Sentinela, impacto sobre PM e Derrubar.
+
+- [[Maestria — Martelos]] — quatro armas documentadas; Rápidos/Normais, cadência, arremesso, suporte por marca e Impacto Colossal por preparo entre turnos. Testar eficiência e pico de dano na beta.
+
+- [[Maestria — Lanças]] — sete armas documentadas, reações de entrada, arremessos, controle de posição, preparo defensivo, prender armas e investidas; montarias e alguns arremessos ainda pendentes.
+
+- [[Maestria — Manoplas]] — duas armas documentadas; Firme, Agarrar, controle e cortes/perfuração.
+- [[Maestrias combinadas]] · [[Maestria combinada — Punho e Garra]] — aquisição automática sem PE extra, duas habilidades em Intermediário e Mestre; efeitos específicos de Punho e Garra em teste.
+- [[Anatomia e tamanho no combate]] — diretriz para feras e criaturas não humanoides, viabilidade de manobras e testes da beta.
+- [[Maestria — Bastões]] — três armas documentadas para a beta; interrupção ofensiva, controle de alcance e proteção de aliados. Contra-ritmo revisado; Leve confirmado sem alterações.
+- [[Maestria — Chicotes]] — uma arma documentada para a beta; controle à distância, Enlaçar e Desarmar.
+- [[Modelo de ficha de arma]] — padrão universal de apresentação das fichas e das progressões de maestria.

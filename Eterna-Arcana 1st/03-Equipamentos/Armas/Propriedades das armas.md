@@ -16,6 +16,7 @@ Propriedades existem quando acrescentam uma regra ao equipamento. Alcance, empun
 | Arremessável | Permite uso por arremesso. Alcance, método e custo dependem da ficha. |
 | Munição | Exige munição apropriada ao disparar; consumir uma unidade por disparo é a referência de trabalho. |
 | Recarga Mágica (X Mana) | Armas rúnicas consomem X pontos de Mana a cada disparo, conforme a ficha. Não é pagamento por várias cargas. |
+| Firme | Impede que o usuário seja desarmado desta arma pela manobra Desarmar. |
 | Armado | O estado armado/preparado não é perdido por falta de concentração nem por ataques físicos; exceção à perda de preparo por dano. Outros efeitos ou perda física da arma ainda precisam de confirmação. |
 
 Pesada, Longa, Duas mãos, Versátil e Perfurante deixam de ser propriedades: continuam descritos, conforme o caso, pelo tamanho, alcance, empunhadura, requisitos, métodos disponíveis ou tipo de dano. Armas sem método Rápido continuam sem ele. Ágil, Recarregável e Rúnica eram possibilidades em desenvolvimento e ficam reservadas para revisão apenas se acrescentarem regra própria; funcionamento por runas e custos de preparo existentes são preservados nas respectivas fichas.
@@ -57,6 +58,10 @@ Representa ataques pesados de determinadas armas cuja força ou impacto impede q
 ## Desequilibrada
 
 A Guarda Aberta é aplicada ao usuário **após** a resolução do método Pesado, independentemente do resultado. Não constitui uma segunda penalidade de reposicionamento além da própria condição. Ataca com maior potencial de dano e assume o risco defensivo e o custo adicional nas ações seguintes aplicáveis. Benefícios específicos de maestria poderão evitar a consequência após o desbloqueio exigido. Não se presume que toda arma de duas mãos ou todo ataque pesado seja Desequilibrado.
+
+## Firme
+
+A arma permanece firmemente equipada: a manobra [[Desarmar]] não pode removê-la, seja por ataque direcionado ou confronto de Força depois de Agarrar. Aplica-se à arma que possui Firme, não às demais armas ou equipamentos usados pela mesma criatura. Não implica imunidade a Agarrar, dano, condições, destruição ou perda de preparo; não se confunde com Armado. A aplicação inicial é nas duas Manoplas; outras armas podem receber a propriedade quando apropriado. Casos excepcionais de perda física de equipamento ainda precisam de definição.
 
 ## Preparação interrompida
 

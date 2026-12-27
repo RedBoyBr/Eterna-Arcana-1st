@@ -11,7 +11,7 @@ Os Pontos de Movimento representam a disponibilidade de uma criatura para realiz
 
 ## Custos e repetição
 
-A cada repetição da mesma ação no ciclo de PM (incluindo fora do turno), acrescenta-se cumulativamente 1 PM ao seu custo. Exemplo: uma ação de custo base 3 custa 3, 4, 5 PM em repetições consecutivas. Os contadores de ataques convencionais e ataques de oportunidade são separados; Esquivar, Defender, Aparar e deslocamento também têm contadores próprios. Os dois tipos de deslocamento comum compartilham o contador. A Esquiva conta como defesa e não como deslocamento comum.
+A cada repetição da mesma ação no ciclo de PM (incluindo fora do turno), acrescenta-se cumulativamente 1 PM ao seu custo. Exemplo: uma ação de custo base 3 custa 3, 4, 5 PM em repetições consecutivas. Os contadores de ataques convencionais e ataques de oportunidade são separados; Esquivar, Defender, Aparar e deslocamento também têm contadores próprios. Fintar, como ação separada, usa contador próprio (interpretação de teste); Riposta usa o contador de ataques convencionais, não o de oportunidade. Os dois tipos de deslocamento comum compartilham o contador. A Esquiva conta como defesa e não como deslocamento comum.
 
 **Todos os ataques convencionais compartilham o mesmo contador de repetição.** A penalidade é por ataque, não pelo método, arma, alvo ou manobra vinculada ao ataque. Alternar entre Rápido, Normal e Pesado ou trocar de arma não reinicia a contagem. Exemplo: Rápido (2 PM), Normal (3 PM) e Pesado (4 PM) custam, nessa sequência, 2, 4 e 6 PM, totalizando 12 PM. A propriedade [[Propriedades das armas#Leve|Leve]] é a exceção: dois ataques convencionais alternados com duas armas Leves elegíveis formam um par que compartilha o mesmo acréscimo de repetição, sem reiniciar o contador. Ataques isolados continuam aumentando o acréscimo a cada ataque; cada par válido o aumenta uma vez. Ataques de oportunidade conservam seu contador independente, compartilhado entre os métodos Normal e Rápido; aplicação de Leve às reações ainda em estudo.
 
@@ -37,6 +37,10 @@ Sair do alcance de ataque de um inimigo permite que ele utilize uma reação de 
 - Apenas os métodos Normal e Rápido são permitidos, conforme a arma.
 - O custo base é o mesmo do método convencional. Ataques anteriores no próprio turno não aumentam o custo de um ataque de oportunidade: apenas outros ataques de oportunidade no ciclo aplicam a penalidade cumulativa de +1 PM.
 - Continuam aplicáveis quaisquer penalidades próprias da condição/equipamento, como Guarda Aberta.
+
+- Sentinela da [[Maça de uma mão]] (Mestre): um Normal de oportunidade que cause dano positivo interrompe aquele deslocamento, antes de o alvo sair do alcance. Ver ficha para o modelo de timing, custos e repetição. Não cria reação contra deslocamentos que não a provocam.
+
+- Exceções por maestria para entrada voluntária no alcance: [[Lança de uma mão]] (Guarda de Alcance/Interceptar) e [[Pique]] (Pique Firmado/Bloqueio de Avanço). Custos, preparo, limites e interrupção do deslocamento estão nas fichas; não são regras universais. Contador de oportunidade permanece separado.
 
 Exemplo: um método de custo base 3 PM utilizado como ataque de oportunidade custa 3 PM na primeira reação, 4 PM na segunda, ainda que a criatura já tenha atacado durante seu turno.
 
