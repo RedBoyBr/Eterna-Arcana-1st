@@ -40,3 +40,4 @@ As regras acordadas, ainda em redação bruta, foram distribuídas em suas respe
 - [[Modelo de ficha de arma]] — padrão universal de apresentação das fichas e das progressões de maestria.
 
 - [[Posturas de combate - proposta]] — experimento da Corrente de combate e possibilidades de aplicação futura a outras armas; não constitui regra geral.
+- [[Maestria — Manguais]] — duas armas documentadas para a beta; Golpe Controlado e Golpe Comprometedor, Trajetória Enganosa e Impacto Livre. Testar precisão, pressão sobre PM e defesas, danos e anatomias variadas.

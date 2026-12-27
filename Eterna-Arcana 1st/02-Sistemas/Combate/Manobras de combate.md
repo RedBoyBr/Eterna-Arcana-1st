@@ -23,6 +23,10 @@ As manobras vinculadas a ataques normalmente têm o mesmo custo em PM do método
 
 - **Aprisionamento** — exclusivo da [[Corrente de combate]] a partir de Intermediário; após Aparar bem-sucedido contra ataque em postura Estendida, pode tentar agarrar a arma do adversário mediante confronto separado, por 1 PM adicional. Ver ficha para custos, limites e libertação.
 
+- **Golpe Controlado / Golpe Comprometedor** — exclusivos do [[Mangual]]; redução da penalidade de ataque direcionado a extremidades em troca de dano e, em Mestre, escolha entre PM adicionais ou penalidade de resistência à manobra. Graus, custos e limites na ficha.
+
+- **Trajetória Enganosa / Impacto Livre** — exclusivos do [[Mangual de duas mãos]]; escolha antes da rolagem conforme a declaração de Defesa Ativa, com sacrifício de acerto ou maximização de um dado de Pesado. Graus e limites na ficha.
+
 ## Proteções específicas
 
 As [[Peças complementares de armadura]] podem influenciar determinadas manobras. Exemplos de propriedades possíveis: manoplas reforçadas resistem a Desarmar; botas especiais resistem a Empurrar; a proteção contra Derrubar pode pertencer à armadura principal, que cobre as pernas. Grevas independentes ficam para uma etapa futura de modularidade integral. Esses efeitos dependem da ficha do equipamento, não são universais.

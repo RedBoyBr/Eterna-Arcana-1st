@@ -17,6 +17,10 @@ A partir de Avançado, [[Chicote]] pode enlaçar uma arma empunhada antes de ten
 
 A partir de Avançado, [[Corrente de combate]] pode tentar Desarmar uma arma já presa por Aprisionamento (Intermediário), mediante confronto de Força por 3 PM de base. A condição da arma presa não é desarme automático; Firme impede a manobra.
 
+## Especialização dos Manguais
+
+[[Mangual]] e [[Mangual de duas mãos]] desbloqueiam Desarmar por ataque direcionado em Avançado. No Mangual de uma mão, Golpe Controlado pode reduzir a penalidade de localização em troca de metade do dano bruto; em Mestre, Golpe Comprometedor permite ao alvo pagar 2 PM para evitar −2 no teste de resistência, uma vez por ciclo. Firme mantém a proteção contra desarme. Ver fichas; não altera a regra geral.
+
 ## Referências
 
 [[Manobras de combate]] · [[Ataques]] · [[Defesa]] · [[Testes disputados]] · [[Ataques direcionados]] · [[Armaduras]] · [[Agarrar]]

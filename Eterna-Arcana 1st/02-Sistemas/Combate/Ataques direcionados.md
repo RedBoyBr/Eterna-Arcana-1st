@@ -24,6 +24,8 @@ Exemplo: um cavaleiro com placas (DA 8, DP 13) sem elmo usa sua DA e DP naturais
 
 As regiões acima são referências para anatomias humanoides, não uma lista obrigatória para toda criatura. Não presumir que feras, criaturas quadrúpedes, aladas, amorfas ou outras possuam as mesmas regiões, armas ou condições de movimento. Usar a anatomia e equipamentos da criatura para determinar se a ação faz sentido; equivalências e modificadores específicos ficam em [[Anatomia e tamanho no combate]].
 
+O [[Mangual]] permite Golpe Controlado a partir de Intermediário: reduzir a penalidade de localização de extremidades em 1 ponto (2 em Mestre), sacrificando metade do dano bruto. A escolha ocorre antes da defesa e da rolagem; não se aplica à cabeça. A técnica é exclusiva da arma; ver ficha para métodos e limites.
+
 A definir: modificadores por tamanho e anatomia, criaturas sem certas regiões, interações de peças específicas e dificuldades dos testes de resistência. A cabeça é apenas uma localização de trabalho; efeitos particulares serão definidos nas habilidades e equipamentos, sem multiplicador de dano universal.
 
 [[Ataques]] · [[Manobras de combate]] · [[Defesa]] · [[Armaduras]] · [[Testes disputados]]
