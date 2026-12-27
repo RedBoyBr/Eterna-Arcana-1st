@@ -27,6 +27,10 @@ As manobras vinculadas a ataques normalmente têm o mesmo custo em PM do método
 
 - **Trajetória Enganosa / Impacto Livre** — exclusivos do [[Mangual de duas mãos]]; escolha antes da rolagem conforme a declaração de Defesa Ativa, com sacrifício de acerto ou maximização de um dado de Pesado. Graus e limites na ficha.
 
+- **Ricochete / Ricochete Duplo** — exclusivos da [[Funda]]; disparos por trajetórias compatíveis e recuperação de tiro sem dano contra alvo alternativo predeclarado. Graus, custos e condições na ficha.
+
+- **Disparo Indireto / Bombardeio** — exclusivos da [[Funda de haste]]; trajetória elevada e até três projéteis contra alvos agrupados com rolagens individuais. Graus, custos e condições na ficha.
+
 ## Proteções específicas
 
 As [[Peças complementares de armadura]] podem influenciar determinadas manobras. Exemplos de propriedades possíveis: manoplas reforçadas resistem a Desarmar; botas especiais resistem a Empurrar; a proteção contra Derrubar pode pertencer à armadura principal, que cobre as pernas. Grevas independentes ficam para uma etapa futura de modularidade integral. Esses efeitos dependem da ficha do equipamento, não são universais.

@@ -160,3 +160,20 @@ As comparações e os requisitos numéricos documentados nas tabelas de auditori
 ## Ajuste posterior — Rapieira
 
 A configuração usada nesta auditoria é histórica. Rapieira sem maestria volta a ter Normal 1d10 e recebe Rápido 1d6, com os mesmos custos 3/2 PM, respectivamente. A maestria técnica foi desenvolvida com Riposta e Estocada precisa; avaliar novamente a comparação com Espada curta e Estoque, inclusive o benefício de Leve e a ausência de Pesado na Rapieira. Ver [[Maestria — Espadas]].
+
+## Cenários de orçamento de PM
+
+> [!note] Referência de balanceamento — não constitui nova regra.
+> O autor reforçou que os 15 PM base são compartilhados entre ataque, movimento e defesas (inclusive reações fora do turno); o máximo efetivo pode ser menor devido a armaduras, requisitos ou outros modificadores. Avaliar habilidades em turnos realistas, não como se todos os PM fossem sempre destinados a ataques.
+
+| Cenário | PM destinados à ofensiva (referência) | PM restantes em máximo efetivo de 15 |
+| --- | ---: | ---: |
+| Defensivo | 5 | 10 |
+| Equilibrado | 8 | 7 |
+| Agressivo | 11 | 4 |
+
+Os valores são limites aproximados para comparações; cabem no máximo efetivo após reservar deslocamento e defesas, não são reservas independentes ou custos obrigatórios. Adaptar ao equipamento e contexto; PM ofensivos incluem preparo, execução, repetição, Mirar e técnicas adicionais. Considerar PM que precisam permanecer até o próximo turno para Esquivar, Defender, Aparar e outras reações. A tabela histórica de 9/12/15 PM exclusivamente ofensivos permanece como referência do potencial máximo, não uma expectativa de turno equilibrado.
+
+Exemplo (Mestre, [[Funda de haste]]): Bombardeio custa 5 PM de base, mais repetição se já houve ataques; com dois alvos, 2d6 por alvo correspondem a 14 de dano bruto médio total, e com três, a 21 de dano bruto médio total **(dano, não PM)**. Em 15 PM, Bombardeio como primeiro ataque (5 PM) seguido de um deslocamento completo (2 PM) deixa 8 PM para defesa/reação. Dois Pesados convencionais (4 + 5 PM) deixam 4 PM após o mesmo deslocamento. A comparação não considera DA/DP, crítico, defesas ativas, alcance, agrupamento ou munição, que precisam de testes separados.
+
+[[Movimento]] · [[Defesa]] · [[Maestria — Fundas]] · [[Desenvolvimento]]

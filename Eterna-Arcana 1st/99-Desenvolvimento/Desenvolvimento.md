@@ -41,3 +41,4 @@ As regras acordadas, ainda em redação bruta, foram distribuídas em suas respe
 
 - [[Posturas de combate - proposta]] — experimento da Corrente de combate e possibilidades de aplicação futura a outras armas; não constitui regra geral.
 - [[Maestria — Manguais]] — duas armas documentadas para a beta; Golpe Controlado e Golpe Comprometedor, Trajetória Enganosa e Impacto Livre. Testar precisão, pressão sobre PM e defesas, danos e anatomias variadas.
+- [[Maestria — Fundas]] — duas armas documentadas para a beta, trajetórias alternativas, Ricochete Duplo, Disparo Indireto e Bombardeio. Testar PM compartilhados, viabilidade de trajetórias, munição e dano em grupos.
