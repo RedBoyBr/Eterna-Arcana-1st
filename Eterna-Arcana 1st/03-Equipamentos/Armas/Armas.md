@@ -15,13 +15,12 @@ Cada família de armas possui um caminho de maestria compartilhado, mas os benef
 | Adagas | Alcance, agilidade e arremesso |
 | Bestas | Alcance e preparação |
 | Armas de fogo rúnicas | Funcionamento por runas, não por pólvora; preparação e propriedades próprias (fantasia) |
-| Chicotes | Alcance e manobras de controle |
+| Chicotes e Correntes | Extensão, empunhadura e manobras de controle |
 | Bastões | Alcance, empunhadura e manobras |
 | Machados | Tamanho, peso, corte e empunhadura |
 | Manguais | Armas flexíveis de impacto e controle |
 | Fundas | Armas de projeção à distância e munição |
 | Foices | Lâminas curvas e técnicas de controle |
-| Correntes | Alcance e manobras de controle |
 | Armas articuladas | Número de seções, alcance e controle |
 | Dardos | Arremesso, alcance e custos |
 | Zarabatanas | Munição, alcance e baixo dano |
@@ -44,19 +43,18 @@ Cada arma tem uma ficha individual editável, organizada por família. Os valore
 | [[Maestria — Adagas|Adagas]] | [[Adaga]]; [[Punhal de aparo]] |
 | [[Maestria — Bestas|Bestas]] | [[Besta leve]]; [[Besta pesada]]; [[Besta de repetição]] |
 | [[Maestria — Armas de fogo rúnicas|Armas de fogo rúnicas]] | [[Pistola]]; [[Rifle]] |
-| [[Maestria — Chicotes|Chicotes]] | [[Chicote]] |
+| [[Maestria — Chicotes e Correntes|Chicotes e Correntes]] | [[Chicote]]; [[Corrente de combate]] |
 | [[Maestria — Bastões|Bastões]] | [[Bastão curto]]; [[Bastão longo]]; [[Tonfa]] |
 | [[Maestria — Machados|Machados]] | [[Machado de batalha]]; [[Machado de mão]]; [[Machado grande]] |
 | [[Maestria — Manguais|Manguais]] | [[Mangual]]; [[Mangual de duas mãos]] |
 | [[Maestria — Fundas|Fundas]] | [[Funda]]; [[Funda de haste]] |
 | [[Maestria — Foices|Foices]] | [[Foice de mão]]; [[Foice de guerra]] |
-| [[Maestria — Correntes|Correntes]] | [[Corrente de combate]] |
 | [[Maestria — Armas articuladas|Armas articuladas]] | [[Bastão de duas seções]]; [[Bastão de três seções]] |
 | [[Maestria — Dardos|Dardos]] | [[Dardo]] |
 | [[Maestria — Zarabatanas|Zarabatanas]] | [[Zarabatana]] |
 | [[Maestria — Leques|Leques]] | [[Leque de guerra]] |
 
-Total: 50 armas em 20 famílias. A inclusão da Alabarda em Lanças e da Rapieira em Espadas é uma classificação de trabalho. Machados, Manguais, Fundas, Foices, Correntes, Armas articuladas, Dardos, Zarabatanas e Leques têm caminhos próprios; sua criação é proposta para evitar transferir domínio entre armas tecnicamente distintas. O catálogo inclui as fichas preenchidas pelo autor e propostas de teste, identificadas em cada ficha. Não atribuir automaticamente propriedades ou métodos apenas a partir da família.
+Total: 50 armas em 19 famílias. A inclusão da Alabarda em Lanças e da Rapieira em Espadas é uma classificação de trabalho. Machados, Manguais, Fundas, Foices, Armas articuladas, Dardos, Zarabatanas e Leques têm caminhos próprios; sua criação é proposta para evitar transferir domínio entre armas tecnicamente distintas. Chicotes e Correntes compartilham uma família, com especializações próprias de cada arma. O catálogo inclui as fichas preenchidas pelo autor e propostas de teste, identificadas em cada ficha. Não atribuir automaticamente propriedades ou métodos apenas a partir da família.
 
 ## Dados de cada arma
 
@@ -65,7 +63,7 @@ Total: 50 armas em 20 famílias. A inclusão da Alabarda em Lanças e da Rapieir
 - Métodos de ataque permitidos (Normal, Rápido, Pesado), custo em PM, dados de dano, tipo e origem do dano de cada um.
 - Preparação e execução: se houver, custos em PM de cada etapa e regras para manter o ataque preparado. A ficha possui campos de custo total, preparo e execução por método. Se não houver preparo, usar “Não” (ou 0). Registrar apenas os métodos disponíveis na ficha preenchida; as linhas dos três métodos nas fichas em branco servem de referência. Modelo de trabalho: o preparo compõe o custo total, não é um custo adicional (execução = custo total − preparo).
 - [[Manobras de combate|Manobras]] compatíveis, com links para suas regras; a indicação “requer maestria (grau a definir)” identifica técnica avançada da arma, ainda sem nível exato.
-- Link para a nota de maestria da família. Benefícios de maestria não são descritos na ficha individual.
+- Link para a nota de maestria da família. Nas fichas desenvolvidas, os benefícios e tabelas de maestria são reproduzidos por grau para consulta direta, sincronizados com a nota da família.
 - Consequências de preparo interrompido e características compartilhadas ficam nas propriedades aplicáveis, não em blocos repetidos em cada ficha.
 
 A descrição individual determina as manobras compatíveis. Nos danos separados por uma barra em armas de empunhadura Versátil, o primeiro valor corresponde a uma mão e o segundo a duas (interpretado a partir do Bastão longo e aplicado às propostas). Não se presume que a espada possa agarrar ou que todas as lanças exijam duas mãos. As propriedades são independentes das famílias. Métodos de ataque indisponíveis não aparecem nas tabelas. Alcance e empunhadura não são propriedades adicionais; Leve, Acuidade, Flexível e Desequilibrada possuem regras próprias em [[Propriedades das armas]]. Bestas não possuem o método Pesado, pois a potência tem limite definido pelo próprio equipamento.

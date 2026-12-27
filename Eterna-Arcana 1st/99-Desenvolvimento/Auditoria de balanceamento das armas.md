@@ -17,7 +17,7 @@ Os dados abaixo são o retrato histórico anterior aos ajustes. As seguintes alt
 | [[Estoque]] | Pesado 1d12, 4 PM | Pesado 2d6, 4 PM |
 | [[Besta de repetição]] | Rápido 1d4, 2 PM | Rápido 1d4, 1 PM |
 
-O benefício proposto de aparo exclusivo do Punhal foi registrado em [[Maestria — Adagas]] (grau a definir). As direções da Tonfa, Bastão de três seções e demais armas também foram registradas nas notas de maestria pertinentes, ainda sem números ou desbloqueios definitivos. As fusões de famílias seguem em discussão. A tabela e as comparações abaixo continuam sendo referência do estado anterior ao ajuste; não representam as fichas atualizadas.
+O benefício proposto de aparo exclusivo do Punhal foi registrado em [[Maestria — Adagas]] (grau a definir). As direções da Tonfa, Bastão de três seções e demais armas também foram registradas nas notas de maestria pertinentes, ainda sem números ou desbloqueios definitivos. As fusões de famílias seguiam em discussão na data da auditoria; Chicotes e Correntes já foram reunidas em [[Maestria — Chicotes e Correntes]] após este registro. A tabela e as comparações abaixo continuam sendo referência do estado anterior ao ajuste; não representam as fichas atualizadas.
 
 ## Revisão de Leve, Acuidade, Flexível e Desequilibrada (23/12/2026)
 
@@ -135,7 +135,7 @@ A semelhança de dano não é suficiente para agrupar. A regra de trabalho é fa
 | Situação atual | Sugestão | Por quê |
 | --- | --- | --- |
 | Maças + Martelos | Armas de impacto (Maças, Martelos e Picareta como especializações) | Movimento e domínio básico próximos no sistema, mesmo quando a picareta causa perfuração. |
-| Chicotes + Correntes | Armas flexíveis de alcance | Controle e alcance semelhantes, especialização de empunhadura/arma. |
+| Chicotes + Correntes | Armas flexíveis de alcance — união aprovada posteriormente | Controle e alcance semelhantes, especialização de empunhadura/arma. Ver [[Maestria — Chicotes e Correntes]]. |
 | Lanças | Renomear para Armas de haste (sem alterar contagem) | Já reúne Alabarda e Gleiva, além de lanças. A Foice de guerra pode integrar como especialização se o autor preferir, mantendo a Foice de mão em sua categoria. |
 | Manguais + Armas articuladas | Manter separados inicialmente | Nem toda arma flexível exige a mesma técnica; possível família superior organizacional ou ramos caso o autor prefira. |
 | Dardos, Zarabatanas e Leques | Manter por ora | Uma única arma numa família não é problema se tiver técnica de fato própria; não unir como maestria genérica de "armas exóticas" ou "arremessáveis". |

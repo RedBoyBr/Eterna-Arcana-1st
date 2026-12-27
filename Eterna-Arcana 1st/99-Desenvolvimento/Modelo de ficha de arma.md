@@ -49,4 +49,4 @@ A nota de [[Maestria]] da família contém equipamentos, tabela de PE/bônus, es
 - Preservar dados já definidos; registrar decisões de balanceamento e pontos ainda incertos em [[Desenvolvimento]].
 - Não presumir anatomia humanoide: técnicas devem respeitar tamanho e características do alvo; ver [[Anatomia e tamanho no combate]].
 
-[[Desenvolvimento]] · [[Maestria]] · [[Armas]] · [[Maestria — Bastões]] · [[Maestria — Chicotes]]
+[[Desenvolvimento]] · [[Maestria]] · [[Armas]] · [[Maestria — Bastões]] · [[Maestria — Chicotes e Correntes]]

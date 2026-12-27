@@ -21,6 +21,8 @@ As manobras vinculadas a ataques normalmente têm o mesmo custo em PM do método
 
 - [[Gancho de Haste]] — exclusiva da Alabarda, Intermediário; confronto adicional sem PM extra após Normal com dano positivo, desloca o alvo em direção escolhida.
 
+- **Aprisionamento** — exclusivo da [[Corrente de combate]] a partir de Intermediário; após Aparar bem-sucedido contra ataque em postura Estendida, pode tentar agarrar a arma do adversário mediante confronto separado, por 1 PM adicional. Ver ficha para custos, limites e libertação.
+
 ## Proteções específicas
 
 As [[Peças complementares de armadura]] podem influenciar determinadas manobras. Exemplos de propriedades possíveis: manoplas reforçadas resistem a Desarmar; botas especiais resistem a Empurrar; a proteção contra Derrubar pode pertencer à armadura principal, que cobre as pernas. Grevas independentes ficam para uma etapa futura de modularidade integral. Esses efeitos dependem da ficha do equipamento, não são universais.

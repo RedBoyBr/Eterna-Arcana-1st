@@ -466,7 +466,7 @@ Especialidade: impactos concentrados. Possui Desequilibrada e Imparável; não p
 
 **Bônus de acerto:** +2 · **Custo para alcançar o grau:** 9 PE (23 acumulados)
 
-**Habilidade adquirida neste grau:** Impacto Colossal: se o Pesado for preparado completamente em um turno e executado no turno seguinte com o preparo mantido, acrescenta +1d12 ao dano bruto. Aumenta os dados de dano; custos e propriedades são mantidos.
+**Habilidade adquirida neste grau:** Impacto Colossal: Pesado preparado no turno anterior e executado no seguinte recebe +1d12 de dano bruto, se o preparo for mantido. Melhora os dados de dano.
 
 | Método | Dano | Tipo/origem | Custo total (PM) | Preparo (PM) | Execução (PM) |
 | --- | --- | --- | ---: | ---: | ---: |
@@ -479,7 +479,7 @@ Especialidade: impactos concentrados. Possui Desequilibrada e Imparável; não p
 - Aparar e Fintar indisponíveis em todos os graus. O alvo pode Aparar o Normal com arma compatível, mas não o Pesado Imparável.
 - Pressão Crescente — uma vez por ciclo, sem custo adicional, após Normal com dano positivo, o próximo ataque convencional consecutivo, se for Normal com Martelo de guerra contra o mesmo alvo no ciclo, recebe +1d4 de dano bruto, antes do crítico e das reduções. Não elimina repetição.
 - [[Derrubar]] — a partir de Avançado, custo do ataque direcionado compatível (Normal 4 ou Pesado 6 PM de base), antes das penalidades; dano positivo nas pernas e resistência. Compatibilidade definitiva por método, custo independente e dificuldade a definir.
-- Impacto Colossal — Pesado com os 3 PM de preparo integralmente pagos no turno anterior, executado no próprio turno seguinte com a preparação mantida, recebe +1d12 de dano bruto (Mestre: 5d12 no total; Rei: 6d12), antes de crítico e reduções. Executar custa os 3 PM convencionais, mais modificadores aplicáveis. Não se aplica a preparo e execução no mesmo turno nem a preparação perdida; não altera Imparável, Desequilibrada, Guarda Aberta ou as regras gerais de interrupção/repetição. Ver [[Preparação de ataques]].
+- **Impacto Colossal** — prepare o Pesado neste turno (3 PM de base) e execute no próximo (3 PM de base). Se mantiver o preparo, acrescente +1d12 ao dano bruto, antes de crítico e reduções: 5d12 em Mestre ou 6d12 em Rei. Não se aplica se preparar e executar no mesmo turno. Custos, modificadores, interrupções e propriedades continuam normais. Ver [[Preparação de ataques]].
 
 ### Martelo de guerra — Rei
 
@@ -498,7 +498,7 @@ Especialidade: impactos concentrados. Possui Desequilibrada e Imparável; não p
 - Aparar e Fintar indisponíveis em todos os graus. O alvo pode Aparar o Normal com arma compatível, mas não o Pesado Imparável.
 - Pressão Crescente — uma vez por ciclo, sem custo adicional, após Normal com dano positivo, o próximo ataque convencional consecutivo, se for Normal com Martelo de guerra contra o mesmo alvo no ciclo, recebe +1d8 de dano bruto, antes do crítico e das reduções. Não elimina repetição.
 - [[Derrubar]] — a partir de Avançado, custo do ataque direcionado compatível (Normal 4 ou Pesado 6 PM de base), antes das penalidades; dano positivo nas pernas e resistência. Compatibilidade definitiva por método, custo independente e dificuldade a definir.
-- Impacto Colossal — Pesado com os 3 PM de preparo integralmente pagos no turno anterior, executado no próprio turno seguinte com a preparação mantida, recebe +1d12 de dano bruto (Mestre: 5d12 no total; Rei: 6d12), antes de crítico e reduções. Executar custa os 3 PM convencionais, mais modificadores aplicáveis. Não se aplica a preparo e execução no mesmo turno nem a preparação perdida; não altera Imparável, Desequilibrada, Guarda Aberta ou as regras gerais de interrupção/repetição. Ver [[Preparação de ataques]].
+- **Impacto Colossal** — prepare o Pesado neste turno (3 PM de base) e execute no próximo (3 PM de base). Se mantiver o preparo, acrescente +1d12 ao dano bruto, antes de crítico e reduções: 5d12 em Mestre ou 6d12 em Rei. Não se aplica se preparar e executar no mesmo turno. Custos, modificadores, interrupções e propriedades continuam normais. Ver [[Preparação de ataques]].
 
 ## Pendências de balanceamento
 

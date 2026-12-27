@@ -3,7 +3,7 @@
 Maestria é a afinidade ou o domínio técnico de uma criatura com um grupo delimitado de equipamentos semelhantes, sejam armas, armaduras, escudos, ferramentas ou equipamentos mágicos (como grimórios). Não representa uma classe, um nível de personagem nem uma lista genérica de habilidades.
 
 - Uma criatura pode usar um equipamento sem maestria, respeitando os requisitos do próprio equipamento, mas não recebe os benefícios técnicos da maestria.
-- Armas são agrupadas em vinte famílias, cada qual com seu próprio caminho de maestria (ver [[Armas]]). Uma lança curta e uma lança pesada compartilham o caminho de Lanças, mas podem ter propriedades e técnicas diferentes. Benefícios gerais da família e especializações por propriedade/arma não são necessariamente iguais. O exemplo anterior de separar espada curta e espada grande em caminhos totalmente distintos é substituído pela organização por família, com especializações a definir.
+- Armas são agrupadas em dezenove famílias, cada qual com seu próprio caminho de maestria (ver [[Armas]]). Uma lança curta e uma lança pesada compartilham o caminho de Lanças, mas podem ter propriedades e técnicas diferentes. Benefícios gerais da família e especializações por propriedade/arma não são necessariamente iguais. O exemplo anterior de separar espada curta e espada grande em caminhos totalmente distintos é substituído pela organização por família, com especializações a definir.
 - A maestria pode melhorar dano, eficiência, acesso a técnicas compatíveis e consequências do uso do equipamento. Aumentar diretamente o dano é uma opção preferida à escalada de bônus de acerto: o praticante mais experiente pode causar mais dano e combinar técnicas e ataques para rivalizar com magias de alto poder ao longo do turno, mesmo sem igualar cada magia em um único golpe. Valores e formas de progressão ainda a definir. As manobras possíveis são informadas na descrição de cada arma; não se presume que todas as armas de uma família possam executar as mesmas técnicas.
 - Atributos representam aptidão natural; maestrias representam domínio técnico. O ataque soma o bônus natural reduzido do atributo pertinente, mesmo sem maestria, e não o valor bruto. Benefícios de maestria podem oferecer modificadores adicionais expressos, sem contar novamente o mesmo bônus natural. Acuidade permite escolher Força ou Destreza para o acerto e, se uma regra autorizar somar atributo ao dano, para esse dano também; não cria um bônus de dano por si só.
 - O primeiro grau, Iniciante, desbloqueia [[Defesa#Aparar|Aparar]] e [[Fintar]] nas armas compatíveis. A [[Espada grande]], por exemplo, não pode ser usada para Aparar em nenhum grau. Outros graus de desbloqueio serão especificados por família. Aparar continua indisponível contra Ataques Pesados com [[Propriedades das armas#Imparável|Imparável]].
@@ -55,12 +55,11 @@ Cada família tem uma nota própria para registrar seu caminho, graus e especial
 - [[Maestria — Maças]]
 - [[Maestria — Martelos]]
 - [[Maestria — Lanças]]
-- [[Maestria — Chicotes]]
+- [[Maestria — Chicotes e Correntes]]
 - [[Maestria — Machados]]
 - [[Maestria — Manguais]]
 - [[Maestria — Fundas]]
 - [[Maestria — Foices]]
-- [[Maestria — Correntes]]
 - [[Maestria — Armas articuladas]]
 - [[Maestria — Dardos]]
 - [[Maestria — Zarabatanas]]

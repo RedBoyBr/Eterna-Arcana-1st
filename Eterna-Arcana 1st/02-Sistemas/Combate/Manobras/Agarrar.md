@@ -18,6 +18,10 @@ O alvo pode resistir usando Força ou Destreza, conforme a situação. A definir
 
 [[Chicote]] desbloqueia Enlaçar em Intermediário (Normal 3 PM, em Rei também Rápido 2 PM); substitui o dano por confronto e restringe a distância a até 3 m, sem imobilização total. Em Avançado pode enlaçar uma arma empunhada e tentar Desarmar separadamente. Em Mestre, Laço Ofensivo permite tentar enlaçar criatura por 1 PM após Normal com dano positivo, uma vez por ciclo. O chicote permanece ocupado durante o agarre. Testes, requisitos e custos específicos na ficha; anatomia e tamanho continuam a limitar a técnica.
 
+## Especialização da Corrente de combate
+
+[[Corrente de combate]] pode Aprisionar uma arma que apare com sucesso um ataque na postura Estendida, a partir de Intermediário. Ambas as armas ficam ocupadas; o alvo mantém suas demais capacidades e pode tentar libertar ou abandonar a arma quando possível. Em Avançado, Agarrar criaturas substitui Normal por confronto sem dano, com alcance da postura. Testes, custos e limites constam na ficha; não generalizar às demais armas.
+
 ## Referências
 
 [[Manobras de combate]] · [[Ataques]] · [[Defesa]] · [[Testes disputados]] · [[Ataques direcionados]] · [[Armaduras]] · [[Desarmar]]

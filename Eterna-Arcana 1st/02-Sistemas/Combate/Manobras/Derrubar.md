@@ -4,6 +4,10 @@ Pode ocorrer por confronto de Força entre as criaturas ou por um [[Ataques dire
 
 A definir: dificuldade do teste de resistência, custos quando não associado a um método de ataque, limitações de deslocamento e ação da criatura caída, e efeitos específicos de equipamentos.
 
+## Especialização da Corrente de combate
+
+A partir de Avançado, [[Corrente de combate]] pode substituir Normal (3 PM de base) por confronto de Força, sem dano, contra criatura ao alcance da postura cuja anatomia, tamanho e sustentação permitam a queda. Ver ficha para condições e custos; não se estende automaticamente a outras armas.
+
 ## Referências
 
 [[Manobras de combate]] · [[Ataques]] · [[Defesa]] · [[Testes disputados]] · [[Ataques direcionados]] · [[Armaduras]]

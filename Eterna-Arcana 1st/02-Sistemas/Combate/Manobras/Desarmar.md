@@ -13,6 +13,10 @@ A definir: dificuldade do teste de resistência, perda/liberação do equipament
 
 A partir de Avançado, [[Chicote]] pode enlaçar uma arma empunhada antes de tentar Desarmar. O confronto de Força posterior custa 3 PM de base; o agarre não desarma por si só. Firme impede Desarmar. Ver a ficha para custos e condições; não é regra geral de custo para outras armas.
 
+## Especialização da Corrente de combate
+
+A partir de Avançado, [[Corrente de combate]] pode tentar Desarmar uma arma já presa por Aprisionamento (Intermediário), mediante confronto de Força por 3 PM de base. A condição da arma presa não é desarme automático; Firme impede a manobra.
+
 ## Referências
 
 [[Manobras de combate]] · [[Ataques]] · [[Defesa]] · [[Testes disputados]] · [[Ataques direcionados]] · [[Armaduras]] · [[Agarrar]]
