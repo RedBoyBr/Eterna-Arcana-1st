@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "03-Equipamentos/Armas/Adagas/Punhal de aparo.md",
+                "file": "03-Equipamentos/Armas/Martelos/Martelo de guerra.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Punhal de aparo"
+              "title": "Martelo de guerra"
             }
           }
         ]
@@ -201,34 +201,36 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "b2b0738d48cdf700",
+  "active": "70454fc46b7ee823",
   "lastOpenFiles": [
+    "99-Desenvolvimento/Posturas de combate - proposta.md",
+    "03-Equipamentos/Armas/Chicotes e Correntes/Corrente de combate.md",
+    "03-Equipamentos/Armas/Chicotes e Correntes/Chicote.md",
+    "03-Equipamentos/Armas/Chicotes e Correntes",
+    "01-Livro do Jogador/Criação de Personagem/Maestria/Armas/Maestria — Chicotes e Correntes.md",
+    "03-Equipamentos/Armas/Martelos/Martelos de batalha.md",
+    "03-Equipamentos/Armas/Martelos/Picareta de guerra.md",
+    "03-Equipamentos/Armas/Machados/Machado grande.md",
+    "03-Equipamentos/Armas/Bastões/Bastão longo.md",
+    "03-Equipamentos/Armas/Bastões/Bastão curto.md",
+    "03-Equipamentos/Armas/Arcos/Arco longo.md",
+    "03-Equipamentos/Armas/Arcos/Arco curto.md",
+    "03-Equipamentos/Armas/Arcos/Arco composto.md",
+    "03-Equipamentos/Armas/Adagas/Punhal de aparo.md",
+    "03-Equipamentos/Armas/Adagas/Adaga.md",
+    "01-Livro do Jogador/Criação de Personagem/Maestria/Estilos combinados/Maestrias combinadas.md",
+    "01-Livro do Jogador/Criação de Personagem/Maestria/Estilos combinados/Maestria combinada — Punho e Garra.md",
+    "01-Livro do Jogador/Criação de Personagem/Maestria/Estilos combinados",
+    "99-Desenvolvimento/Modelo de ficha de arma.md",
+    "99-Desenvolvimento/Espada longa - alternativas de empunhadura.md",
+    "99-Desenvolvimento/Anatomia e tamanho no combate.md",
+    "02-Sistemas/Combate/Manobras/Riposta.md",
+    "02-Sistemas/Combate/Manobras/Gancho de Haste.md",
+    "02-Sistemas/Combate/Manobras/Enganchar.md",
     "03-Equipamentos/Armas/Maças/Maça de duas mãos.md",
     "03-Equipamentos/Armas/Armas de fogo rúnicas/Rifle.md",
     "03-Equipamentos/Armas/Armas articuladas/Bastão de duas seções.md",
     "03-Equipamentos/Armas/Armas articuladas/Bastão de três seções.md",
-    "03-Equipamentos/Armas/Armas de fogo rúnicas/Pistola.md",
-    "03-Equipamentos/Armas/Bestas/Besta de repetição.md",
-    "03-Equipamentos/Armas/Correntes/Corrente de combate.md",
-    "03-Equipamentos/Armas/Espadas/Espada grande.md",
-    "03-Equipamentos/Armas/Espadas/Espada longa.md",
-    "03-Equipamentos/Armas/Espadas/Estoque.md",
-    "03-Equipamentos/Armas/Adagas/Punhal de aparo.md",
-    "03-Equipamentos/Armas/Adagas/Adaga.md",
-    "03-Equipamentos/Armas/Martelos/Martelo de guerra.md",
-    "01-Livro do Jogador/Criação de Personagem/Maestria/Armas/Maestria — Adagas.md",
-    "03-Equipamentos/Armaduras/Peças complementares/Pés/Sapatos.md",
-    "03-Equipamentos/Armaduras/Peças complementares/Pés/Sabatons.md",
-    "03-Equipamentos/Armaduras/Peças complementares/Pés/Botas reforçadas.md",
-    "03-Equipamentos/Armaduras/Peças complementares/Pés/Botas de couro.md",
-    "03-Equipamentos/Armaduras/Peças complementares/Mãos/Manoplas de placas.md",
-    "03-Equipamentos/Armaduras/Peças complementares/Mãos/Manoplas de malha.md",
-    "03-Equipamentos/Armaduras/Peças complementares/Mãos/Luvas de tecido.md",
-    "03-Equipamentos/Armaduras/Peças complementares/Mãos/Luvas de couro.md",
-    "03-Equipamentos/Armaduras/Peças complementares/Cabeça/Elmo fechado.md",
-    "03-Equipamentos/Armaduras/Peças complementares/Cabeça/Elmo aberto.md",
-    "03-Equipamentos/Armaduras/Peças complementares/Cabeça/Capuz.md",
-    "03-Equipamentos/Armaduras/Peças complementares/Cabeça/Capacete de couro.md",
     "03-Equipamentos/Armaduras/Peças complementares/Pés",
     "03-Equipamentos/Armaduras/Peças complementares/Mãos",
     "03-Equipamentos/Armaduras/Peças complementares/Cabeça",
@@ -237,8 +239,6 @@
     "03-Equipamentos/Armaduras/Pesadas",
     "03-Equipamentos/Armaduras/Médias",
     "03-Equipamentos/Armaduras/Leves",
-    "03-Equipamentos/Armas/Leques",
-    "03-Equipamentos/Armas/Dardos",
     "Sem título 1.canvas",
     "Sem título.canvas"
   ]
