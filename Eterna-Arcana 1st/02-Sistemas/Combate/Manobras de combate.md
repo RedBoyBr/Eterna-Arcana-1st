@@ -37,6 +37,8 @@ As manobras vinculadas a ataques normalmente têm o mesmo custo em PM do método
 
 - **Chave Articulada / Projeção Articulada** — exclusivas do [[Bastão de três seções]]; contenção seletiva de membro a partir de Intermediário, com seção livre para ataque ao alvo e Aparar, e em Mestre projeção com deslocamento e Derrubar sem novo confronto. Custos, anatomia, libertação e limites na ficha.
 
+- **Salva Dupla / Arremesso de Cobertura** — exclusivos do [[Dardo]]; dois projéteis numa mão, um único ataque e defesa em Intermediário; reação de arremesso para prejudicar ataque declarado contra aliado em Mestre. Custos, alcance e limites na ficha.
+
 ## Proteções específicas
 
 As [[Peças complementares de armadura]] podem influenciar determinadas manobras. Exemplos de propriedades possíveis: manoplas reforçadas resistem a Desarmar; botas especiais resistem a Empurrar; a proteção contra Derrubar pode pertencer à armadura principal, que cobre as pernas. Grevas independentes ficam para uma etapa futura de modularidade integral. Esses efeitos dependem da ficha do equipamento, não são universais.

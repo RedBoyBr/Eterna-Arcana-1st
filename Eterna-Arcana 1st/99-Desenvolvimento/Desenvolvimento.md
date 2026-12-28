@@ -46,3 +46,5 @@ As regras acordadas, ainda em redação bruta, foram distribuídas em suas respe
 - [[Feridas e sangramento - proposta]] — protótipo específico da Foice de mão; eventual condição geral precisa de discussão.
 - [[Maestria — Armas articuladas]] — duas armas documentadas para a beta; Correção Angular, Recolhimento Defensivo, Chave Articulada e Projeção Articulada. Testar controle de alvo único e PM.
 - [[Contenção articulada - proposta]] — implementação específica do bastão de três seções, com testes de anatomia e contenção; não generaliza restrição de membros.
+- [[Maestria — Dardos]] — Dardo completo para a beta: Saque Fluido, Salva Dupla, Arremesso de Cobertura e Cobertura Ampliada.
+- [[Arremessos e cobertura dos dardos - proposta]] — testar saque, múltiplos projéteis, PM e reações aninhadas.
