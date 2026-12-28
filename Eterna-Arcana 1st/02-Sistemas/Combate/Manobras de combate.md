@@ -31,6 +31,10 @@ As manobras vinculadas a ataques normalmente têm o mesmo custo em PM do método
 
 - **Disparo Indireto / Bombardeio** — exclusivos da [[Funda de haste]]; trajetória elevada e até três projéteis contra alvos agrupados com rolagens individuais. Graus, custos e condições na ficha.
 
+- **Corte de Tração / Reabrir Ferida** — exclusivos da [[Foice de mão]]; ferida experimental que pode causar os dados de Rápido após deslocamento voluntário ou Rápido com dano positivo em Mestre. Não define uma condição geral de Sangramento.
+
+- **Zona de Ceifa / Ceifa Ampla** — exclusivos da [[Foice de guerra]]; oportunidades por movimentação dentro do alcance e Pesado especial em arco, com resolução defensiva individual. Graus, custos e condições na ficha.
+
 ## Proteções específicas
 
 As [[Peças complementares de armadura]] podem influenciar determinadas manobras. Exemplos de propriedades possíveis: manoplas reforçadas resistem a Desarmar; botas especiais resistem a Empurrar; a proteção contra Derrubar pode pertencer à armadura principal, que cobre as pernas. Grevas independentes ficam para uma etapa futura de modularidade integral. Esses efeitos dependem da ficha do equipamento, não são universais.

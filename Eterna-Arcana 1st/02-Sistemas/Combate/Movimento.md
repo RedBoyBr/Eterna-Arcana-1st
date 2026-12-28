@@ -42,6 +42,8 @@ Sair do alcance de ataque de um inimigo permite que ele utilize uma reação de 
 
 - Exceções por maestria para entrada voluntária no alcance: [[Lança de uma mão]] (Guarda de Alcance/Interceptar) e [[Pique]] (Pique Firmado/Bloqueio de Avanço). Custos, preparo, limites e interrupção do deslocamento estão nas fichas; não são regras universais. Contador de oportunidade permanece separado.
 
+- Zona de Ceifa da [[Foice de guerra]] (Intermediário): adversário que iniciou o próprio turno dentro do alcance de 3 m provoca um Normal de oportunidade no primeiro deslocamento voluntário comum, mesmo permanecendo dentro do alcance. Uma reação especial por adversário por turno, sem limite global além do orçamento de PM; não duplica a oportunidade normal de saída. Ver ficha para timing e condições.
+
 Exemplo: um método de custo base 3 PM utilizado como ataque de oportunidade custa 3 PM na primeira reação, 4 PM na segunda, ainda que a criatura já tenha atacado durante seu turno.
 
 > A definir: terreno, corrida, momento preciso da reação, alcance específico das armas, deslocamentos forçados e limites adicionais das reações. Os valores de PM e custos serão testados em combate.
