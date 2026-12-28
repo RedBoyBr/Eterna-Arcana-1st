@@ -44,3 +44,5 @@ As regras acordadas, ainda em redação bruta, foram distribuídas em suas respe
 - [[Maestria — Fundas]] — duas armas documentadas para a beta, trajetórias alternativas, Ricochete Duplo, Disparo Indireto e Bombardeio. Testar PM compartilhados, viabilidade de trajetórias, munição e dano em grupos.
 - [[Maestria — Foices]] — duas armas documentadas; ferida de tração, reação territorial sem limite global e ataque em arco. Testar PM, dano e anatomia.
 - [[Feridas e sangramento - proposta]] — protótipo específico da Foice de mão; eventual condição geral precisa de discussão.
+- [[Maestria — Armas articuladas]] — duas armas documentadas para a beta; Correção Angular, Recolhimento Defensivo, Chave Articulada e Projeção Articulada. Testar controle de alvo único e PM.
+- [[Contenção articulada - proposta]] — implementação específica do bastão de três seções, com testes de anatomia e contenção; não generaliza restrição de membros.

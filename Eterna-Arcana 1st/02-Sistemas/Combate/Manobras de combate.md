@@ -35,6 +35,8 @@ As manobras vinculadas a ataques normalmente têm o mesmo custo em PM do método
 
 - **Zona de Ceifa / Ceifa Ampla** — exclusivos da [[Foice de guerra]]; oportunidades por movimentação dentro do alcance e Pesado especial em arco, com resolução defensiva individual. Graus, custos e condições na ficha.
 
+- **Chave Articulada / Projeção Articulada** — exclusivas do [[Bastão de três seções]]; contenção seletiva de membro a partir de Intermediário, com seção livre para ataque ao alvo e Aparar, e em Mestre projeção com deslocamento e Derrubar sem novo confronto. Custos, anatomia, libertação e limites na ficha.
+
 ## Proteções específicas
 
 As [[Peças complementares de armadura]] podem influenciar determinadas manobras. Exemplos de propriedades possíveis: manoplas reforçadas resistem a Desarmar; botas especiais resistem a Empurrar; a proteção contra Derrubar pode pertencer à armadura principal, que cobre as pernas. Grevas independentes ficam para uma etapa futura de modularidade integral. Esses efeitos dependem da ficha do equipamento, não são universais.
