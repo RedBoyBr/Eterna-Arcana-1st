@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "03-Equipamentos/Armas/Martelos/Martelo de guerra.md",
+                "file": "03-Equipamentos/Armas/Adagas/Punhal de aparo.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Martelo de guerra"
+              "title": "Punhal de aparo"
             }
           }
         ]
@@ -201,8 +201,9 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "70454fc46b7ee823",
+  "active": "b2b0738d48cdf700",
   "lastOpenFiles": [
+    "03-Equipamentos/Armas/Martelos/Martelo de guerra.md",
     "99-Desenvolvimento/Posturas de combate - proposta.md",
     "03-Equipamentos/Armas/Chicotes e Correntes/Corrente de combate.md",
     "03-Equipamentos/Armas/Chicotes e Correntes/Chicote.md",
@@ -230,7 +231,6 @@
     "03-Equipamentos/Armas/Maças/Maça de duas mãos.md",
     "03-Equipamentos/Armas/Armas de fogo rúnicas/Rifle.md",
     "03-Equipamentos/Armas/Armas articuladas/Bastão de duas seções.md",
-    "03-Equipamentos/Armas/Armas articuladas/Bastão de três seções.md",
     "03-Equipamentos/Armaduras/Peças complementares/Pés",
     "03-Equipamentos/Armaduras/Peças complementares/Mãos",
     "03-Equipamentos/Armaduras/Peças complementares/Cabeça",
